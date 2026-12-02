@@ -1,23 +1,22 @@
 {
-  "generated": "2026-11-30T18:59:36.106904",
-  "count": 7,
+  "generated": "2026-12-02T02:03:07.587952",
+  "count": 4,
   "dead_links_dropped": 4,
-  "off_target_dropped": 0,
+  "off_target_dropped": 1,
   "source_counts": {
-    "USAJobs": 1,
-    "JournalismJobs": 3,
+    "JournalismJobs": 1,
     "LinkedIn": 3
   },
   "diagnostics": {
     "JournalismJobs": {
       "http": "200",
-      "raw": 10,
+      "raw": 14,
       "method": "selectors",
-      "kept": 3,
-      "found": 3,
-      "new": 3,
-      "checked": 3,
-      "final": 3
+      "kept": 5,
+      "found": 5,
+      "new": 2,
+      "checked": 2,
+      "final": 1
     },
     "IRE": {
       "http": "200",
@@ -45,7 +44,7 @@
     },
     "SPJ": {
       "http": "200",
-      "raw": 18,
+      "raw": 20,
       "method": "sitemap",
       "kept": 4,
       "found": 4,
@@ -82,7 +81,7 @@
     },
     "Idealist": {
       "http": "200",
-      "raw": 104,
+      "raw": 106,
       "method": "sitemap",
       "kept": 1,
       "found": 1,
@@ -92,7 +91,7 @@
     },
     "MD State Jobs": {
       "http": "200",
-      "raw": 629,
+      "raw": 559,
       "method": "anchor-scan",
       "kept": 4,
       "found": 4,
@@ -108,9 +107,9 @@
       "note": "blocked or rate limited"
     },
     "Adzuna": {
-      "kept": 31,
-      "found": 31,
-      "new": 14,
+      "kept": 27,
+      "found": 27,
+      "new": 9,
       "checked": 4,
       "final": 0
     },
@@ -120,20 +119,20 @@
       "kept": 0
     },
     "USAJobs": {
-      "kept": 1,
-      "found": 1,
-      "new": 1,
-      "checked": 1,
-      "final": 1
+      "kept": 2,
+      "found": 2,
+      "new": 0,
+      "checked": 0,
+      "final": 0
     },
     "Study Hall": {
       "kept": 0,
       "note": "1 new email(s), 0 relevant job(s), full text sent to Claude"
     },
     "LinkedIn": {
-      "kept": 7,
-      "note": "4 new email(s), 7 relevant job(s) out of 11 in the alerts",
-      "found": 7,
+      "kept": 12,
+      "note": "3 new email(s), 12 relevant job(s) out of 17 in the alerts",
+      "found": 12,
       "new": 6,
       "checked": 3,
       "final": 3
@@ -142,68 +141,44 @@
   "newsletters": [
     {
       "source": "Study Hall",
-      "subject": "Media Digest: An Advice Columnist Visits A Psychic",
-      "id": "<qobBwTDpSa2-8Gq1v1Byxg@geopod-ismtpd-175>",
-      "date": "Mon, 30 Nov 2026 18:55:24 +0000 (UTC)",
-      "body": "Media Digest: An Advice Columnist Visits A Psychic\nInterview with John Paul Brammer\nNovember 30, 2026\nMedia Digest: An Advice Columnist Visits A Psychic\nInterview with John Paul Brammer\nClassified Ads\nQuick note: beehiiv is running a limited-time Black Friday/Cyber Monday promotion that gives you 20% off any annual plan. Just use the code\nBFCM2026\nat checkout. Be quick, as it runs out on December 7th!\nA crucial part to running your own media project is understanding what\u2019s resonating with your audience. With beehiiv, you can get top-notch analytics on what your subscribers are gravitating towards. You can see crucial data like delivery rates, click-through-rates, and retention information.\nbeehiiv\n\u2019s tools give you the knowledge you need to ensure you\u2019re creating content that\u2019s making a lasting impact. This is the perfect time to get a head start on next year\u2019s milestones.\nInterview with John Paul Brammer\nOn the latest podcast\nepisode\n, John Paul Brammer, who writes on\nSubstack\n, discussed his (now retired) advice column and experience visiting a psychic. In addition, Brammer offered some writing tips, and pondered whether Substack\u2019s media community is getting a little too meta. Listen on\nApple Podcasts\nand watch on\nYouTube\n!\nJohn Paul Brammer: Seeking Advice, Love, and Vulnerability\nPlug Your Work\nPlease\nsubmit\nyour work via our members site to share your work across our newsletters, blog, and social media channels.\nAdam Roberts Wrote An Essay About A Prison Bunkie\nFor\nThe Squeeze Machine\n, Adam Roberts wrote about \"double-celling in New York prisons \u2014 what it means to live six-by-eight with a stranger the state picked for you.\u201d He told\nStudy Hall\n: \u201cIt starts with hunger: a transit hold at Auburn where a bunkie named EZ shared his food, and the same trip ten years later where nobody did. Doctors promise to do no harm. The state never made that promise. I spent 26 years learning the difference, and this essay is me setting it down.\"\nDaniel A. Medina Reported On A Secretive Data Center Project\nFor\nThe Guardian US\n, Daniel A. Medina \"pitched, reported and wrote an investigation that revealed how officials in the small Wisconsin city of Menomonie worked with a shell company on a $1.6 billion data center project in secret for nearly 18 months before notifying the public. The emails show how the parties took the necessary actions to make the datacenter a reality. They also reveal, in real time, the fierce community backlash that eventually doomed it. As tech giants scour the nation in a relentless pursuit of cheap land and energy to build hyperscale AI data centers, critics say they have relied on secrecy through use of shell companies and NDAs to push through multibillion-dollar mega-projects in cash-strapped cities like Menomonie. The pushback in Menomonie reflects a growing resistance nationwide to a datacenter boom that polls show has become widely unpopular with vast majorities of Americans.\""
+      "subject": "Opps of the Week: Aftermath, Wired, CNBC",
+      "id": "<pQSWD8QQQeitJDoypJirPQ@geopod-ismtpd-136>",
+      "date": "Tue, 01 Dec 2026 18:07:29 +0000 (UTC)",
+      "body": "Opps of the Week: Aftermath, Wired, CNBC\nA weekend editor role with a salary range of $115,000 - $130,000\nDecember 01, 2026\nOpps of the Week: Aftermath, Wired, CNBC\nA weekend editor role with a salary range of $115,000 - $130,000\nInterview with John Paul Brammer\nOn the latest podcast\nepisode\n, John Paul Brammer, who writes on\nSubstack\n, discussed his (now retired) advice column and experience visiting a psychic. In addition, Brammer offered some writing tips, and pondered whether Substack\u2019s media community is getting a little too meta. Listen on\nApple Podcasts\nand watch on\nYouTube\n!\nJohn Paul Brammer: Seeking Advice, Love, and Vulnerability\nNews Opps\nAftermath\n$300 for shorter pieces, $500 for more in-depth reporting\nPitches of investigative or reported stories that include the voices of players, workers, ...\nAftermath is always looking for pitches of investigative or reported stories and stories that include the voices of players, workers, and community members. They are especially interested in essays that connect games, technology, and the internet to politics, current events, cultural trends, and oth...\nDetails and pitch contact here\nThis is just a sample of this week's new opportunities. There are more News listings on the\nopps finder\n.\nCreative Opps\nCurrent Affairs\n$75/piece\nAccepting submissions of short poems by Palestinian poets for its upcoming January-Februar...\nCurrent Affairs is accepting submissions of short poems by Palestinian poets for its upcoming January-February issue. Contributors will submit poems of up to 25 lines. The publication is seeking work from writers living in Palestine and across the global diaspora.Pay is $75 per poem. Submit poems by...\nDetails and pitch contact here\nThis is just a sample of this week's new opportunities. There are more Creative listings on the\nopps finder\n.\nDeadline Approaching\nCurrent Affairs\n$75/piece\nAccepting submissions of short poems by Palestinian poets for its upcoming January-Februar...\nCurrent Affairs is accepting submissions of short poems by Palestinian poets for its upcoming January-February issue. Contributors will submit poems of up to 25 lines. The publication is seeking work from writers living in Palestine and across the global diaspora.Pay is $75 per poem. Submit poems by...\nDetails and pitch contact here\nThis Magazine\n$150-$300 for features\nCalling for pitches about the state of media in Canada for 60th Anniversary issue\nThis Magazine is looking for pitches of stories about the state of media in Canada for their 60th anniversary issue. They are \u201clooking for features, news, arts, and opinion stories.Features pay $150 to $300, and columns pay $60 to $100. They only publish Canadian residents. Send pitches to editor@...\nDetails and pitch contact here\nFinancial Times\n$120,000-$140,000\nHiring a Correspondent based in Singapore\nThe Financial Times is hiring a Correspondent based in Singapore to cover the city-state and Southeast Asia. They will report on investment banks, commodity trading, local politics, and the region\u2019s semiconductor industry, while writing across news, analysis, and features. Candidates should have e...\nDetails and pitch contact here\nMS NOW Digital\n$115,000-$130,000\nHiring a Weekend Editor based in NYC or DC to coordinate breaking news coverage.\nMS NOW Digital is hiring a Weekend Editor based in NYC or DC to coordinate breaking news coverage. They will lead weekend news coverage, coordinate with bureau and breaking news teams, and edit and mentor reporters. Candidates should have seven years of experience in a newsroom environment, seven ye...\nDetails and pitch contact here\nThe New York Times\n$120,000-$140,000\nHiring an Assistant Editor, Visuals based in Seoul, South Korea\nThe New York Times is hiring an Assistant Editor, Visuals based in Seoul, South Korea to lead visual journalism across Asia. They will collaborate with international editors to drive visual coverage, coordinate multimedia projects, and edit visual stories. Candidates should have strong news judgment...\nDetails and pitch contact here\nBon App\u00e9tit\n$92,000-$140,000\nHiring a Senior Test Kitchen Editor based in NYC\nBon App\u00e9tit is hiring a Senior Test Kitchen Editor based in NYC to conceive, develop, and execute original recipes and culinary content across digital, print, and video platforms. They will set recipe lineups across columns, manage recipe development workflows from ideation through packaging, colla...\nDetails and pitch contact here\nWired\n$80,000-$165,000\nHiring a Features Editor based in NYC, Los Angeles, or San Francisco\nWIRED is hiring a Features Editor based in NYC, Los Angeles, or San Francisco to assign and edit ambitious longform narratives and multi-platform projects. They will conceive story ideas, evaluate pitches from staff and freelance writers, guide reporting and structure longform narratives, oversee pr...\nDetails and pitch contact here\nLookout Santa Cruz\n$90,000-$110,000\nHiring a Senior News Editor based in Santa Cruz, CA\nLookout Santa Cruz is hiring a Senior News Editor based in Santa Cruz, CA to lead its daily editorial operations and shape news coverage across the county. They will run daily news meetings, assign and edit stories for accuracy and clarity, coach and mentor reporters, guide enterprise and accountabi...\nDetails and pitch contact here\nCNBC\n$100,000-$130,000\nHiring an Editor based in NYC for Mad Money with Jim Cramer\nCNBC is hiring an Editor based in NYC for Mad Money with Jim Cramer to shape and prepare coverage of business, markets, technology, and economic stories. They will edit scripts, research companies and markets, and coordinate with CNBC\u2019s production teams. Candidates should have five or more years o...\nDetails and pitch contact here\nNPR\n$216,000-$243,000\nHiring a Vice President, Marketing Strategy based in NYC\nNPR is hiring a Vice President, Marketing Strategy based in NYC to lead the operational planning and execution of comprehensive marketing strategies across podcasts, programming, and digital platforms. They will direct audience development initiatives, establish messaging frameworks and KPIs to laun...\nDetails and pitch contact here"
     }
   ],
   "jobs": [
     {
-      "title": "Strategic Security Policy Advisor",
-      "employer": "Office of the Director of National Intelligence",
-      "location": "Bethesda, Maryland",
-      "link": "https://www.usajobs.gov:443/job/894519900",
-      "source": "USAJobs",
-      "description": "USAJOBS - Job Announcement Skip to main content Back to results Apply Back to results Strategic Security Policy Advisor Office of the Director of National Intelligence Apply Print Share Save Summary This job is open to Duties Requirements How you will be evaluated Required documents How to apply Summary Lead proactive counterintelligence and security activities across the United States government, integrating the instruments of national power to detect, report, deter, disrupt, investigate, exploit, and defeat foreign intelligence threats. Learn more about this agency Summary Lead proactive counterintelligence and security activities across the United States government, integrating the instruments of national power to detect, report, deter, disrupt, investigate, exploit, and defeat foreign intelligence threats. Learn more about this agency Overview Help Accepting applications This job wil"
-    },
-    {
-      "title": "Social Media Editor",
+      "title": "News Reporter",
       "employer": "",
-      "location": "Miami",
-      "link": "https://www.journalismjobs.com/1678420-social-media-editor-miami-new-times",
+      "location": "Fl",
+      "link": "https://www.journalismjobs.com/1694391-news-reporter-vero-beach-32963-media-llc",
       "source": "JournalismJobs",
-      "description": "JournalismJobs.com - Job Listing - Social Media Editor Social Media Editor Miami New Times Miami, Florida Save Share Facebook Twitter Linkedin Email Date Posted November 25, 2026 Industry Digital Media Specialty Not Specified Job Status Full-time Salary $58,000-$62,000 Description: Miami New Times is looking for an experienced social media editor to join our newsroom. This position will connect New Times journalism and audiences across multiple platforms, build communities and drive traffic to the website \u2013\u2013 ushering in the next generation of loyal news readers. Candidates should have a passion for local journalism, Miami and helping us connect with and reach new audiences. They should have experience managing a news organization\u2019s social accounts, as well as experience with photography, video creation (TikTok, Reels), graphic design and on-camera work. Candidates should be comfortable p"
+      "description": "JournalismJobs.com - Job Listing - News Reporter News Reporter Vero Beach 32963 Media LLC Vero Beach, Florida Save Share Facebook Twitter Linkedin Email Date Posted December 01, 2026 Industry Newspapers Specialty Local News Required Education Bachelor's Degree Remote / Telecommute Hybrid Job Status Full-time Salary $50,000 to $70,000 Description: Company Description Vero Beach 32963 Media LLC is a community-focused media organization serving readers in and around the resort town of Vero Beach, Florida. The company is dedicated to delivering timely, accurate, and engaging local news coverage that reflects the interests and concerns of area residents. Its reporting spans local government, community events, business, and human-interest stories, aiming to keep the community informed and connected. Team members collaborate in a newsroom environment that values integrity, curiosity, and clear "
     },
     {
-      "title": "Commerce Newsletter Editor, Forbes Vetted & Forbes Wine",
+      "title": "Communications Specialist",
+      "employer": "TalentHop",
+      "location": "United States (Remote)",
+      "link": "https://www.linkedin.com/jobs/view/4494532606/",
+      "from_email": true,
+      "source": "LinkedIn",
+      "description": ""
+    },
+    {
+      "title": "Staff Writer, Culture & Lifestyle",
       "employer": "Forbes Research & Insights",
       "location": "United States (Remote)",
-      "link": "https://www.linkedin.com/jobs/view/4494254463/",
+      "link": "https://www.linkedin.com/jobs/view/4494540736/",
       "from_email": true,
       "source": "LinkedIn",
       "description": ""
     },
     {
-      "title": "Quality of Life Reporter, CityView",
-      "employer": "",
-      "location": "Remote",
-      "link": "https://www.journalismjobs.com/1694365-quality-of-life-reporter-cityview-the-assembly-network",
-      "source": "JournalismJobs",
-      "description": "JournalismJobs.com - Job Listing - Quality of Life Reporter, CityView Quality of Life Reporter, CityView The Assembly Network Fayetteville, North Carolina Save Share Facebook Twitter Linkedin Email Date Posted November 24, 2026 Industry Digital Media Specialty Not Specified Remote / Telecommute Hybrid Job Status Full-time Salary $53,000- $61,000 Description: Quality of Life Reporter, CityView CityView is looking for an ambitious and talented journalist to join our Fayetteville-based team to cover quality of life. This is an exciting opportunity to produce meaningful, revelatory journalism and provide crucial coverage for Fayetteville and Cumberland County. CityView publishes its journalism through a website, monthly print magazine, newsletters, and social media. You\u2019ll join an editorial team that tells the stories of our local community while also being part of The Assembly Network, whic"
-    },
-    {
-      "title": "Longevity Content Creator (Remote)",
-      "employer": "Forbes Advisor",
-      "location": "Wilmington, DE (Remote)",
-      "link": "https://www.linkedin.com/jobs/view/4488404415/",
-      "from_email": true,
-      "source": "LinkedIn",
-      "description": ""
-    },
-    {
-      "title": "Business reporter",
-      "employer": "",
-      "location": "Virginia",
-      "link": "https://www.journalismjobs.com/1694352-business-reporter-cardinal-news",
-      "source": "JournalismJobs",
-      "description": "JournalismJobs.com - Job Listing - Business reporter Business reporter Cardinal News Roanoke, Virginia Save Share Facebook Twitter Linkedin Email Date Posted November 20, 2026 Industry Digital Media Specialty Business Required Education Bachelor's Degree Remote / Telecommute Hybrid Job Status Full-time Salary Negotiable Description: Cardinal News is seeking a business reporter who has demonstrated the ability to provide context and connect the dots on stories of regional importance. We expect our reporters to enjoy digging into complex issues, understanding them and presenting stories in a compelling way that informs our readers. Utility rates/regulations and data center development are among the biggest stories in our region right now, but in any given week, this reporter might also be writing about the impacts of drought on farmers, the push to expand the region\u2019s nuclear manufacturing"
-    },
-    {
-      "title": "Editorial & Publishing Assistant",
-      "employer": "Quanta Books",
+      "title": "Page Six Reporter (Temporary)",
+      "employer": "New York Post",
       "location": "New York, NY",
-      "link": "https://www.linkedin.com/jobs/view/4480516987/",
+      "link": "https://www.linkedin.com/jobs/view/4496373599/",
       "from_email": true,
       "source": "LinkedIn",
       "description": ""
