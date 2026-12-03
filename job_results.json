@@ -1,22 +1,22 @@
 {
-  "generated": "2026-12-02T02:03:07.587952",
+  "generated": "2026-12-03T06:58:20.436056",
   "count": 4,
   "dead_links_dropped": 4,
   "off_target_dropped": 1,
   "source_counts": {
-    "JournalismJobs": 1,
+    "USAJobs": 1,
     "LinkedIn": 3
   },
   "diagnostics": {
     "JournalismJobs": {
       "http": "200",
-      "raw": 14,
+      "raw": 18,
       "method": "selectors",
-      "kept": 5,
-      "found": 5,
-      "new": 2,
-      "checked": 2,
-      "final": 1
+      "kept": 6,
+      "found": 6,
+      "new": 1,
+      "checked": 1,
+      "final": 0
     },
     "IRE": {
       "http": "200",
@@ -44,20 +44,20 @@
     },
     "SPJ": {
       "http": "200",
-      "raw": 20,
+      "raw": 18,
       "method": "sitemap",
-      "kept": 4,
-      "found": 4,
+      "kept": 3,
+      "found": 3,
       "new": 0,
       "checked": 0,
       "final": 0
     },
     "PRSA": {
       "http": "404,200",
-      "raw": 29,
+      "raw": 25,
       "method": "sitemap",
-      "kept": 5,
-      "found": 5,
+      "kept": 4,
+      "found": 4,
       "new": 0,
       "checked": 0,
       "final": 0
@@ -81,7 +81,7 @@
     },
     "Idealist": {
       "http": "200",
-      "raw": 106,
+      "raw": 105,
       "method": "sitemap",
       "kept": 1,
       "found": 1,
@@ -91,10 +91,10 @@
     },
     "MD State Jobs": {
       "http": "200",
-      "raw": 559,
+      "raw": 551,
       "method": "anchor-scan",
-      "kept": 4,
-      "found": 4,
+      "kept": 3,
+      "found": 3,
       "new": 0,
       "checked": 0,
       "final": 0
@@ -107,9 +107,9 @@
       "note": "blocked or rate limited"
     },
     "Adzuna": {
-      "kept": 27,
-      "found": 27,
-      "new": 9,
+      "kept": 35,
+      "found": 35,
+      "new": 13,
       "checked": 4,
       "final": 0
     },
@@ -119,66 +119,58 @@
       "kept": 0
     },
     "USAJobs": {
-      "kept": 2,
-      "found": 2,
-      "new": 0,
-      "checked": 0,
-      "final": 0
+      "kept": 3,
+      "found": 3,
+      "new": 1,
+      "checked": 1,
+      "final": 1
     },
     "Study Hall": {
       "kept": 0,
-      "note": "1 new email(s), 0 relevant job(s), full text sent to Claude"
+      "note": "no new email (3 already read in an earlier run)"
     },
     "LinkedIn": {
-      "kept": 12,
-      "note": "3 new email(s), 12 relevant job(s) out of 17 in the alerts",
-      "found": 12,
-      "new": 6,
+      "kept": 17,
+      "note": "3 new email(s), 17 relevant job(s) out of 18 in the alerts",
+      "found": 17,
+      "new": 8,
       "checked": 3,
       "final": 3
     }
   },
-  "newsletters": [
-    {
-      "source": "Study Hall",
-      "subject": "Opps of the Week: Aftermath, Wired, CNBC",
-      "id": "<pQSWD8QQQeitJDoypJirPQ@geopod-ismtpd-136>",
-      "date": "Tue, 01 Dec 2026 18:07:29 +0000 (UTC)",
-      "body": "Opps of the Week: Aftermath, Wired, CNBC\nA weekend editor role with a salary range of $115,000 - $130,000\nDecember 01, 2026\nOpps of the Week: Aftermath, Wired, CNBC\nA weekend editor role with a salary range of $115,000 - $130,000\nInterview with John Paul Brammer\nOn the latest podcast\nepisode\n, John Paul Brammer, who writes on\nSubstack\n, discussed his (now retired) advice column and experience visiting a psychic. In addition, Brammer offered some writing tips, and pondered whether Substack\u2019s media community is getting a little too meta. Listen on\nApple Podcasts\nand watch on\nYouTube\n!\nJohn Paul Brammer: Seeking Advice, Love, and Vulnerability\nNews Opps\nAftermath\n$300 for shorter pieces, $500 for more in-depth reporting\nPitches of investigative or reported stories that include the voices of players, workers, ...\nAftermath is always looking for pitches of investigative or reported stories and stories that include the voices of players, workers, and community members. They are especially interested in essays that connect games, technology, and the internet to politics, current events, cultural trends, and oth...\nDetails and pitch contact here\nThis is just a sample of this week's new opportunities. There are more News listings on the\nopps finder\n.\nCreative Opps\nCurrent Affairs\n$75/piece\nAccepting submissions of short poems by Palestinian poets for its upcoming January-Februar...\nCurrent Affairs is accepting submissions of short poems by Palestinian poets for its upcoming January-February issue. Contributors will submit poems of up to 25 lines. The publication is seeking work from writers living in Palestine and across the global diaspora.Pay is $75 per poem. Submit poems by...\nDetails and pitch contact here\nThis is just a sample of this week's new opportunities. There are more Creative listings on the\nopps finder\n.\nDeadline Approaching\nCurrent Affairs\n$75/piece\nAccepting submissions of short poems by Palestinian poets for its upcoming January-Februar...\nCurrent Affairs is accepting submissions of short poems by Palestinian poets for its upcoming January-February issue. Contributors will submit poems of up to 25 lines. The publication is seeking work from writers living in Palestine and across the global diaspora.Pay is $75 per poem. Submit poems by...\nDetails and pitch contact here\nThis Magazine\n$150-$300 for features\nCalling for pitches about the state of media in Canada for 60th Anniversary issue\nThis Magazine is looking for pitches of stories about the state of media in Canada for their 60th anniversary issue. They are \u201clooking for features, news, arts, and opinion stories.Features pay $150 to $300, and columns pay $60 to $100. They only publish Canadian residents. Send pitches to editor@...\nDetails and pitch contact here\nFinancial Times\n$120,000-$140,000\nHiring a Correspondent based in Singapore\nThe Financial Times is hiring a Correspondent based in Singapore to cover the city-state and Southeast Asia. They will report on investment banks, commodity trading, local politics, and the region\u2019s semiconductor industry, while writing across news, analysis, and features. Candidates should have e...\nDetails and pitch contact here\nMS NOW Digital\n$115,000-$130,000\nHiring a Weekend Editor based in NYC or DC to coordinate breaking news coverage.\nMS NOW Digital is hiring a Weekend Editor based in NYC or DC to coordinate breaking news coverage. They will lead weekend news coverage, coordinate with bureau and breaking news teams, and edit and mentor reporters. Candidates should have seven years of experience in a newsroom environment, seven ye...\nDetails and pitch contact here\nThe New York Times\n$120,000-$140,000\nHiring an Assistant Editor, Visuals based in Seoul, South Korea\nThe New York Times is hiring an Assistant Editor, Visuals based in Seoul, South Korea to lead visual journalism across Asia. They will collaborate with international editors to drive visual coverage, coordinate multimedia projects, and edit visual stories. Candidates should have strong news judgment...\nDetails and pitch contact here\nBon App\u00e9tit\n$92,000-$140,000\nHiring a Senior Test Kitchen Editor based in NYC\nBon App\u00e9tit is hiring a Senior Test Kitchen Editor based in NYC to conceive, develop, and execute original recipes and culinary content across digital, print, and video platforms. They will set recipe lineups across columns, manage recipe development workflows from ideation through packaging, colla...\nDetails and pitch contact here\nWired\n$80,000-$165,000\nHiring a Features Editor based in NYC, Los Angeles, or San Francisco\nWIRED is hiring a Features Editor based in NYC, Los Angeles, or San Francisco to assign and edit ambitious longform narratives and multi-platform projects. They will conceive story ideas, evaluate pitches from staff and freelance writers, guide reporting and structure longform narratives, oversee pr...\nDetails and pitch contact here\nLookout Santa Cruz\n$90,000-$110,000\nHiring a Senior News Editor based in Santa Cruz, CA\nLookout Santa Cruz is hiring a Senior News Editor based in Santa Cruz, CA to lead its daily editorial operations and shape news coverage across the county. They will run daily news meetings, assign and edit stories for accuracy and clarity, coach and mentor reporters, guide enterprise and accountabi...\nDetails and pitch contact here\nCNBC\n$100,000-$130,000\nHiring an Editor based in NYC for Mad Money with Jim Cramer\nCNBC is hiring an Editor based in NYC for Mad Money with Jim Cramer to shape and prepare coverage of business, markets, technology, and economic stories. They will edit scripts, research companies and markets, and coordinate with CNBC\u2019s production teams. Candidates should have five or more years o...\nDetails and pitch contact here\nNPR\n$216,000-$243,000\nHiring a Vice President, Marketing Strategy based in NYC\nNPR is hiring a Vice President, Marketing Strategy based in NYC to lead the operational planning and execution of comprehensive marketing strategies across podcasts, programming, and digital platforms. They will direct audience development initiatives, establish messaging frameworks and KPIs to laun...\nDetails and pitch contact here"
-    }
-  ],
+  "newsletters": [],
   "jobs": [
     {
-      "title": "News Reporter",
-      "employer": "",
-      "location": "Fl",
-      "link": "https://www.journalismjobs.com/1694391-news-reporter-vero-beach-32963-media-llc",
-      "source": "JournalismJobs",
-      "description": "JournalismJobs.com - Job Listing - News Reporter News Reporter Vero Beach 32963 Media LLC Vero Beach, Florida Save Share Facebook Twitter Linkedin Email Date Posted December 01, 2026 Industry Newspapers Specialty Local News Required Education Bachelor's Degree Remote / Telecommute Hybrid Job Status Full-time Salary $50,000 to $70,000 Description: Company Description Vero Beach 32963 Media LLC is a community-focused media organization serving readers in and around the resort town of Vero Beach, Florida. The company is dedicated to delivering timely, accurate, and engaging local news coverage that reflects the interests and concerns of area residents. Its reporting spans local government, community events, business, and human-interest stories, aiming to keep the community informed and connected. Team members collaborate in a newsroom environment that values integrity, curiosity, and clear "
+      "title": "TELECOMMUNICATIONS SPECIALIST",
+      "employer": "Headquarters, Air Force Reserve Command",
+      "location": "Andrews AFB, Maryland",
+      "link": "https://www.usajobs.gov:443/job/894771200",
+      "source": "USAJobs",
+      "description": "USAJOBS - Job Announcement Skip to main content Back to results Apply Back to results TELECOMMUNICATIONS SPECIALIST Department of the Air Force Headquarters, Air Force Reserve Command Apply Print Share Save Summary This job is open to Duties Requirements How you will be evaluated Required documents How to apply Summary Click on \"Learn more about this agency\" button below to view Eligibilities being considered and other IMPORTANT information. The primary purpose of this position is: To provide systems support to Nuclear Command, Control and Communications (NC3) Weapons Systems and associated cyberspace equipment. Maintains, test operability, and reports status and maintenance activities. Learn more about this agency Summary Click on \"Learn more about this agency\" button below to view Eligibilities being considered and other IMPORTANT information. The primary purpose of this position is: T"
     },
     {
-      "title": "Communications Specialist",
-      "employer": "TalentHop",
+      "title": "Content Writer, junior - WFH",
+      "employer": "Torentify",
       "location": "United States (Remote)",
-      "link": "https://www.linkedin.com/jobs/view/4494532606/",
+      "link": "https://www.linkedin.com/jobs/view/4496778097/",
       "from_email": true,
       "source": "LinkedIn",
       "description": ""
     },
     {
-      "title": "Staff Writer, Culture & Lifestyle",
-      "employer": "Forbes Research & Insights",
-      "location": "United States (Remote)",
-      "link": "https://www.linkedin.com/jobs/view/4494540736/",
+      "title": "MSJ/Reporter",
+      "employer": "CBS News and Stations",
+      "location": "Miami, FL (On-site)",
+      "link": "https://www.linkedin.com/jobs/view/4472793600/",
       "from_email": true,
       "source": "LinkedIn",
       "description": ""
     },
     {
-      "title": "Page Six Reporter (Temporary)",
-      "employer": "New York Post",
-      "location": "New York, NY",
-      "link": "https://www.linkedin.com/jobs/view/4496373599/",
+      "title": "News Editor \u2013 Financials",
+      "employer": "Seeking Alpha",
+      "location": "United States (Remote)",
+      "link": "https://www.linkedin.com/jobs/view/4496761117/",
       "from_email": true,
       "source": "LinkedIn",
       "description": ""
