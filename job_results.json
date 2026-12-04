@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-03T06:58:20.436056",
+  "generated": "2026-12-04T14:41:16.450168",
   "count": 4,
   "dead_links_dropped": 4,
-  "off_target_dropped": 1,
+  "off_target_dropped": 2,
   "source_counts": {
     "USAJobs": 1,
     "LinkedIn": 3
@@ -12,8 +12,8 @@
       "http": "200",
       "raw": 18,
       "method": "selectors",
-      "kept": 6,
-      "found": 6,
+      "kept": 7,
+      "found": 7,
       "new": 1,
       "checked": 1,
       "final": 0
@@ -54,7 +54,7 @@
     },
     "PRSA": {
       "http": "404,200",
-      "raw": 25,
+      "raw": 27,
       "method": "sitemap",
       "kept": 4,
       "found": 4,
@@ -75,13 +75,13 @@
       "method": "rss feed",
       "kept": 3,
       "found": 3,
-      "new": 0,
-      "checked": 0,
+      "new": 1,
+      "checked": 1,
       "final": 0
     },
     "Idealist": {
       "http": "200",
-      "raw": 105,
+      "raw": 109,
       "method": "sitemap",
       "kept": 1,
       "found": 1,
@@ -91,10 +91,10 @@
     },
     "MD State Jobs": {
       "http": "200",
-      "raw": 551,
+      "raw": 557,
       "method": "anchor-scan",
-      "kept": 3,
-      "found": 3,
+      "kept": 2,
+      "found": 2,
       "new": 0,
       "checked": 0,
       "final": 0
@@ -107,9 +107,9 @@
       "note": "blocked or rate limited"
     },
     "Adzuna": {
-      "kept": 35,
-      "found": 35,
-      "new": 13,
+      "kept": 41,
+      "found": 41,
+      "new": 20,
       "checked": 4,
       "final": 0
     },
@@ -119,8 +119,8 @@
       "kept": 0
     },
     "USAJobs": {
-      "kept": 3,
-      "found": 3,
+      "kept": 4,
+      "found": 4,
       "new": 1,
       "checked": 1,
       "final": 1
@@ -130,10 +130,10 @@
       "note": "no new email (3 already read in an earlier run)"
     },
     "LinkedIn": {
-      "kept": 17,
-      "note": "3 new email(s), 17 relevant job(s) out of 18 in the alerts",
-      "found": 17,
-      "new": 8,
+      "kept": 22,
+      "note": "4 new email(s), 22 relevant job(s) out of 24 in the alerts",
+      "found": 22,
+      "new": 10,
       "checked": 3,
       "final": 3
     }
@@ -141,36 +141,36 @@
   "newsletters": [],
   "jobs": [
     {
-      "title": "TELECOMMUNICATIONS SPECIALIST",
-      "employer": "Headquarters, Air Force Reserve Command",
-      "location": "Andrews AFB, Maryland",
-      "link": "https://www.usajobs.gov:443/job/894771200",
+      "title": "Digital Communications Specialist",
+      "employer": "Air Mobility Command",
+      "location": "MacDill AFB, Florida",
+      "link": "https://www.usajobs.gov:443/job/895139800",
       "source": "USAJobs",
-      "description": "USAJOBS - Job Announcement Skip to main content Back to results Apply Back to results TELECOMMUNICATIONS SPECIALIST Department of the Air Force Headquarters, Air Force Reserve Command Apply Print Share Save Summary This job is open to Duties Requirements How you will be evaluated Required documents How to apply Summary Click on \"Learn more about this agency\" button below to view Eligibilities being considered and other IMPORTANT information. The primary purpose of this position is: To provide systems support to Nuclear Command, Control and Communications (NC3) Weapons Systems and associated cyberspace equipment. Maintains, test operability, and reports status and maintenance activities. Learn more about this agency Summary Click on \"Learn more about this agency\" button below to view Eligibilities being considered and other IMPORTANT information. The primary purpose of this position is: T"
+      "description": "USAJOBS - Job Announcement Skip to main content Back to results Apply Back to results Digital Communications Specialist Department of the Air Force Air Mobility Command 6 Force Support Squadron Apply Print Share Save Summary This job is open to Duties Requirements How you will be evaluated Required documents How to apply Summary About the position: This position will be assigned to the 6th Force Support Squadron Marketing & Publicity MacDill AFB, FL (AMC). Subject to a satisfactorily completion of a National Agency Check (NACI). Position requires a valid driver's license and a pre-employment physical. THIS IS A DRUG TESTING DESIGNATED POSITION. THE INCUMBENT IS SUBJECT TO RANDOM TESTING FOR DRUG USE. Learn more about this agency Summary About the position: This position will be assigned to the 6th Force Support Squadron Marketing & Publicity MacDill AFB, FL (AMC). Subject to a satisfacto"
     },
     {
-      "title": "Content Writer, junior - WFH",
-      "employer": "Torentify",
+      "title": "Digital Content Specialist",
+      "employer": "FAR.AI",
       "location": "United States (Remote)",
-      "link": "https://www.linkedin.com/jobs/view/4496778097/",
+      "link": "https://www.linkedin.com/jobs/view/4497233207/",
       "from_email": true,
       "source": "LinkedIn",
       "description": ""
     },
     {
-      "title": "MSJ/Reporter",
-      "employer": "CBS News and Stations",
-      "location": "Miami, FL (On-site)",
-      "link": "https://www.linkedin.com/jobs/view/4472793600/",
+      "title": "Content Creator, Sports",
+      "employer": "USA TODAY Co., Inc.",
+      "location": "United States (Remote)",
+      "link": "https://www.linkedin.com/jobs/view/4468244964/",
       "from_email": true,
       "source": "LinkedIn",
       "description": ""
     },
     {
-      "title": "News Editor \u2013 Financials",
-      "employer": "Seeking Alpha",
+      "title": "Editorial Content Producer - Sports Writer, Sports Editor",
+      "employer": "Creative Circle",
       "location": "United States (Remote)",
-      "link": "https://www.linkedin.com/jobs/view/4496761117/",
+      "link": "https://www.linkedin.com/jobs/view/4494884730/",
       "from_email": true,
       "source": "LinkedIn",
       "description": ""
