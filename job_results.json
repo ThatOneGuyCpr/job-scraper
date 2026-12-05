@@ -1,22 +1,22 @@
 {
-  "generated": "2026-12-04T14:41:16.450168",
-  "count": 4,
+  "generated": "2026-12-05T15:30:14.808752",
+  "count": 5,
   "dead_links_dropped": 4,
-  "off_target_dropped": 2,
+  "off_target_dropped": 0,
   "source_counts": {
-    "USAJobs": 1,
+    "JournalismJobs": 2,
     "LinkedIn": 3
   },
   "diagnostics": {
     "JournalismJobs": {
       "http": "200",
-      "raw": 18,
+      "raw": 17,
       "method": "selectors",
-      "kept": 7,
-      "found": 7,
-      "new": 1,
-      "checked": 1,
-      "final": 0
+      "kept": 8,
+      "found": 8,
+      "new": 2,
+      "checked": 2,
+      "final": 2
     },
     "IRE": {
       "http": "200",
@@ -54,7 +54,7 @@
     },
     "PRSA": {
       "http": "404,200",
-      "raw": 27,
+      "raw": 28,
       "method": "sitemap",
       "kept": 4,
       "found": 4,
@@ -75,13 +75,13 @@
       "method": "rss feed",
       "kept": 3,
       "found": 3,
-      "new": 1,
-      "checked": 1,
+      "new": 0,
+      "checked": 0,
       "final": 0
     },
     "Idealist": {
       "http": "200",
-      "raw": 109,
+      "raw": 119,
       "method": "sitemap",
       "kept": 1,
       "found": 1,
@@ -91,10 +91,10 @@
     },
     "MD State Jobs": {
       "http": "200",
-      "raw": 557,
+      "raw": 561,
       "method": "anchor-scan",
-      "kept": 2,
-      "found": 2,
+      "kept": 1,
+      "found": 1,
       "new": 0,
       "checked": 0,
       "final": 0
@@ -107,9 +107,9 @@
       "note": "blocked or rate limited"
     },
     "Adzuna": {
-      "kept": 41,
-      "found": 41,
-      "new": 20,
+      "kept": 35,
+      "found": 35,
+      "new": 21,
       "checked": 4,
       "final": 0
     },
@@ -121,56 +121,72 @@
     "USAJobs": {
       "kept": 4,
       "found": 4,
-      "new": 1,
-      "checked": 1,
-      "final": 1
+      "new": 0,
+      "checked": 0,
+      "final": 0
     },
     "Study Hall": {
       "kept": 0,
-      "note": "no new email (3 already read in an earlier run)"
+      "note": "1 new email(s), 0 relevant job(s), full text sent to Claude"
     },
     "LinkedIn": {
-      "kept": 22,
-      "note": "4 new email(s), 22 relevant job(s) out of 24 in the alerts",
-      "found": 22,
-      "new": 10,
+      "kept": 13,
+      "note": "3 new email(s), 13 relevant job(s) out of 17 in the alerts",
+      "found": 13,
+      "new": 7,
       "checked": 3,
       "final": 3
     }
   },
-  "newsletters": [],
+  "newsletters": [
+    {
+      "source": "Study Hall",
+      "subject": "Media Opps: Afar, Deadline, Semafor",
+      "id": "<Oo3Q3iDYQB2GlnbP1YGykg@geopod-ismtpd-32>",
+      "date": "Fri, 04 Dec 2026 17:54:51 +0000 (UTC)",
+      "body": "Media Opps: Afar, Deadline, Semafor\nA TV writer role with a salary range of $75,000 to $100,000\nDecember 04, 2026\nMedia Opps: Afar, Deadline, Semafor\nA TV writer role with a salary range of $75,000 to $100,000\nClassified Ads\nQuick note: beehiiv is running a limited-time Black Friday/Cyber Monday promotion that gives you 20% off any annual plan. Just use the code\nBFCM2026\nat checkout. Be quick, as it runs out on December 7th!\nA crucial part to running your own media project is understanding what\u2019s resonating with your audience. With beehiiv, you can get top-notch analytics on what your subscribers are gravitating towards. You can see crucial data like delivery rates, click-through-rates, and retention information.\nbeehiiv\n\u2019s tools give you the knowledge you need to ensure you\u2019re creating content that\u2019s making a lasting impact. This is the perfect time to get a headstart on next year\u2019s milestones.\nICYMI: Interview with Nate Rogers\u2026 Now On YouTube!\nHow A Celebrity Profile Went Off The Rails ft. Nate Rogers\nNate Rogers discussed his experience profiling actor Jason Lee, and talked about how the incident is indicative of a broader trend in entertainment journalism. Watch\nhere\n.\nThe listings are now posted throughout the week on our\nOpportunity Finder\n.\nIf you have any technical questions or want to submit an opportunity m, please email \u2018\nsupport AT studyhall DOT xyz\nwith \u201cOpps:\u201d in the subject line.\nPlease note:\nAnything marked as \u201c\nNEW\n\u201d is from the past seven days and is included alongside newly added opps (but more than one week old). Finally, old opps from previous issues with upcoming deadlines are listed at the end of the newsletter.\nCALLS FOR PITCHES\nPlease note:\nWe are not endorsing every publication or company listed here. Engaging with a publication or company is entirely up to the reader. We currently sort each section from the most to least recently posted.\nFinal note:\nBefore pitching,\nalways\ncheck the links to confirm the opportunities are still available.\nTIME-SENSITIVE PITCH CALLS\nNEW:\n-Afar is\naccepting pitches\nfor its quarterly print magazine and digital site exploring impactful, immersive travel storytelling. Contributors will write reported features, personal essays, destination guides, culinary and design columns, photo essays, and travel news stories centered on places and the people who live there. Summer 2027 print pitches\nopen through Dec. 15\n. Pay starts at $0.50 per word for digital stories and $1 per word for print features, with flat rates ranging from $300 to $3,000 depending on the print rubric. Pitch through the submission form for print magazine rubrics or email the appropriate beat editor listed in the guidelines for digital coverage and photo essays. See our\nOpps Finder listing\nfor more info.\n(Dec 01)\n-Floodlight is\ncalling for pitches\nfor 1,000 to 2,000-word investigations into the plastics industry. Contributors will pursue clear accountability angles examining plastic pollution, public health effects, industry lobbying, disinformation, and greenwashing, with priority given to stories highlighting environmental injustices affecting vulnerable communities. The publication is seeking freelance journalists with relevant writing samples to deliver thoroughly fact-checked stories\nslated for January publication\n. Pay is $2 per word. See our\nOpps Finder listing\nfor more info.\n(Nov 25)\nEVERGREEN PITCH CALLS\n-Aftermath is always looking for pitches of investigative or reported stories and stories that include the voices of players, workers, and community members. They are especially interested in essays that connect games, technology, and the internet to politics, current events, cultural trends, and other areas. They are open to experimental formats that tell stories in ways beyond text. The rate is $300 for shorter pieces, and $500 for more in-depth reporting and analysis. Send pitches to\nfreelance@aftermath.site\n. See our\nOpps Finder listing\nfor more info.\n(Nov 24)\n-The Nerve is always\nlooking for pitches\nof \u201cinvestigations, which tend to be around the dangers of big tech, the rise of the hard right and the climate emergency.\u201d They also publish \u201cfeature articles that fit within our core areas: culture in its broadest baggiest sense, politics and technology or articles that sit at the intersection of these main areas.\u201d The rate is $1.25 per word, paid on publication.\u201d Send pitches to\nthenerve.news@gmail.com\n. See our\nOpps Finder listing\nfor more info.\n(Nov 24)\n-Balls & Strikes is always\nlooking for pitches\nof stories about the Supreme Court, the legal profession, the federal judiciary, and election-denying judges. \u201cIf you have a story idea in our wheelhouse, please email me at\npitches@ballsandstrikes.org\nso that I can pay you money to write it.\u201d The rate is $300 for 800-1,000 words. Send pitches to\npitches@ballsandstrikes.org\n. See our\nOpps Finder listing\nfor more info.\n(Nov 23)\n-Chicago Media Journal is always\nlooking for pitches\nof articles about: Chicago-area media news. Profiles of journalists and other people who work in or are otherwise involved with local media. Profiles of media outlets, journalism organizations, schools, foundations that fund journalism, etc. Feature articles about issues affecting Chicago media, how media outlets cover certain issues and topics, and industry initiatives and practices. Coverage of media-related studies, impact reports and other informative items. Coverage of panels, forums, conventions and award shows. Media criticism and/or analysis. Articles about resources such as co-working spaces, media workshops, scholarships, fellowships, etc. Journalism-related photo essays. Anything related to Chicago media that doesn\u2019t fall into the above categories.\u201d The rate is 150-200 per story. Send pitches to\nigorsstudenkov@gmail.com\n. See our\nOpps Finder listing\nfor more info.\n(Nov 24)\nFELLOWSHIPS, INTERNSHIPS, AND RESIDENCIES\nNEW:\n-UC Berkeley is\naccepting applications\nfor the Ferriss-UC Berkeley Psychedelic Journalism Fellowship, which supports journalists producing in-depth print and audio reporting on the science, policy, business, and culture of psychedelics. The program awards eight $10,000 reporting fellowships and two $15,000 investigative reporting fellowships annually. Applicants should have compelling, underreported story ideas grounded in political, economic, scientific, or cultural contexts. Journalists of all nationalities and backgrounds are eligible. Fellowships provide $10,000 or $15,000.\nApply through the\nfellowship page\nby January 31.\nSee our\nOpps Finder listing\nfor more info.\n(Dec 03)\nFULL-TIME JOURNALISM JOBS\nNEW YORK CITY\nNEW:\n-Semafor is\nhiring\na Senior Editor, Business and Finance, based in NYC to edit major stories and help lead coverage of global finance, including private investing, hedge funds, banking, deals, and private equity. They will edit scoops and analysis, oversee the business and finance briefings, coordinate coverage across the global newsroom, and develop audience and distribution strategies. Candidates should have at least eight years of journalism experience, a strong background editing business and finance coverage, and experience managing and coaching journalists. The salary range is $150,000 to $200,000. See our\nOpps Finder listing\nfor more info.\n(Dec 03)\nNEW:\n-Semafor is\nhiring\na Business and Finance Reporter based in NYC to break major stories across Wall Street and global markets, including private credit, hedge funds, private equity, banking, and prediction markets. They will develop senior-level sources, write scoops and reported analysis, help expand Semafor\u2019s business briefing into a daily publication, and contribute to interviews, live events, and media appearances. Candidates should have at least five years of reporting experience, a strong track record of breaking Wall Street stories, and the ability to write authoritative analysis with a distinct point of view. The salary range is $140,000 to $200,000. See our\nOpps Finder listing\nfor more info.\n(Dec 03)\nNEW:\nThe Financial Times is\nhiring\na US Consulting Industry Reporter based in NYC to cover the consulting industry and produce a newsletter for early-career consultants. They will pitch and report news on the consulting sector, write pithy entries for a weekly newsletter, and develop social media content. Candidates should have experience in business journalism, strong source-building skills, and the ability to work weekend shifts. The salary range is $75,000 to $90,000. See our\nOpps Finder listing\nfor more info.\n(Dec 03)\nNEW:\n-Vox Media is\nhiring\nan Executive Producer for America, Actually based in NYC to lead the editorial direction, production, and multi-platform growth of Vox\u2019s politics podcast ahead of the 2028 presidential election. They will shape episode formats and guest strategy across both political parties, oversee weekly audio, full-length video, and social clip production alongside a supervising producer, manage producers, video staff, budgets, and schedules, collaborate with politics and standards editors on fact-checking and fairness, and partner with social, YouTube, audience, and membership teams on packaging and exclusive content. The salary range is $130,000 to $150,000. See our\nOpps Finder listing\nfor more info.\n(Dec 01)\nNEW:\n-GQ is\nhiring\na Commerce Writer, Lifestyle based in NYC to produce commerce and service journalism focused on grooming, wellness, fitness, and lifestyle. They will test products and experiences firsthand, write reviews, evergreen guides, reported features, and newsletter copy, create social-first and short-form video content, apply SEO and GEO best practices while tracking commerce performance data, and maintain relationships with brands, experts, and PR contacts. The salary range is $75,000 to $83,000 and this is a guild position. See our\nOpps Finder listing\nfor more info.\n(Dec 01)\nNEW:\n-The Washington Post is\nhiring\na Creative Strategist based in NYC to develop strategic client proposals and pitch custom content partnerships. They will ideate integrated marketing solutions, translate RFPs into creative strategies, and manage cross-functional collaboration across sales and editorial teams. The salary range is $74,000 to $111,000. See our\nOpps Finder listing\nfor more info.\n(Dec 01)\nNEW:\n-The New York Times is\nhiring\na Graphics Director for Opinion based in NYC to lead the Opinion Graphics team in creating data-driven visual journalism. They will pitch and produce interactive and static visualizations, collaborate with Opinion contributors, and manage a small team of visual journalists. Candidates should have 10 or more years of journalism experience, expertise in visual software and front-end web development, and experience managing multidisciplinary teams. The salary range is $190,000 to $220,000. See our\nOpps Finder listing\nfor more info.\n(Nov 30)\nNEW:\n-The Financial Times is\nhiring\na US Markets Editor based in NYC to lead coverage of the Treasury market and US dollar. They will deliver agenda-setting stories on major market developments, spot emerging trends in capital markets, and collaborate with global news desks to break news behind the scenes. Candidates should have a proven track record of breaking stories on a competitive beat and strong writing skills to break down technical jargon for a general business audience. The salary range is $145,000 to $175,000.\nApply by December 9.\nSee our\nOpps Finder listing\nfor more info.\n(Nov 30)\nNEW:\n-The Financial Times is\nhiring\na US Technology News Editor based in NYC to oversee tech coverage in the US and work on the broader US report as part of the New York news desk. They will help edit and commission the San Francisco bureau, coordinate with the London tech desk, and manage a global tech network. Candidates should have sound news judgment, strong writing and editing skills, and experience handling complex tech stories. The salary range is $115,000 to $145,000.\nApply by December 9.\nSee our\nOpps Finder listing\nfor more info.\n(Nov 30)\n-Vox Media is\nhiring\na Head of Podcast Growth & Operations based in NYC to own the growth, business performance, and operations for three distinct groups of shows and talent in its portfolio: business, tech, and leadership; news, politics, and current affairs; and lifestyle, culture, and sports. They will set growth strategy and execution roadmaps, drive cross-functional progress, and own the category P&L and budgeting. Candidates should have experience leading cross-functional teams, owning a P&L in media or podcasting, and managing high-profile talent relationships.The salary range is $150,000 to $250,000. See our\nOpps Finder listing\nfor more info.\n(Nov 24)\n-The New York Times is\nhiring\na Graphics/Multimedia Editor based in NYC to report, design, and create graphics and multimedia stories, with a primary focus on breaking news and fast-turn news response. They will execute visual coverage on major breaking stories, produce maps, charts, and interactive graphics on deadline, and collaborate with Graphics colleagues and newsroom journalists. Candidates should have five or more years of professional experience producing visual journalism and expertise in visual software and front-end web development tools. The salary range is $113,945.85 to $136,000. See our\nOpps Finder listing\nfor more info.\n(Nov 24)\n-MarketWatch is\nhiring\na Social Video Journalist based in NYC to produce short-form vertical video for social platforms. They will pitch, shoot, and edit financial and market stories, appear on camera, and adapt long-form content for scrolling audiences. Candidates should have two or more years of experience creating vertical video for social media, expertise in Adobe Premiere and After Effects, and a deep knowledge of platform-specific trends. The salary is $85,000 to $110,000. See our\nOpps Finder listing\nfor more info.\n(Nov 23)\n-People Inc. is\nhiring\nan Art Director based in NYC to lead visual development for paid memberships and premium products. They will create identity systems, integrated marketing campaigns, and scalable creative systems for initiatives like Southern Living Insiders. Candidates should have five to ten years of design experience, three to five years as an art director, and strong brand and marketing campaign design skills. The salary is $90,000 to $110,000. See our\nOpps Finder listing\nfor more info.\n(Nov 23)\n-The New York Times is\nhiring\na Graphics Multimedia Editor, Immersive Researcher based in NYC to explore how Web XR can expand the possibilities of journalism and visual storytelling. They will conduct technical experiments across immersive formats, develop methods for translating complex environmental data into 3D experiences, and document technical findings for the wider creative ecosystem. Candidates should have three or more years of relevant professional experience, a portfolio of 3D/immersive work, and expertise in 3D modeling, optimization, and animation. The salary is $63 to $93 per hour. See our\nOpps Finder listing\nfor more info.\n(Nov 23)\nWASHINGTON, DC\nNEW:\n-Semafor is\nhiring\na Washington Editor based in Washington, DC, to lead fast-paced political and government coverage. They will assign, write, and edit daily stories and newsletter items, manage longer-term editorial projects, coordinate cross-beat reporting, and help plan and moderate live journalism events. Candidates should have at least five years of Washington journalism experience, strong breaking-news and editing skills, and experience moderating live interviews. The salary range is $140,000 to $180,000. See our\nOpps Finder listing\nfor more info.\n(Dec 03)\nNEW:\n-The Washington Post is\nhiring\na Print Desk Editor based in DC to shape and produce print editions for readers in the Washington region and across the country. They will select content for daily and weekly editions, assemble print pages, edit stories for length and clarity, write headlines, and collaborate with designers on page layouts. Candidates should have strong news judgment, experience editing stories under deadline, and excellent headline writing and visual presentation skills. The salary range is $82,600 to $123,800.\nApply by December 10.\nSee our\nOpps Finder listing\nfor more info.\n(Dec 02)\nNEW:\n-The Washington Post is\nhiring\na Senior Editor, Print Desk based in Washington, DC to lead print planning and production across its publications. They will supervise Print Section Editors, oversee daily and long-term editorial planning, coordinate with News Hub editors, edit stories, write headlines, and develop special editions and coverage plans. Candidates should have substantial journalism and editing experience, a track record of managing journalists, and exceptional organizational skills and news judgment. The salary range is $154,000 to $200,000.\nApply by December 13.\nSee our\nOpps Finder listing\nfor more info.\n(Dec 02)\nNEW:\n-The Washington Post is\nhiring\na breaking news reporter based in Washington, DC to cover major local developments and chronicle the culture and daily life of the Washington region. They will report breaking news across DC, Maryland and Virginia, produce live coverage and quick-turn enterprise stories, and write reported obituaries of consequential local figures. Candidates should have strong reporting and writing skills in a fast-paced news environment, excellent news judgment, and experience producing accurate, compelling stories on deadline. The salary range is $73,600 to $110,400.\nApply by December 15.\nSee our\nOpps Finder listing\nfor more info:\n(Dec 02)\nNEW:\n-Axios is\nhiring\na Politics Enterprise Editor based in Washington, DC to set the agenda for its political coverage and develop distinctive, high-impact enterprise journalism. They will generate original story ideas, work with reporters to land major scoops, and identify opportunities for collaboration across the politics team and newsroom. Candidates should have reporting experience in a fast-paced news environment, a track record of landing major scoops, and strong writing skills for digital and newsletter formats. The salary range is $150,000 to $200,000. See our\nOpps Finder listing\nfor more info.\n(Dec 02)\nNEW:\n-NBCUniversal is\nhiring\na VP, News Standards based in Washington, DC to lead the development and implementation of news standards and practices for NBC News and MSNBC. They will oversee the News Standards and Practices department, manage the review of news content, and ensure compliance with journalistic standards. Candidates should have at least 15 years of experience in news, including 10 years in leadership roles, and a deep understanding of broadcast and digital journalism. The salary range is $200,000 to $250,000. See our\nOpps Finder listing\nfor more info.\n(Nov 30)\n-The Washington Post is\nhiring\na Justice Reporter based in Washington, DC to cover the Department of Justice, the FBI, and other federal law enforcement agencies. They will break news on investigations and prosecutions, develop sources across federal law enforcement, and produce analysis on legal and investigative developments. Candidates should have a track record of high-profile scoops, knowledge of federal law enforcement, and the ability to handle sensitive sourcing. The salary range is $137,300 to $228,900. See our\nOpps Finder listing\nwith more info.\n(Nov 24)\n-DC News Now is\nhiring\na Reporter based in Washington, DC to cover the District of Columbia, Maryland, and Virginia. They will report and write news stories, pitch daily story ideas for multiple platforms, and create content for social media. Candidates should have at least two years of news reporting experience, demonstrable experience pitching and producing news stories, and fluency in English. The salary is $70,000 to $75,000. See our\nOpps Finder listing\nfor more info.\n(Nov 23)\nCALIFORNIA\nNEW:\n-Semafor is\nhiring\na Tech Reporter based in San Francisco, CA to cover the business of technology, with a focus on AI and the money, power, and politics reshaping the industry. They will produce regular scoops and analytical stories, build high-level sources across AI labs, tech companies, venture capital, and government, and contribute to newsletters, live journalism, and cross-beat coverage. Candidates should have at least five years of tech or business journalism experience, deep sourcing skills, and the ability to combine insider reporting with authoritative analysis. The salary range is $120,000 to $175,000. See our\nOpps Finder listing\nfor more info.\n(Dec 03)\nNEW:\n-Semafor is\nhiring\na Tech Editor based in San Francisco, CA to edit and lead coverage of major technology and AI stories. They will edit high-profile scoops and analysis, lead the production of daily tech briefings, coordinate coverage across the global newsroom, and develop story distribution strategies. Candidates should have at least eight years of journalism experience, experience editing technology coverage, and strong editorial judgment and leadership skills. The salary range is $130,000 to $200,000. See our\nOpps Finder listing\nfor more info.\n(Dec 03)\nNEW:\n-Deadline is\nhiring\na TV Writer based in Los Angeles, CA to cover the business of television. They will break news, report on industry trends, and cover major events. Candidates should have three to five years of reporting experience, strong writing skills, and well-connected sources within the TV industry. The salary range is $75,000 to $100,000. See our\nOpps Finder listing\nfor more info.\n(Nov 30)\nNEW:\n-TEGNA is\nhiring\na Reporter/Anchor based in San Diego, CA to cover breaking news and anchor the evening newscast. They will report from the field, file live reports, and produce digital content. Candidates should have one to three years of experience in television news, a valid driver\u2019s license, and the ability to operate a news vehicle. The salary range is $80,000 to $100,000. See our\nOpps Finder listing\nfor more info.\n(Nov 30)\n-Page Six Hollywood is\nhiring\na Reporter based in Los Angeles to cover the business of Hollywood "
+    }
+  ],
   "jobs": [
     {
-      "title": "Digital Communications Specialist",
-      "employer": "Air Mobility Command",
-      "location": "MacDill AFB, Florida",
-      "link": "https://www.usajobs.gov:443/job/895139800",
-      "source": "USAJobs",
-      "description": "USAJOBS - Job Announcement Skip to main content Back to results Apply Back to results Digital Communications Specialist Department of the Air Force Air Mobility Command 6 Force Support Squadron Apply Print Share Save Summary This job is open to Duties Requirements How you will be evaluated Required documents How to apply Summary About the position: This position will be assigned to the 6th Force Support Squadron Marketing & Publicity MacDill AFB, FL (AMC). Subject to a satisfactorily completion of a National Agency Check (NACI). Position requires a valid driver's license and a pre-employment physical. THIS IS A DRUG TESTING DESIGNATED POSITION. THE INCUMBENT IS SUBJECT TO RANDOM TESTING FOR DRUG USE. Learn more about this agency Summary About the position: This position will be assigned to the 6th Force Support Squadron Marketing & Publicity MacDill AFB, FL (AMC). Subject to a satisfacto"
+      "title": "Reporter",
+      "employer": "",
+      "location": "Remote",
+      "link": "https://www.journalismjobs.com/1694402-reporter-pittsburgh-business-times",
+      "source": "JournalismJobs",
+      "description": "JournalismJobs.com - Job Listing - Reporter Reporter Pittsburgh Business Times Pittsburgh, Pennsylvania Save Share Facebook Twitter Linkedin Email Apply Now Date Posted December 04, 2026 Industry Digital Media Specialty Business Remote / Telecommute Hybrid Job Status Full-time Salary Not Specified Description: Job Overview The Pittsburgh Business Times is seeking a reporter to join our newsroom. Our reporters must be competitive, nimble and driven to break news about the most important industries, companies and people in the region. They are expected to provide forward-looking business intelligence to savvy readers who will use it to grow their businesses and/or advance their careers. Our content gives them a leg up on their competitors, connects them with decision-makers and delineates growth strategies that work from those that don't. This usually entails working our source networks an"
     },
     {
-      "title": "Digital Content Specialist",
-      "employer": "FAR.AI",
+      "title": "Associate Editor",
+      "employer": "IPSY",
       "location": "United States (Remote)",
-      "link": "https://www.linkedin.com/jobs/view/4497233207/",
+      "link": "https://www.linkedin.com/jobs/view/4495727092/",
       "from_email": true,
       "source": "LinkedIn",
       "description": ""
     },
     {
-      "title": "Content Creator, Sports",
-      "employer": "USA TODAY Co., Inc.",
-      "location": "United States (Remote)",
-      "link": "https://www.linkedin.com/jobs/view/4468244964/",
+      "title": "Multimedia Journalist",
+      "employer": "",
+      "location": "Remote",
+      "link": "https://www.journalismjobs.com/1694405-multimedia-journalist-alabama-public-television",
+      "source": "JournalismJobs",
+      "description": "JournalismJobs.com - Job Listing - Multimedia Journalist Multimedia Journalist Alabama Public Television Birmingham, Alabama Save Share Facebook Twitter Linkedin Email Apply Now Date Posted December 04, 2026 Industry Television Specialty Agriculture/Farm Remote / Telecommute Hybrid Job Status Temporary/Contract Salary 56,481.60 Description: Alabama Public Television (APT) is hiring for a Multimedia Journalist (MMJ) contributor from the Southern US for Iowa PBS\u2019 Market to Market , a nationally distributed weekly journal of agriculture and rural affairs. APT is seeking a creative, mission-driven MMJ to research, produce, write, and edit compelling news packages and feature stories that bring policy, people and local impact to life on screen. What You\u2019ll Do \u25cf Produce, direct, write, edit, and deliver news and feature segments for Market to Market \u25cf Conduct research, interviews, field produc"
+    },
+    {
+      "title": "Content Editor, Member Voices",
+      "employer": "Dow Jones",
+      "location": "New York, NY",
+      "link": "https://www.linkedin.com/jobs/view/4498193970/",
       "from_email": true,
       "source": "LinkedIn",
       "description": ""
     },
     {
-      "title": "Editorial Content Producer - Sports Writer, Sports Editor",
-      "employer": "Creative Circle",
-      "location": "United States (Remote)",
-      "link": "https://www.linkedin.com/jobs/view/4494884730/",
+      "title": "US Consulting Industry Reporter",
+      "employer": "Financial Times",
+      "location": "New York, NY (Hybrid)",
+      "link": "https://www.linkedin.com/jobs/view/4498145236/",
       "from_email": true,
       "source": "LinkedIn",
       "description": ""
