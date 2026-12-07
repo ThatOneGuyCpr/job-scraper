@@ -1,15 +1,16 @@
 {
-  "generated": "2026-12-06T15:32:44.989575",
-  "count": 3,
+  "generated": "2026-12-07T19:03:31.027665",
+  "count": 4,
   "dead_links_dropped": 4,
   "off_target_dropped": 0,
   "source_counts": {
+    "MD State Jobs": 1,
     "LinkedIn": 3
   },
   "diagnostics": {
     "JournalismJobs": {
       "http": "200",
-      "raw": 14,
+      "raw": 11,
       "method": "selectors",
       "kept": 5,
       "found": 5,
@@ -80,7 +81,7 @@
     },
     "Idealist": {
       "http": "200",
-      "raw": 111,
+      "raw": 110,
       "method": "sitemap",
       "kept": 1,
       "found": 1,
@@ -90,13 +91,13 @@
     },
     "MD State Jobs": {
       "http": "200",
-      "raw": 559,
+      "raw": 573,
       "method": "anchor-scan",
-      "kept": 1,
-      "found": 1,
-      "new": 0,
-      "checked": 0,
-      "final": 0
+      "kept": 2,
+      "found": 2,
+      "new": 1,
+      "checked": 1,
+      "final": 1
     },
     "ONA Career Center": {
       "http": "403",
@@ -106,9 +107,9 @@
       "note": "blocked or rate limited"
     },
     "Adzuna": {
-      "kept": 31,
-      "found": 31,
-      "new": 18,
+      "kept": 29,
+      "found": 29,
+      "new": 14,
       "checked": 4,
       "final": 0
     },
@@ -118,8 +119,8 @@
       "kept": 0
     },
     "USAJobs": {
-      "kept": 4,
-      "found": 4,
+      "kept": 3,
+      "found": 3,
       "new": 0,
       "checked": 0,
       "final": 0
@@ -130,7 +131,7 @@
     },
     "LinkedIn": {
       "kept": 13,
-      "note": "3 new email(s), 13 relevant job(s) out of 18 in the alerts",
+      "note": "4 new email(s), 13 relevant job(s) out of 17 in the alerts",
       "found": 13,
       "new": 7,
       "checked": 3,
@@ -140,28 +141,36 @@
   "newsletters": [],
   "jobs": [
     {
-      "title": "Digital Communications Coordinator - Epson Tour",
-      "employer": "LPGA",
-      "location": "United States (Remote)",
-      "link": "https://www.linkedin.com/jobs/view/4498837639/",
+      "title": "COMMUNICATIONS SPECIALIST (PUBLIC AFFAIRS SPECIALIST)",
+      "employer": "",
+      "location": "Maryland",
+      "link": "https://www.jobapscloud.com/MD/sup/bulpreview.asp?b=&R1=26&R2=001690&R3=0003",
+      "source": "MD State Jobs",
+      "description": "Job Announcement: COMMUNICATIONS SPECIALIST - State of Maryland Skip to Main Content Menu Menu Maryland.gov Phone Directory State Agencies Online Services COMMUNICATIONS SPECIALIST PUBLIC AFFAIRS SPECIALIST Recruitment # 26-001690-0003 Department DVMF Executive Direction Date Opened 12/7/2026 11:25:00 AM Filing Deadline 12/21/2026 11:59:00 PM Salary $32.47/hour Employment Type Full-Time HR Analyst Kathryn Busch Work Location Anne Arundel Telework Eligible Yes Go Back View Benefits Introduction The Maryland Department of Veterans and Military Families (DVMF) was created by the State Legislature in 1999 as an executive agency with the mission of assisting veterans, active duty service members, their families and dependents, in securing benefits earned through military service. Under the Department of Veterans and Military Families are five major programs:\u00c2 Service and Benefits Program Char"
+    },
+    {
+      "title": "Associate Producer - Schein Daily Sports Video Show",
+      "employer": "New York Post",
+      "location": "New York, NY",
+      "link": "https://www.linkedin.com/jobs/view/4446857754/",
       "from_email": true,
       "source": "LinkedIn",
       "description": ""
     },
     {
-      "title": "Content Strategy Analyst",
-      "employer": "USA TODAY Co., Inc.",
+      "title": "United States Editor",
+      "employer": "Tech Policy Press",
       "location": "United States (Remote)",
-      "link": "https://www.linkedin.com/jobs/view/4497369168/",
+      "link": "https://www.linkedin.com/jobs/view/4497710060/",
       "from_email": true,
       "source": "LinkedIn",
       "description": ""
     },
     {
-      "title": "Staff Writer, SMB (Remote)",
-      "employer": "Forbes Advisor",
-      "location": "Wilmington, DE (Remote)",
-      "link": "https://www.linkedin.com/jobs/view/4482169948/",
+      "title": "Content Marketing Editor",
+      "employer": "Bisnow",
+      "location": "United States (Remote)",
+      "link": "https://www.linkedin.com/jobs/view/4498841611/",
       "from_email": true,
       "source": "LinkedIn",
       "description": ""
