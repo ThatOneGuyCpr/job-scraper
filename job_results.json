@@ -1,19 +1,19 @@
 {
-  "generated": "2026-12-07T19:03:31.027665",
+  "generated": "2026-12-08T18:06:39.712864",
   "count": 4,
   "dead_links_dropped": 4,
   "off_target_dropped": 0,
   "source_counts": {
-    "MD State Jobs": 1,
+    "Study Hall": 1,
     "LinkedIn": 3
   },
   "diagnostics": {
     "JournalismJobs": {
       "http": "200",
-      "raw": 11,
+      "raw": 12,
       "method": "selectors",
-      "kept": 5,
-      "found": 5,
+      "kept": 4,
+      "found": 4,
       "new": 0,
       "checked": 0,
       "final": 0
@@ -54,7 +54,7 @@
     },
     "PRSA": {
       "http": "404,200",
-      "raw": 26,
+      "raw": 28,
       "method": "sitemap",
       "kept": 4,
       "found": 4,
@@ -73,15 +73,15 @@
       "http": "200",
       "raw": 25,
       "method": "rss feed",
-      "kept": 3,
-      "found": 3,
+      "kept": 2,
+      "found": 2,
       "new": 0,
       "checked": 0,
       "final": 0
     },
     "Idealist": {
       "http": "200",
-      "raw": 110,
+      "raw": 115,
       "method": "sitemap",
       "kept": 1,
       "found": 1,
@@ -91,13 +91,13 @@
     },
     "MD State Jobs": {
       "http": "200",
-      "raw": 573,
+      "raw": 577,
       "method": "anchor-scan",
       "kept": 2,
       "found": 2,
-      "new": 1,
-      "checked": 1,
-      "final": 1
+      "new": 0,
+      "checked": 0,
+      "final": 0
     },
     "ONA Career Center": {
       "http": "403",
@@ -107,9 +107,9 @@
       "note": "blocked or rate limited"
     },
     "Adzuna": {
-      "kept": 29,
-      "found": 29,
-      "new": 14,
+      "kept": 34,
+      "found": 34,
+      "new": 11,
       "checked": 4,
       "final": 0
     },
@@ -126,51 +126,64 @@
       "final": 0
     },
     "Study Hall": {
-      "kept": 0,
-      "note": "no new email (3 already read in an earlier run)"
+      "kept": 1,
+      "note": "1 new email(s), 1 relevant job(s), full text sent to Claude",
+      "found": 1,
+      "new": 1,
+      "checked": 1,
+      "final": 1
     },
     "LinkedIn": {
-      "kept": 13,
-      "note": "4 new email(s), 13 relevant job(s) out of 17 in the alerts",
-      "found": 13,
-      "new": 7,
+      "kept": 4,
+      "note": "3 new email(s), 4 relevant job(s) out of 10 in the alerts",
+      "found": 4,
+      "new": 3,
       "checked": 3,
       "final": 3
     }
   },
-  "newsletters": [],
+  "newsletters": [
+    {
+      "source": "Study Hall",
+      "subject": "Reporting on West Bank Settlers",
+      "id": "<tbLW9ENcRfOryg_1xlvhMg@geopod-ismtpd-129>",
+      "date": "Mon, 07 Dec 2026 20:14:24 +0000 (UTC)",
+      "body": "Reporting on West Bank Settlers\nAn interview with Jasper Nathaniel\nDecember 07, 2026\nReporting on West Bank Settlers\nAn interview with Jasper Nathaniel\nClassified Ads\nQuick note: beehiiv is running a limited-time Black Friday/Cyber Monday promotion that gives you 20% off any annual plan. Just use the code\nBFCM2026\nat checkout. Be quick, as it runs out on December 7th!\nA crucial part to running your own media project is understanding what\u2019s resonating with your audience. With beehiiv, you can get top-notch analytics on what your subscribers are gravitating towards. You can see crucial data like delivery rates, click-through-rates, and retention information.\nbeehiiv\n\u2019s tools give you the knowledge you need to ensure you\u2019re creating content that\u2019s making a lasting impact. This is the perfect time to get a headstart on next year\u2019s milestones.\nInterview with Jasper Nathaniel\nOn the latest podcast\nepisode\n, Jasper Nathaniel, an independent journalist who writes a\nSubstack newsletter\n, discussed his experience doing on the ground reporting in the occupied West Bank. Nathaniel recounted his experience being arrested by Israeli police and explained how being an independent reporter allows him to offer a different perspective. In addition, Nathaniel discussed how he protects Palestinian sources and the ethics of journalism.\nListen\nhere\nand watch on\nYouTube\n.\nBanned From the West Bank: Reporting on Settlers ft. Jasper Nathaniel\nPodcast Episode \u00b7 The Study Hall Podcast \u00b7 December 7 \u00b7 47m\nApple Podcasts"
+    }
+  ],
   "jobs": [
     {
-      "title": "COMMUNICATIONS SPECIALIST (PUBLIC AFFAIRS SPECIALIST)",
+      "title": "Substack newsletter",
       "employer": "",
-      "location": "Maryland",
-      "link": "https://www.jobapscloud.com/MD/sup/bulpreview.asp?b=&R1=26&R2=001690&R3=0003",
-      "source": "MD State Jobs",
-      "description": "Job Announcement: COMMUNICATIONS SPECIALIST - State of Maryland Skip to Main Content Menu Menu Maryland.gov Phone Directory State Agencies Online Services COMMUNICATIONS SPECIALIST PUBLIC AFFAIRS SPECIALIST Recruitment # 26-001690-0003 Department DVMF Executive Direction Date Opened 12/7/2026 11:25:00 AM Filing Deadline 12/21/2026 11:59:00 PM Salary $32.47/hour Employment Type Full-Time HR Analyst Kathryn Busch Work Location Anne Arundel Telework Eligible Yes Go Back View Benefits Introduction The Maryland Department of Veterans and Military Families (DVMF) was created by the State Legislature in 1999 as an executive agency with the mission of assisting veterans, active duty service members, their families and dependents, in securing benefits earned through military service. Under the Department of Veterans and Military Families are five major programs:\u00c2 Service and Benefits Program Char"
+      "location": "",
+      "from_email": true,
+      "link": "https://link.mail.beehiiv.com/ss/c/u001.qEw6CrG0ahPmHNM5ElDsfFO_FCs6M60zF5pM-z8swwLbFyvW0n18mNQa8Bfn7ZhwCVeN5u8kKvdXCrlQcnULFa6wYkZHviHdrJno6PJHFXTbYLPHUhBS6FvchAzo0xG3rDGqOhtLAgGpo-KeuLB3qmUBX3m27Zday6XI2a5vtcMKMCrsBbl6nUKFMaXhc9pPGShflwGxF4XOA66NFEUM9jRmXMhq2owGs4kq0jC_dxAqgBiV8bH3f6oZ8k3VzJ04/4wd/LcWCeZkTQCewGyRGZX4qjg/h5/h001.8xuVOVbx9oQOJZE6iNySLsodjoF0PudReqngZ6vlChQ",
+      "source": "Study Hall",
+      "description": ""
     },
     {
-      "title": "Associate Producer - Schein Daily Sports Video Show",
-      "employer": "New York Post",
-      "location": "New York, NY",
-      "link": "https://www.linkedin.com/jobs/view/4446857754/",
+      "title": "Digital Content Specialist",
+      "employer": "TalentHop",
+      "location": "United States (Remote)",
+      "link": "https://www.linkedin.com/jobs/view/4496438872/",
       "from_email": true,
       "source": "LinkedIn",
       "description": ""
     },
     {
-      "title": "United States Editor",
-      "employer": "Tech Policy Press",
-      "location": "United States (Remote)",
-      "link": "https://www.linkedin.com/jobs/view/4497710060/",
+      "title": "M&A Reporter US - Intelligence Origination (Entry-level position)",
+      "employer": "Gain",
+      "location": "New York, NY (Hybrid)",
+      "link": "https://www.linkedin.com/jobs/view/4499247166/",
       "from_email": true,
       "source": "LinkedIn",
       "description": ""
     },
     {
-      "title": "Content Marketing Editor",
-      "employer": "Bisnow",
-      "location": "United States (Remote)",
-      "link": "https://www.linkedin.com/jobs/view/4498841611/",
+      "title": "Multimedia Producer",
+      "employer": "Financial Times",
+      "location": "New York, NY (Hybrid)",
+      "link": "https://www.linkedin.com/jobs/view/4499289114/",
       "from_email": true,
       "source": "LinkedIn",
       "description": ""
