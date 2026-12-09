@@ -1,22 +1,25 @@
 {
-  "generated": "2026-12-08T18:06:39.712864",
-  "count": 4,
-  "dead_links_dropped": 4,
-  "off_target_dropped": 0,
+  "generated": "2026-12-09T20:36:31.901478",
+  "count": 7,
+  "dead_links_dropped": 3,
+  "off_target_dropped": 2,
   "source_counts": {
+    "USAJobs": 1,
     "Study Hall": 1,
-    "LinkedIn": 3
+    "LinkedIn": 3,
+    "JournalismJobs": 1,
+    "Adzuna": 1
   },
   "diagnostics": {
     "JournalismJobs": {
       "http": "200",
-      "raw": 12,
+      "raw": 17,
       "method": "selectors",
-      "kept": 4,
-      "found": 4,
-      "new": 0,
-      "checked": 0,
-      "final": 0
+      "kept": 6,
+      "found": 6,
+      "new": 2,
+      "checked": 2,
+      "final": 1
     },
     "IRE": {
       "http": "200",
@@ -44,7 +47,7 @@
     },
     "SPJ": {
       "http": "200",
-      "raw": 18,
+      "raw": 20,
       "method": "sitemap",
       "kept": 3,
       "found": 3,
@@ -54,7 +57,7 @@
     },
     "PRSA": {
       "http": "404,200",
-      "raw": 28,
+      "raw": 27,
       "method": "sitemap",
       "kept": 4,
       "found": 4,
@@ -81,37 +84,37 @@
     },
     "Idealist": {
       "http": "200",
-      "raw": 115,
+      "raw": 116,
       "method": "sitemap",
+      "kept": 2,
+      "found": 2,
+      "new": 1,
+      "checked": 1,
+      "final": 0
+    },
+    "MD State Jobs": {
+      "http": "200",
+      "raw": 585,
+      "method": "anchor-scan",
       "kept": 1,
       "found": 1,
       "new": 0,
       "checked": 0,
       "final": 0
     },
-    "MD State Jobs": {
-      "http": "200",
-      "raw": 577,
-      "method": "anchor-scan",
-      "kept": 2,
-      "found": 2,
-      "new": 0,
-      "checked": 0,
-      "final": 0
-    },
     "ONA Career Center": {
-      "http": "403",
+      "http": "202",
       "raw": 0,
       "kept": 0,
       "method": "none",
-      "note": "blocked or rate limited"
+      "note": "http 202"
     },
     "Adzuna": {
-      "kept": 34,
-      "found": 34,
-      "new": 11,
+      "kept": 35,
+      "found": 35,
+      "new": 16,
       "checked": 4,
-      "final": 0
+      "final": 1
     },
     "The Muse": {
       "http": 404,
@@ -119,11 +122,11 @@
       "kept": 0
     },
     "USAJobs": {
-      "kept": 3,
-      "found": 3,
-      "new": 0,
-      "checked": 0,
-      "final": 0
+      "kept": 5,
+      "found": 5,
+      "new": 1,
+      "checked": 1,
+      "final": 1
     },
     "Study Hall": {
       "kept": 1,
@@ -134,10 +137,10 @@
       "final": 1
     },
     "LinkedIn": {
-      "kept": 4,
-      "note": "3 new email(s), 4 relevant job(s) out of 10 in the alerts",
-      "found": 4,
-      "new": 3,
+      "kept": 17,
+      "note": "3 new email(s), 17 relevant job(s) out of 18 in the alerts",
+      "found": 17,
+      "new": 9,
       "checked": 3,
       "final": 3
     }
@@ -145,45 +148,69 @@
   "newsletters": [
     {
       "source": "Study Hall",
-      "subject": "Reporting on West Bank Settlers",
-      "id": "<tbLW9ENcRfOryg_1xlvhMg@geopod-ismtpd-129>",
-      "date": "Mon, 07 Dec 2026 20:14:24 +0000 (UTC)",
-      "body": "Reporting on West Bank Settlers\nAn interview with Jasper Nathaniel\nDecember 07, 2026\nReporting on West Bank Settlers\nAn interview with Jasper Nathaniel\nClassified Ads\nQuick note: beehiiv is running a limited-time Black Friday/Cyber Monday promotion that gives you 20% off any annual plan. Just use the code\nBFCM2026\nat checkout. Be quick, as it runs out on December 7th!\nA crucial part to running your own media project is understanding what\u2019s resonating with your audience. With beehiiv, you can get top-notch analytics on what your subscribers are gravitating towards. You can see crucial data like delivery rates, click-through-rates, and retention information.\nbeehiiv\n\u2019s tools give you the knowledge you need to ensure you\u2019re creating content that\u2019s making a lasting impact. This is the perfect time to get a headstart on next year\u2019s milestones.\nInterview with Jasper Nathaniel\nOn the latest podcast\nepisode\n, Jasper Nathaniel, an independent journalist who writes a\nSubstack newsletter\n, discussed his experience doing on the ground reporting in the occupied West Bank. Nathaniel recounted his experience being arrested by Israeli police and explained how being an independent reporter allows him to offer a different perspective. In addition, Nathaniel discussed how he protects Palestinian sources and the ethics of journalism.\nListen\nhere\nand watch on\nYouTube\n.\nBanned From the West Bank: Reporting on Settlers ft. Jasper Nathaniel\nPodcast Episode \u00b7 The Study Hall Podcast \u00b7 December 7 \u00b7 47m\nApple Podcasts"
+      "subject": "Opps of the Week: Financial Times, Playboy, The Washington Post",
+      "id": "<JR8lj8azTkW4nAkEC-Vwig@geopod-ismtpd-129>",
+      "date": "Tue, 08 Dec 2026 19:01:54 +0000 (UTC)",
+      "body": "Opps of the Week: Financial Times, Playboy, The Washington Post\nWrite about travel for $1 per word\nDecember 08, 2026\nOpps of the Week: Financial Times, Playboy, The Washington Post\nWrite about travel for $1 per word\nICYMI: Interview with Jasper Nathaniel\nOn the latest podcast\nepisode\n, Jasper Nathaniel, an independent journalist who writes a\nSubstack newsletter\n, discussed his experience doing on the ground reporting in the occupied West Bank. Nathaniel recounted his experience being arrested by Israeli police and explained how being an independent reporter allows him to offer a different perspective. In addition, Nathaniel discussed how he protects Palestinian sources and the ethics of journalism.\nListen\nhere\n.\nBanned From the West Bank: Reporting on Settlers ft. Jasper Nathaniel\nPodcast Episode \u00b7 The Study Hall Podcast \u00b7 December 7 \u00b7 47m\nApple Podcasts\nCreative Opps\nAfar\n$0.50-$1/word\nAccepting pitches for its quarterly print magazine and digital site\nAfar is accepting pitches for its quarterly print magazine and digital site exploring impactful, immersive travel storytelling. Contributors will write reported features, personal essays, destination guides, culinary and design columns, photo essays, and travel news stories centered on places and th...\nDetails and pitch contact here\nThis is just a sample of this week's new opportunities. There are more Creative listings on the\nopps finder\n.\nDeadline Approaching\nFinancial Times\n$115,000-$145,000\nHiring a US Technology News Editor based in NYC\nThe Financial Times is hiring a US Technology News Editor based in NYC to oversee tech coverage in the US and work on the broader US report as part of the New York news desk. They will help edit and commission the San Francisco bureau, coordinate with the London tech desk, and manage a global tech n...\nDetails and pitch contact here\nFinancial Times\n$145,000-$175,000\nHiring a US Markets Editor based in NYC\nThe Financial Times is hiring a US Markets Editor based in NYC to lead coverage of the Treasury market and US dollar. They will deliver agenda-setting stories on major market developments, spot emerging trends in capital markets, and collaborate with global news desks to break news behind the scenes...\nDetails and pitch contact here\nThe Washington Post\n$82,600 to $123,800\nHiring a Print Desk Editor based in DC\nThe Washington Post is hiring a Print Desk Editor based in DC to shape and produce print editions for readers in the Washington region and across the country. They will select content for daily and weekly editions, assemble print pages, edit stories for length and clarity, write headlines, and colla...\nDetails and pitch contact here\nThe New York Times\n$124,979.94-$135,000\nHiring a Senior Staff Editor, Real Estate based in NYC\nThe New York Times is hiring a Senior Staff Editor based in NYC to assign, oversee, and edit features and enterprise work for the Real Estate section. They will generate story ideas, first edit multiple stories per week, and work with staff reporters to hit their enterprise targets. Candidates shoul...\nDetails and pitch contact here\nThe New York Times\n$175,000-$195,000\nHiring an Assistant White House Editor based in Washington, DC\nThe New York Times is hiring an Assistant White House Editor based in Washington, DC to play a central role in shaping the Washington Bureau report, supporting the White House editor, and collaborating with other teams as news requires. They will manage reporters, help launch and edit news and enter...\nDetails and pitch contact here\nCentral Current\n$70,000-$85,000\nHiring an Editor-in-Chief based in Syracuse, NY\nCentral Current is hiring an Editor-in-Chief based in Syracuse, NY to set its long-term editorial vision and direct newsroom operations. They will plan the editorial calendar, serve as the primary editor across digital platforms, oversee investigative and explanatory reporting, manage the editorial...\nDetails and pitch contact here\nPlayboy\n$85,000-$100,000\nHiring a Visual Editor based in Miami Beach, FL\nPlayboy is hiring a Visual Editor based in Miami Beach, FL to help bring the brand\u2019s visual identity to life across its print magazine, website, social channels, and experiential activations. They will manage photo shoot logistics from pre-production through retouching handoffs, commission origina...\nDetails and pitch contact here\nLA Times\n$160,000-$180,000\nHiring an Investigations Editor based in El Segundo, CA\nThe Los Angeles Times is hiring an Investigations Editor based in El Segundo, CA to guide accountability and investigative journalism across all newsroom desks. They will identify and evaluate short- and long-term reporting opportunities, direct and line-edit major investigative projects, mentor wri...\nDetails and pitch contact here\nThe New York Times\n$145,000-$160,000\nHiring an Editor based in NYC to lead its weekly culture show, Cannonball.\nThe New York Times is hiring an Editor based in NYC to lead its weekly culture show, Cannonball, which debuted in 2025. The role involves serving as an editorial partner to Wesley Morris, shaping episode ideas, and managing guest booking. Candidates should have five or more years of experience editi...\nDetails and pitch contact here\nColumbia Business School\n$88,000-$102,000\nHiring a Senior Associate Director, Digital Content Editor based in NYC\nColumbia Business School is hiring a Senior Associate Director, Digital Content Editor based in NYC to bring the school\u2019s thought leadership to wider audiences across its newsletters and digital channels. They will own the daily writing, editing, and production of existing newsletters, lead the de...\nDetails and pitch contact here"
     }
   ],
   "jobs": [
+    {
+      "title": "Writer-Editor",
+      "employer": "Citizenship and Immigration Services",
+      "location": "Camp Springs, Maryland",
+      "link": "https://www.usajobs.gov:443/job/895964700",
+      "source": "USAJobs",
+      "description": "USAJOBS - Job Announcement Skip to main content Back to results Apply Back to results Writer-Editor Department of Homeland Security Citizenship and Immigration Services Management Directorate, Office of Security & Integrity Apply Print Share Save Summary This job is open to Duties Requirements How you will be evaluated Required documents How to apply Summary Protect your homeland and defend your culture. Join USCIS, America's frontline defense against illegal foreign infiltration and fraud. As a Writer-Editor , you will be responsible for drafting, editing, and maintaining agency directives, SOPs, and communications supporting security, integrity, safety, emergency, risk, and occupational health programs for the Office of Security and Integrity. Learn more about this agency Summary Protect your homeland and defend your culture. Join USCIS, America's frontline defense against illegal fore"
+    },
     {
       "title": "Substack newsletter",
       "employer": "",
       "location": "",
       "from_email": true,
-      "link": "https://link.mail.beehiiv.com/ss/c/u001.qEw6CrG0ahPmHNM5ElDsfFO_FCs6M60zF5pM-z8swwLbFyvW0n18mNQa8Bfn7ZhwCVeN5u8kKvdXCrlQcnULFa6wYkZHviHdrJno6PJHFXTbYLPHUhBS6FvchAzo0xG3rDGqOhtLAgGpo-KeuLB3qmUBX3m27Zday6XI2a5vtcMKMCrsBbl6nUKFMaXhc9pPGShflwGxF4XOA66NFEUM9jRmXMhq2owGs4kq0jC_dxAqgBiV8bH3f6oZ8k3VzJ04/4wd/LcWCeZkTQCewGyRGZX4qjg/h5/h001.8xuVOVbx9oQOJZE6iNySLsodjoF0PudReqngZ6vlChQ",
+      "link": "https://link.mail.beehiiv.com/ss/c/u001.qEw6CrG0ahPmHNM5ElDsfFO_FCs6M60zF5pM-z8swwLbFyvW0n18mNQa8Bfn7ZhwCVeN5u8kKvdXCrlQcnULFa6wYkZHviHdrJno6PJHFXTbYLPHUhBS6FvchAzo0xG31GrG_FEpPa-myAvc4kG3v5Pshyro7UwOOiJMx54VL7fPBew2pLmp03HF2F5xL8h7boF7TLsQA5t2ZrYTAg93abmUQB8O4dpu7Jkva92uDp_0IuwJULGbgN8_FqvvXbRfLVeiPh9AsRGaUuIL0ecnUwoO1Vi9JgtxmpuGRSjQB9M/4we/ZXOUkZ3KR5OYaOhx0QI9jA/h1/h001.4qzp2Q60uBTqqO4gpFx6OayWs_T_DhRplfNPuEYRUqg",
       "source": "Study Hall",
       "description": ""
     },
     {
-      "title": "Digital Content Specialist",
-      "employer": "TalentHop",
+      "title": "Communications Associate (Remote)",
+      "employer": "7Seventy Recruiting",
       "location": "United States (Remote)",
-      "link": "https://www.linkedin.com/jobs/view/4496438872/",
+      "link": "https://www.linkedin.com/jobs/view/4496495579/",
       "from_email": true,
       "source": "LinkedIn",
       "description": ""
     },
     {
-      "title": "M&A Reporter US - Intelligence Origination (Entry-level position)",
-      "employer": "Gain",
-      "location": "New York, NY (Hybrid)",
-      "link": "https://www.linkedin.com/jobs/view/4499247166/",
+      "title": "Education Reporter",
+      "employer": "",
+      "location": "Remote",
+      "link": "https://www.journalismjobs.com/1694407-education-reporter-berkeleyside",
+      "source": "JournalismJobs",
+      "description": "JournalismJobs.com - Job Listing - Education Reporter Education Reporter Berkeleyside Berkeley, California Save Share Facebook Twitter Linkedin Email Apply Now Date Posted December 04, 2026 Industry Newspapers, Digital Media Specialty Not Specified Remote / Telecommute Hybrid Job Status Full-time Salary $78,000-$90,000 Description: Berkeleyside Education Reporter Join our independent nonprofit newsroom and help Berkeley residents understand the inner workings of their K-12 school system and issues affecting youth, while also covering other important stories in the city. Berkeleyside is looking for a tenacious, versatile and experienced reporter to cover education and the challenges and triumphs of local youth in Berkeley, while also taking on other stories that span the city. About this role You will primarily cover the 9,400-student Berkeley Unified School District, reporting on how it "
+    },
+    {
+      "title": "Communications Officer",
+      "employer": "Knight Foundation",
+      "location": "Miami, FL (On-site)",
+      "link": "https://www.linkedin.com/jobs/view/4499419414/",
       "from_email": true,
       "source": "LinkedIn",
       "description": ""
     },
     {
-      "title": "Multimedia Producer",
-      "employer": "Financial Times",
-      "location": "New York, NY (Hybrid)",
-      "link": "https://www.linkedin.com/jobs/view/4499289114/",
+      "title": "Communications Specialist",
+      "employer": "State of Maryland",
+      "location": "Maryland, Anne Arundel County",
+      "link": "https://www.adzuna.com/details/5995746375",
+      "source": "Adzuna",
+      "description": "Communications Specialist Job in Maryland, MD What? Where? Search Advanced Communications Specialist \u276e back to last search State of Maryland Anne Arundel, Maryland 32.47 per hour Full time NEW Apply for this job Introduction The Maryland Department of Veterans and Military Families (DVMF) was created by the State Legislature in 1999 as an executive agency with the mission of assisting veterans, active duty service members, their families and dependents, in securing benefits earned through military service. Under the Department of Veterans and Military Families are five major programs: Service and Benefits Program Charlotte Hall Veterans Home Cemetery and Memorial Program Communications, Outreach, & Advocacy Programs Maryland Veterans Trust Fund The Department of Veterans and Military Families is seeking a contractual Communications Specialist. To apply, please submit a resume to Lindsay "
+    },
+    {
+      "title": "Staff Writer",
+      "employer": "Everyday Health Group",
+      "location": "United States (Remote)",
+      "link": "https://www.linkedin.com/jobs/view/4496806194/",
       "from_email": true,
       "source": "LinkedIn",
       "description": ""
