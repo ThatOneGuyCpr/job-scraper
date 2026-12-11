@@ -1,20 +1,20 @@
 {
-  "generated": "2026-12-10T22:24:51.645418",
+  "generated": "2026-12-11T23:15:50.869308",
   "count": 5,
   "dead_links_dropped": 4,
   "off_target_dropped": 0,
   "source_counts": {
     "JournalismJobs": 1,
-    "USAJobs": 1,
+    "Study Hall": 1,
     "LinkedIn": 3
   },
   "diagnostics": {
     "JournalismJobs": {
       "http": "200",
-      "raw": 15,
+      "raw": 12,
       "method": "selectors",
-      "kept": 5,
-      "found": 5,
+      "kept": 3,
+      "found": 3,
       "new": 1,
       "checked": 1,
       "final": 1
@@ -55,7 +55,7 @@
     },
     "PRSA": {
       "http": "404,200",
-      "raw": 25,
+      "raw": 26,
       "method": "sitemap",
       "kept": 4,
       "found": 4,
@@ -74,15 +74,15 @@
       "http": "200",
       "raw": 25,
       "method": "rss feed",
-      "kept": 2,
-      "found": 2,
+      "kept": 1,
+      "found": 1,
       "new": 0,
       "checked": 0,
       "final": 0
     },
     "Idealist": {
       "http": "200",
-      "raw": 119,
+      "raw": 124,
       "method": "sitemap",
       "kept": 2,
       "found": 2,
@@ -92,7 +92,7 @@
     },
     "MD State Jobs": {
       "http": "200",
-      "raw": 585,
+      "raw": 603,
       "method": "anchor-scan",
       "kept": 1,
       "found": 1,
@@ -108,9 +108,9 @@
       "note": "blocked or rate limited"
     },
     "Adzuna": {
-      "kept": 24,
-      "found": 24,
-      "new": 12,
+      "kept": 19,
+      "found": 19,
+      "new": 11,
       "checked": 4,
       "final": 0
     },
@@ -120,66 +120,79 @@
       "kept": 0
     },
     "USAJobs": {
-      "kept": 9,
-      "found": 9,
+      "kept": 4,
+      "found": 4,
+      "new": 0,
+      "checked": 0,
+      "final": 0
+    },
+    "Study Hall": {
+      "kept": 1,
+      "note": "1 new email(s), 1 relevant job(s), full text sent to Claude",
+      "found": 1,
       "new": 1,
       "checked": 1,
       "final": 1
     },
-    "Study Hall": {
-      "kept": 0,
-      "note": "no new email (3 already read in an earlier run)"
-    },
     "LinkedIn": {
-      "kept": 12,
-      "note": "3 new email(s), 12 relevant job(s) out of 18 in the alerts",
-      "found": 12,
-      "new": 7,
+      "kept": 13,
+      "note": "3 new email(s), 13 relevant job(s) out of 18 in the alerts",
+      "found": 13,
+      "new": 9,
       "checked": 3,
       "final": 3
     }
   },
-  "newsletters": [],
+  "newsletters": [
+    {
+      "source": "Study Hall",
+      "subject": "Media Opps: Defector, Vulture, Works In Progress",
+      "id": "<uDDQY6RfT_ucQDbG9LynJA@geopod-ismtpd-14>",
+      "date": "Fri, 11 Dec 2026 19:03:38 +0000 (UTC)",
+      "body": "Media Opps: Defector, Vulture, Works In Progress\nEditorial fellow opportunity with $65,000 salary\nDecember 11, 2026\nMedia Opps: Defector, Vulture, Works In Progress\nEditorial fellow opportunity with $65,000 salary\nClassified Ads\nVideo is increasingly becoming the place to get as many eyeballs as possible for your reporting. But as a journalist, it can be difficult to manage editing, uploading, and monitoring your content.\nbeehiiv\nis making it easier than ever. With beehiiv\u2019s podcast video feature, you don\u2019t have to upload your content on separate platforms. Just upload it on beehiiv and your video will appear across Apple Podcasts, Spotify, and YouTube. If you also want an audio version of your podcast (media in 2026, am I right?), beehiiv takes care of that too by automatically posting the audio on all platforms. You can monitor all of your data all in one place.\nSign up for free\n, or use code STUDYHALL30 for 30% off free months.\nStudy Hall Wrapped!\nIt's that time of year again! We\u2019re compiling the annual roundup of our members' work. Please send us one article (or podcast, documentary, or book-length project), you're particularly proud of this year for Study Hall Wrapped.\nPlease send along 3 - 4 sentences about the work and any links you'd like for us to include. Email daniel@studyhall.xyz with the subject line \"Study Hall Wrapped Submission.\n\" We look forward to sharing your work!\nDeadline: December 22.\nICYMI: Interview with Jasper Nathaniel\nOn the latest podcast\nepisode\n, Jasper Nathaniel, an independent journalist who writes a\nSubstack newsletter\n, discussed his experience doing on the ground reporting in the occupied West Bank.\nListen\nhere\n.\nBanned From the West Bank: Reporting on Settlers ft. Jasper Nathaniel\nPodcast Episode \u00b7 The Study Hall Podcast \u00b7 December 7 \u00b7 47m\nApple Podcasts\nThe listings are now posted throughout the week on our\nOpportunity Finder\n.\nIf you have any technical questions or want to submit an opportunity m, please email \u2018\nsupport AT studyhall DOT xyz\nwith \u201cOpps:\u201d in the subject line.\nPlease note:\nAnything marked as \u201c\nNEW\n\u201d is from the past seven days and is included alongside newly added opps (but more than one week old). Finally, old opps from previous issues with upcoming deadlines are listed at the end of the newsletter.\nOTHER RESOURCES\n\u25b6 Add to the Rate-Sharing Database\nThe\nFreelance Solidarity Project\nmaintains an ongoing\nRate Sharing Database\nto build a clearer picture of freelance pay\u2014and, ultimately, change how we are paid. Add your rates, and help build a more equitable future for freelancers in the industry.\nCALLS FOR PITCHES\nPlease note:\nWe are not endorsing every publication or company listed here. Engaging with a publication or company is entirely up to the reader. We currently sort each section from the most to least recently posted.\nFinal note:\nBefore pitching,\nalways\ncheck the links to confirm the opportunities are still available.\nTIME-SENSITIVE PITCH CALLS\nNEW:\n-Works in Progress is\ncalling for pitches\nof book reviews, primarily essay-length reviews of nonfiction books that summarize a book\u2019s central argument and key facts while adding original analysis or criticism. They are also open to shorter reviews, literary approaches, and reviews of other works or subjects. The rate is $2,000 per published review. Submit a review of about 3,000 words, up to 5,000 words, with any accompanying links, images, and data visualizations through the\nsubmission page\nby January 4\n. See our Opps Finder listing for more info.\n(Dec 10)\nNEW:\n-Broadview editor and writer, Nicole Schmidt, is\ncalling for pitches\non death, dying, grief, and the afterlife, including stories on mortality, palliative care, medical assistance in dying, death doulas, caregiving, and faith. They are seeking Q&As, short opinion columns, reported essays, and features, including lighter or unexpected angles. Rates start at 50 cents per word, with features paying $1 per word. Email pitches to\nn.schmidt@broadview.org\nby\nJanuary 8\n, after reviewing the\nsubmission guidelines\n. See our\nOpps Finder listing\nfor more info.\n(Dec 10)\n-Floodlight is\ncalling for pitches\nfor 1,000 to 2,000-word investigations into the plastics industry. Contributors will pursue clear accountability angles examining plastic pollution, public health effects, industry lobbying, disinformation, and greenwashing, with priority given to stories highlighting environmental injustices affecting vulnerable communities. The publication is seeking freelance journalists with relevant writing samples to deliver thoroughly fact-checked stories\nslated for January publication\n. Pay is $2 per word. See our\nOpps Finder listing\nfor more info.\n(Nov 25)\nEVERGREEN PITCH CALLS\n-Aftermath is always looking for pitches of investigative or reported stories and stories that include the voices of players, workers, and community members. They are especially interested in essays that connect games, technology, and the internet to politics, current events, cultural trends, and other areas. They are open to experimental formats that tell stories in ways beyond text. The rate is $300 for shorter pieces, and $500 for more in-depth reporting and analysis. Send pitches to\nfreelance@aftermath.site\n. See our\nOpps Finder listing\nfor more info.\n(Nov 24)\n-The Nerve is always\nlooking for pitches\nof \u201cinvestigations, which tend to be around the dangers of big tech, the rise of the hard right and the climate emergency.\u201d They also publish \u201cfeature articles that fit within our core areas: culture in its broadest baggiest sense, politics and technology or articles that sit at the intersection of these main areas.\u201d The rate is $1.25 per word, paid on publication.\u201d Send pitches to\nthenerve.news@gmail.com\n. See our\nOpps Finder listing\nfor more info.\n(Nov 24)\n-Balls & Strikes is always\nlooking for pitches\nof stories about the Supreme Court, the legal profession, the federal judiciary, and election-denying judges. \u201cIf you have a story idea in our wheelhouse, please email me at\npitches@ballsandstrikes.org\nso that I can pay you money to write it.\u201d The rate is $300 for 800-1,000 words. Send pitches to\npitches@ballsandstrikes.org\n. See our\nOpps Finder listing\nfor more info.\n(Nov 23)\n-Chicago Media Journal is always\nlooking for pitches\nof articles about: Chicago-area media news. Profiles of journalists and other people who work in or are otherwise involved with local media. Profiles of media outlets, journalism organizations, schools, foundations that fund journalism, etc. Feature articles about issues affecting Chicago media, how media outlets cover certain issues and topics, and industry initiatives and practices. Coverage of media-related studies, impact reports and other informative items. Coverage of panels, forums, conventions and award shows. Media criticism and/or analysis. Articles about resources such as co-working spaces, media workshops, scholarships, fellowships, etc. Journalism-related photo essays. Anything related to Chicago media that doesn\u2019t fall into the above categories.\u201d The rate is 150-200 per story. Send pitches to\nigorsstudenkov@gmail.com\n. See our\nOpps Finder listing\nfor more info.\n(Nov 24)\nFELLOWSHIPS, INTERNSHIPS, AND RESIDENCIES\nNEW:\n-The Chronicle of Higher Education is\naccepting applications\nfor its 2027 Journalism Fellowship, a 12-month reporting program for recent college graduates and early-career journalists. Fellows will work as general-assignment reporters covering higher education, politics, finance, and changes in colleges and universities. Applicants should have a bachelor\u2019s degree, strong storytelling and reporting skills, and the ability to pitch stories, work on deadline, and handle multiple assignments. Previous higher-education reporting experience is not required. The salary is $55,000 a year. The fellowship runs from July 2027 to July 2028 and may be remote in Virginia, Maryland, Michigan, Washington, Texas, Florida, North Carolina, and New York, or hybrid from Washington, DC.\nApply\nwith a cover letter, r\u00e9sum\u00e9, five clips in a single PDF, three story pitches, and three references. Applications will be reviewed\nstarting January 15\n. See our\nOpps Finder listing\nfor more info.\n(Dec 10)\nNEW:\n-The Allbritton Journalism Institute is\naccepting applications\nfor its two-year journalism fellowship program, which is open to applicants authorized to work in the US for the full duration of the fellowship. Applicants must be able to work in the US without employment-based immigration sponsorship. Apply through the fellowship\napplication page\nby January 31, 2027\n. See our\nOpps Finder listing\nfor more info.\n(Dec 09)\nNEW:\n-Defector is\naccepting applications\nfor its 2027 Editorial Fellows program, hiring three early-career media workers for 12-month contracts as Editorial Assistant, Newsletters and Engagement Fellow, and Reporting Fellow. Positions are remote and open to US-based applicants, with preference given to equally qualified candidates based in New York State. Contracts may be extended for an additional 12 months. The salary is $65,000 for each position. Apply through the individual\njob pages\nby January 7, 2027\n. Separate applications are required for each role. See our\nOpps Finder listing\nfor more info.\n(Dec 09)\n-UC Berkeley is\naccepting applications\nfor the Ferriss-UC Berkeley Psychedelic Journalism Fellowship, which supports journalists producing in-depth print and audio reporting on the science, policy, business, and culture of psychedelics. The program awards eight $10,000 reporting fellowships and two $15,000 investigative reporting fellowships annually. Applicants should have compelling, underreported story ideas grounded in political, economic, scientific, or cultural contexts. Journalists of all nationalities and backgrounds are eligible. Fellowships provide $10,000 or $15,000.\nApply through the\nfellowship page\nby January 31.\nSee our\nOpps Finder listing\nfor more info.\n(Dec 03)\nFULL-TIME JOURNALISM JOBS\nNEW YORK CITY\nNEW:\n-Vulture is\nhiring\nan Associate Editor based in NYC to play a central role in its editorial operation. They will edit and develop a range of formats, manage story systems, and coordinate with publicists. Candidates should have at least two years of editing experience at a digital publication, strong story and line editing skills, and familiarity with Vulture's approach to covering culture and entertainment. The salary range is $75,000 to $85,000. See our\nOpps Finder listing\nfor more info.\n(Dec 09)\nNEW:\n-CBS News is\nhiring\na WGA Assignment Editor based in NYC to cover the 24/7 assignment desk and coordinate news coverage for the CBS News Streaming Network. They will monitor news wires and social media, build and optimize video content, and secure guests and witnesses for live coverage. Candidates should have three years of experience in a local, cable, or network newsroom, including two years as an assignment desk editor, and be available for early mornings, nights, weekends, and holidays. The salary range is $81,150 to $83,000. See our\nOpps Finder listing\nfor more info.\n(Dec 09)\nNEW:\n-The Council on Foreign Relations is\nhiring\na Senior Editor for Foreign Affairs based in NYC to commission and edit articles on international affairs and US foreign policy. They will plan coverage, evaluate submissions, oversee junior editors, and perform editorial quality control. Candidates should have at least five years of professional writing or editing experience, a strong understanding of foreign policy and international affairs, and excellent writing and organizational skills. The salary range is $115,000 to $125,000. See our\nOpps Finder listing\nfor more info.\n(Dec 09)\nNEW:\n-Forbes is\nhiring\na Commerce Newsletter Editor based in NYC for Forbes Vetted & Forbes Wine to manage the day-to-day production and optimization of email newsletters and marketing campaigns for two of its flagship consumer brands. They will oversee editorial newsletters for shopping and product recommendations, support the launch of Forbes Wine's paid subscription and e-commerce campaigns, and execute lifecycle marketing programs. Candidates should have three to five years of experience in newsletter editing or audience development, hands-on email marketing experience, and familiarity with e-commerce best practices. The salary range is $90,000 to $95,000. See our\nOpps Finder listing\nfor more info.\n(Dec 07)\nNEW:\n-The New York Times is\nhiring\na Visual Editor based in NYC for its Special Projects desk to lead and coordinate large-scale visual projects that align with the newsroom\u2019s mission. They will conceive and commission special projects, collaborate with freelance staff and newsroom departments, and guide the team toward greater fluency in new story forms. Candidates should have seven or more years of editing experience in a newsroom environment, with a focus on visual journalism, and substantive experience in design, information graphics, video journalism, or photojournalism. The salary range is $160,000 to $180,000. See our\nOpps Finder listing\nfor more info.\n(Dec 06)\nNEW:\n-The New York Times is\nhiring\na Senior Producer for its Reporter Video team in NYC to lead story development and production of short-form digital journalism. They will manage video journalists, guide script writing and visual approaches, and collaborate with news desks on breaking news coverage. Candidates should have eight or more years of experience producing digital news videos and four or more years of experience managing video journalists. The salary range is $145,000 to $170,000. See our\nOpps Finder listing\nfor more info.\n(Dec 26)\nNEW:\n-The New York Times is\nhiring\na Multimedia Reporter based in NYC to cover space exploration. They will pitch, report, and produce news, enterprise, and explanatory stories in both text and video, including on-camera reporting. Candidates should have five or more years of experience covering space or science-related topics, a portfolio demonstrating a range of topics and sources, and experience with video production. The salary range is $113,270.67 to $136,000. See our\nOpps Finder listing\nfor more info.\n(Dec 06)\nNEW:\n-The New York Times is\nhiring\nan Editorial Assistant based in NYC for its licensing editorial team. They will support editors in daily tasks, including sending contracts to clients, processing invoices, and formatting text from print PDFs for online publication. Candidates should have two or more years of editing or journalism experience, strong writing and editing skills, and fluency in Spanish, Portuguese, Mandarin, or German. The salary is $48,000 to $50,000. See our\nOpps Finder listing\nfor more info.\n(Dec 06)\nNEW:\n-NYT Cooking is\nhiring\na Director of Editorial Planning based in NYC to lead departmental culture and administration, oversee hiring and budget management, and track initiatives across the department. They will collaborate with senior leadership to prioritize and track initiatives, manage freelance contracts, and act as a liaison to Human Resources. Candidates should have five or more years of experience as a managing editor at a digital-first publication, experience hiring job candidates, and experience managing budgets and freelancers. The salary range is $160,000 to $190,000. See our\nOpps Finder listing\nfor more info.\n(Dec 06)\nNEW:\n-T: The Style Magazine of The New York Times is\nhiring\na Deputy Editor based in NYC to report on cultural developments and present them in a visually compelling manner. They will edit ambitious stories and packages, oversee cultural coverage, and serve as an editorial liaison to cultural events. Candidates should have at least 10 years of editing experience, a proven record of overseeing complex editorial packages, and experience managing and top-editing other editors. The salary range is $190,000 to $210,000. See our\nOpps Finder listing\nfor more info.\n(Dec 06)\nNEW:\n-GQ is\nhiring\na Staff Writer, Culture based in NYC to cover entertainment, internet culture, politics, and emerging digital subcultures for\nGQ.com\nand print. They will write breaking news and blog posts, report interviews and features, pitch original stories, and identify emerging cultural trends and personalities. Candidates should have three to seven years of professional writing and reporting experience, a strong portfolio of reported work, and deep familiarity with internet culture and online communities. The salary range is $75,000 to $90,000, and this is a guild position. See our\nOpps Finder listing\nfor more info.\n(Dec 06)\n-Semafor is\nhiring\na Senior Editor, Business and Finance, based in NYC to edit major stories and help lead coverage of global finance, including private investing, hedge funds, banking, deals, and private equity. They will edit scoops and analysis, oversee the business and finance briefings, coordinate coverage across the global newsroom, and develop audience and distribution strategies. Candidates should have at least eight years of journalism experience, a strong background editing business and finance coverage, and experience managing and coaching journalists. The salary range is $150,000 to $200,000. See our\nOpps Finder listing\nfor more info.\n(Dec 03)\nWASHINGTON, DC\nNEW:\n-Courier Newsroom is\nhiring\na Freelance Breaking News Reporter based in Washington, D.C. to provide real-time reporting on Capitol Hill, including congressional hearings and protests. They will shoot short-form video interviews and quickly gather on-camera reactions from lawmakers. Candidates should have one to two years of reporting experience, basic video skills, and a strong understanding of how Congress works. The rate is $35 to $40 per hour. See our\nOpps Finder listing\nfor more info.\n(Dec 10)\nNEW:\n-TEGNA is\nhiring\nan on-air Sports Journalist based in Washington, DC to report and produce sports content across broadcast, streaming, digital, and social platforms. They will cover the Washington Commanders, develop exclusive reporting, and deliver live coverage from the field. Candidates should have three to five years of on-air reporting experience, including professional sports coverage, and the ability to independently shoot, write, and edit video under tight deadlines. The salary range is $45 to $50 per hour. See our\nOpps Finder listing\nfor more info.\n(Dec 06)\n-Axios is\nhiring\na Politics Enterprise Editor based in Washington, DC to set the agenda for its political coverage and develop distinctive, high-impact enterprise journalism. They will generate original story ideas, work with reporters to land major scoops, and identify opportunities for collaboration across the politics team and newsroom. Candidates should have reporting experience in a fast-paced news environment, a track record of landing major scoops, and strong writing skills for digital and newsletter formats. The salary range is $150,000 to $200,000. See our\nOpps Finder listing\nfor more info.\n(Dec 02)\nCALIFORNIA\nNEW:\n-New York Post is\nhiring\na Page Editor based in Los Angeles, CA to design daily newspaper layouts for the California Post. They will collaborate with editors and photo teams to execute sharp headlines and visuals, and update designs in real time under tight deadlines. Candidates should have five or more years of print design experience, proficiency in M\u00e9thode and InDesign, and strong typography skills. The salary range is $75,000 to $85,000. See our\nOpps Finder listing\nfor more info.\n(Dec 09)\n-Semafor is\nhiring\na Tech Editor based in San Francisco, CA to edit and lead coverage of major technology and AI stories. They will edit high-profile scoops and analysis, lead the production of daily tech briefings, coordinate coverage across the global newsroom, and develop story distribution strategies. Candidates should have at least eight years of journalism experience, experience editing technology coverage, and strong editorial judgment and leadership skills. The salary range is $130,000 to $200,000. See our\nOpps Finder listing\nfor more info.\n(Dec 03)\n-Deadline is\nhiring\na TV Writer based in Los Angeles, CA to cover the business of television. They will break news, report on industry trends, and cover major events. Candidates should have three to five years of reporting experience, strong writing skills, and well-connected sources within the TV industry. The salary range is $75,000 to $100,000. See our\nOpps Finder listing\nfor more info.\n(Nov 30)\n-TEGNA is\nhiring\na Reporter/Anchor based in San Diego, CA to cover breaking news and anchor the evening newscast. They will report from the field, file live reports, and produce digital content. Candidates should have one to three years of experience in television news, a valid driver\u2019s license, and the ability to operate a news vehicle. The salary range is $80,000 to $100,000. See our\nOpps Finder listing\nfor more info.\n(Nov 30)\nOTHER LOCATIONS\nNEW:\n-TEGNA Inc. is\nhiring\nan MSJ/Anchor based in Seattle, WA to anchor live streaming shows and report from the field without a script or teleprompter. They will develop original stories, shoot and edit packages under deadline, and contribute to daily editorial discussions. Candidates should have three to five years of reporting experience, two years of anchoring experience, and strong shooting and editing skills. The salary range is $38 to $47 per hour. See our\nOpps Finder listing\nfor more info.\n(Dec 10)\nNEW:\n-The Financial Times is\nhiring\na Senior Product Manager for Content & Metadata based in Sofia, Bulgaria to shape the product strategy for its Content & Metadata platform. They will drive platform strategy, shape knowledge management and ontologies, and collaborate across editorial, commercial, and technical teams. Candidates should have extensive product management experience in a media company's content platform, technical depth in document and graph databases, and fluency in taxonomies and ontologies. The salary range is 100,000-120,000 BGN. See our\nOpps Finder listing\nfor more info.\n(Dec 07)\nNEW:\n-The Financial Times is\nhiring\na Head of Communications, Editorial b"
+    }
+  ],
   "jobs": [
     {
-      "title": "News Editor",
+      "title": "Full-time Reporter and Freelancers",
       "employer": "",
       "location": "Remote",
-      "link": "https://www.journalismjobs.com/1694427-news-editor-vermont-public",
+      "link": "https://www.journalismjobs.com/1694441-full-time-reporter-and-freelancers-pacific-media-group",
       "source": "JournalismJobs",
-      "description": "JournalismJobs.com - Job Listing - News Editor News Editor Vermont Public Colchester, Montpelier or Norwich, Vermont Save Share Facebook Twitter Linkedin Email Apply Now Date Posted December 09, 2026 Industry Digital Media Specialty Not Specified Remote / Telecommute Hybrid Job Status Full-time Salary $78,840.00 to $92,753.00 Description: Job Title: News Editor Requisition ID: 1051 Compensation Range: $78,840.00 to $92,753.00 annually Department : Content Reports To: News Director Classification: Regular Full-Time FLSA Status: Salary Exempt Work Location: This position may be hybrid, based at any of our Vermont Public Studio locations in Colchester, Montpelier, or Norwich, VT. It is not fully remote. Cellular Phone Reimbursement Eligible : Yes Application Process: Applications should be accompanied by a resume and cover letter . Applications missing a cover letter will considered incompl"
+      "description": "JournalismJobs.com - Job Listing - Full-time Reporter and Freelancers Full-time Reporter and Freelancers Pacific Media Group Lihue, Hawaii See other jobs from this company Save Share Facebook Twitter Linkedin Email Apply Now Date Posted December 11, 2026 Industry Digital Media Specialty Not Specified Remote / Telecommute Hybrid Job Status Full-time Salary $55,000 to $60,000 Description: Kaua\u2019i Now is an all-digital, independent news site that covers the Hawaiian Island of Kaua\u2019i. It is part of the Hawai\u02bbi-based Pacific Media Group, which also includes Big Island Now, Maui Now and 21 radio stations. We are seeking an energetic, full-time general assignment reporter to be part of our growing team. The position enables a reporter to pick the most important, most interesting stories happening on the island. The position requires living on Kaua\u2019i or being willing to relocate to Kaua\u2019i. As a K"
     },
     {
-      "title": "Supervisory Telecommunications Specialist",
-      "employer": "Defense Media Activity",
-      "location": "Fort Meade, Maryland",
-      "link": "https://www.usajobs.gov:443/job/896066600",
-      "source": "USAJobs",
-      "description": "USAJOBS - Job Announcement Skip to main content Back to results Apply Back to results Supervisory Telecommunications Specialist Department of Defense Defense Media Activity Armed Forces Network (AFN) Apply Print Share Save Summary This job is open to Duties Requirements How you will be evaluated Required documents How to apply Summary This position is part of the War Media Activity. Learn more about this agency Summary This position is part of the War Media Activity. Learn more about this agency Overview Help Accepting applications Location 1 vacancy in the following location: Fort Meade, MD No matching locations found. Work site options Telework eligible Yes\u2014as determined by the agency policy. Remote job No Relocation expenses reimbursed No Salary $121,785 - $158,322 per year Pay scale & grade GS 13 Promotion potential None Learn more about pay scale and grade Pay scale and grade determ"
+      "title": "Substack newsletter",
+      "employer": "",
+      "location": "",
+      "from_email": true,
+      "link": "https://link.mail.beehiiv.com/ss/c/u001.qEw6CrG0ahPmHNM5ElDsfFO_FCs6M60zF5pM-z8swwLbFyvW0n18mNQa8Bfn7ZhwCVeN5u8kKvdXCrlQcnULFa6wYkZHviHdrJno6PJHFXTbYLPHUhBS6FvchAzo0xG37MkFLAPIBTr1mbdrXKNl9KYyYUZR0_6Q2iEX9r_pLFl2WtQ2paU84M90t6q-j7F88eyGcQhk9wfjdMfI93TcLbUNGJlm6DaSYhVYeJKaq8PDBczjNeCizM7Fwig6DSoFgriKRealYo0n0IYSkBPYng/4wh/9VEI74soTqmRYOWUhw4d_Q/h4/h001.VkrXtArWT2FHwS8nb0m_huulDS134jLqTYNDUMV9zBc",
+      "source": "Study Hall",
+      "description": ""
     },
     {
-      "title": "Editor \u2013 English Edition \u2013 Orato World Media",
-      "employer": "Orato World Media",
+      "title": "Weekend Editor - The Flyover",
+      "employer": "RedBalloon",
       "location": "United States (Remote)",
-      "link": "https://www.linkedin.com/jobs/view/4500272380/",
+      "link": "https://www.linkedin.com/jobs/view/4498731607/",
       "from_email": true,
       "source": "LinkedIn",
       "description": ""
     },
     {
-      "title": "US Market Writer",
-      "employer": "Structure USA",
+      "title": "Newsroom Editor",
+      "employer": "Business Wire",
       "location": "United States (Remote)",
-      "link": "https://www.linkedin.com/jobs/view/4499056598/",
+      "link": "https://www.linkedin.com/jobs/view/4500441262/",
       "from_email": true,
       "source": "LinkedIn",
       "description": ""
     },
     {
-      "title": "Reporter, California Post",
-      "employer": "New York Post",
-      "location": "San Francisco, CA (Remote)",
-      "link": "https://www.linkedin.com/jobs/view/4476117995/",
+      "title": "Freelance Travel Writer",
+      "employer": "Static Media",
+      "location": "United States (Remote)",
+      "link": "https://www.linkedin.com/jobs/view/4499609027/",
       "from_email": true,
       "source": "LinkedIn",
       "description": ""
