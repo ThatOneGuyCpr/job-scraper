@@ -1,16 +1,16 @@
 {
-  "generated": "2026-12-12T21:58:58.674177",
-  "count": 4,
-  "dead_links_dropped": 4,
+  "generated": "2026-12-13T21:19:50.475786",
+  "count": 7,
+  "dead_links_dropped": 0,
   "off_target_dropped": 0,
   "source_counts": {
-    "MD State Jobs": 1,
-    "LinkedIn": 3
+    "LinkedIn": 3,
+    "Adzuna": 4
   },
   "diagnostics": {
     "JournalismJobs": {
       "http": "200",
-      "raw": 12,
+      "raw": 11,
       "method": "selectors",
       "kept": 3,
       "found": 3,
@@ -54,7 +54,7 @@
     },
     "PRSA": {
       "http": "404,200",
-      "raw": 27,
+      "raw": 25,
       "method": "sitemap",
       "kept": 4,
       "found": 4,
@@ -81,7 +81,7 @@
     },
     "Idealist": {
       "http": "200",
-      "raw": 123,
+      "raw": 120,
       "method": "sitemap",
       "kept": 2,
       "found": 2,
@@ -91,27 +91,27 @@
     },
     "MD State Jobs": {
       "http": "200",
-      "raw": 615,
+      "raw": 611,
       "method": "anchor-scan",
       "kept": 2,
       "found": 2,
-      "new": 1,
-      "checked": 1,
-      "final": 1
+      "new": 0,
+      "checked": 0,
+      "final": 0
     },
     "ONA Career Center": {
-      "http": "403",
+      "http": "202",
       "raw": 0,
       "kept": 0,
       "method": "none",
-      "note": "blocked or rate limited"
+      "note": "http 202"
     },
     "Adzuna": {
       "kept": 23,
       "found": 23,
       "new": 13,
       "checked": 4,
-      "final": 0
+      "final": 4
     },
     "The Muse": {
       "http": 404,
@@ -127,13 +127,13 @@
     },
     "Study Hall": {
       "kept": 0,
-      "note": "no new email (4 already read in an earlier run)"
+      "note": "no new email (3 already read in an earlier run)"
     },
     "LinkedIn": {
-      "kept": 14,
-      "note": "3 new email(s), 14 relevant job(s) out of 17 in the alerts",
-      "found": 14,
-      "new": 5,
+      "kept": 12,
+      "note": "3 new email(s), 12 relevant job(s) out of 18 in the alerts",
+      "found": 12,
+      "new": 9,
       "checked": 3,
       "final": 3
     }
@@ -141,39 +141,63 @@
   "newsletters": [],
   "jobs": [
     {
-      "title": "ADMINISTRATIVE OFFICER I (Digital Media and Graphics Specialist)",
-      "employer": "",
-      "location": "Maryland",
-      "link": "https://www.jobapscloud.com/MD/sup/bulpreview.asp?b=&R1=26&R2=002711&R3=0048",
-      "source": "MD State Jobs",
-      "description": "Job Announcement: ADMINISTRATIVE OFFICER I - State of Maryland Skip to Main Content Menu Menu Maryland.gov Phone Directory State Agencies Online Services ADMINISTRATIVE OFFICER I Digital Media and Graphics Specialist Recruitment # 26-002711-0048 Department DNR - Wildlife and Heritage Service Date Opened 12/11/2026 11:59:00 PM Filing Deadline 12/28/2026 11:59:00 PM Salary $55,710.00 - $87,867.00/year Employment Type Full-Time HR Analyst Adriana Parravano Work Location Anne Arundel Go Back Apply View Benefits Introduction This is a position specific recruitment for the Maryland Department of Natural Resources, Wildlife and Heritage. This recruitment will be used to fill current vacancies for the position and may be used to fill future vacancies in the same classification/function. Future vacancies may also be filled via other recruitments. The resulting eligible list will be maintained for"
-    },
-    {
-      "title": "Communications Associate",
-      "employer": "City of New York",
-      "location": "Manhattan, NY",
-      "link": "https://www.linkedin.com/jobs/view/4498763870/",
-      "from_email": true,
-      "source": "LinkedIn",
-      "description": ""
-    },
-    {
-      "title": "Wall Street Reporter",
-      "employer": "The Block",
-      "location": "New York, NY (Remote)",
-      "link": "https://www.linkedin.com/jobs/view/4501354449/",
-      "from_email": true,
-      "source": "LinkedIn",
-      "description": ""
-    },
-    {
-      "title": "Social Media Producer (Temporary)",
-      "employer": "Torentify",
+      "title": "Android Police - News Writer",
+      "employer": "Valnet",
       "location": "United States (Remote)",
-      "link": "https://www.linkedin.com/jobs/view/4501362550/",
+      "link": "https://www.linkedin.com/jobs/view/4501561510/",
       "from_email": true,
       "source": "LinkedIn",
       "description": ""
+    },
+    {
+      "title": "Communications Coordinator, Delivery",
+      "employer": "Amazon",
+      "location": "Fort Myer, Arlington County",
+      "link": "https://www.adzuna.com/details/6002496410",
+      "source": "Adzuna",
+      "description": "Communications Coordinator, Delivery Job in Fort Myer, VA What? Where? Search Advanced Communications Coordinator, Delivery \u276e back to last search Amazon Arlington, Virginia, 22212 $75,371 per year - estimated ? NEW Apply for this job Description Amazon is looking for a Communications Coordinator to join its Stores Communications team supporting Delivery. This role, which can be based in Seattle, WA, or Arlington, VA will drive help proactive storytelling and strategic communications support of Amazon's fast delivery speed programs. You'll work to help bring delivery speed stories to life, both nationally and in communities where we're launching new options for customers. The ideal candidate is a strong writer, highly organized and curious, and eager to learn how big announcements and communications campaigns come together from start to finish. This is a great role for someone who wants h"
+    },
+    {
+      "title": "MakeUseOf - Features Writer",
+      "employer": "Valnet",
+      "location": "United States (Remote)",
+      "link": "https://www.linkedin.com/jobs/view/4501558590/",
+      "from_email": true,
+      "source": "LinkedIn",
+      "description": ""
+    },
+    {
+      "title": "Obituaries Writer",
+      "employer": "Wall Street Journal",
+      "location": "New York City, New York",
+      "link": "https://www.adzuna.com/details/6002454574",
+      "source": "Adzuna",
+      "description": "Obituaries Writer Job in New York City, NY What? Where? Search Advanced Obituaries Writer \u276e back to last search Wall Street Journal New York City, New York 160000-190000 per year Full time NEW Apply for this job Job Description: The Wall Street Journal is seeking a dynamic reporter to write vibrant, compelling obituaries. We are looking for a master storyteller who can bring remarkable lives to life with wit, warmth and detail, creating engaging profiles that celebrate the trailblazers and influencers of our time. You will: Write lively, deeply reported obituaries that will appear throughout the week and run in print on Saturday. Keep a close watch on the news and people shaping it to identify subjects whose lives and legacies merit an obituary in the Journal. Move easily between deeply reported, character-rich obituaries and more timely, news-driven coverage of notable deaths. Bring a s"
+    },
+    {
+      "title": "Staff Writer/Editor",
+      "employer": "Columbia University",
+      "location": "New York, NY",
+      "link": "https://www.linkedin.com/jobs/view/4499177901/",
+      "from_email": true,
+      "source": "LinkedIn",
+      "description": ""
+    },
+    {
+      "title": "Android Police - News Editor",
+      "employer": "Valnet Tech Sites",
+      "location": "New York City, New York",
+      "link": "https://www.adzuna.com/details/6002430206",
+      "source": "Adzuna",
+      "description": "Android Police - News Editor Job in New York City, NY What? Where? Search Advanced Android Police - News Editor \u276e back to last search Valnet Tech Sites New York, New York $87,813 per year - estimated ? Contract NEW REMOTE Apply for this job This position will operate on a remote, contractual basis. Candidates must reside in the U.S. or Canada, or in countries within a few hours of the EST time zone. Android Police is looking for a passionate News Editor to lead daily news coverage across our tech portfolio. This role involves writing, assigning, and editing breaking news stories, managing a small team of news writers, and contributing to the ongoing editorial strategy. About Us: Valnet operates some of the internet\u2019s leading technology and lifestyle brands, reaching millions of readers worldwide. Our tech-focused sites provide timely news, expert reviews, and insightful coverage on the l"
+    },
+    {
+      "title": "Editor",
+      "employer": "Haymarket Media",
+      "location": "Chelsea and Clinton, Manhattan",
+      "link": "https://www.adzuna.com/details/6002285066",
+      "source": "Adzuna",
+      "description": "Editor Job in Chelsea and Clinton, NY What? Where? Search Advanced Editor \u276e back to last search Haymarket Media New York, New York, 10001 80000-90000 per year Contract Full time NEW Apply for this job Editor Haymarket Media, Inc. is seeking an Editor to join its Medical Communications Group and lead content production for websites within the immunology vertical of our Advisor brands. The Editor will be responsible for overseeing the development of timely news and in-depth reporting for our digital platforms, which are focused on clinical research and practice. This position is located in our New York, NY office on a hybrid work schedule; three (3) days in office depending on business needs. Job Overview: This position will oversee the creation, optimization, and distribution of high quality, accurate, and engaging multiformat clinical content for an audience of health care providers with"
     }
   ]
 }
