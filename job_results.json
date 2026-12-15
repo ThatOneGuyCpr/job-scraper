@@ -1,22 +1,23 @@
 {
-  "generated": "2026-12-13T21:19:50.475786",
-  "count": 7,
-  "dead_links_dropped": 0,
-  "off_target_dropped": 0,
+  "generated": "2026-12-15T01:22:47.590354",
+  "count": 4,
+  "dead_links_dropped": 4,
+  "off_target_dropped": 1,
   "source_counts": {
-    "LinkedIn": 3,
-    "Adzuna": 4
+    "JournalismJobs": 1,
+    "USAJobs": 1,
+    "LinkedIn": 2
   },
   "diagnostics": {
     "JournalismJobs": {
       "http": "200",
-      "raw": 11,
+      "raw": 12,
       "method": "selectors",
-      "kept": 3,
-      "found": 3,
-      "new": 0,
-      "checked": 0,
-      "final": 0
+      "kept": 4,
+      "found": 4,
+      "new": 1,
+      "checked": 1,
+      "final": 1
     },
     "IRE": {
       "http": "200",
@@ -44,7 +45,7 @@
     },
     "SPJ": {
       "http": "200",
-      "raw": 20,
+      "raw": 22,
       "method": "sitemap",
       "kept": 3,
       "found": 3,
@@ -54,7 +55,7 @@
     },
     "PRSA": {
       "http": "404,200",
-      "raw": 25,
+      "raw": 26,
       "method": "sitemap",
       "kept": 4,
       "found": 4,
@@ -73,15 +74,15 @@
       "http": "200",
       "raw": 25,
       "method": "rss feed",
-      "kept": 1,
-      "found": 1,
-      "new": 0,
-      "checked": 0,
+      "kept": 2,
+      "found": 2,
+      "new": 1,
+      "checked": 1,
       "final": 0
     },
     "Idealist": {
       "http": "200",
-      "raw": 120,
+      "raw": 116,
       "method": "sitemap",
       "kept": 2,
       "found": 2,
@@ -91,7 +92,7 @@
     },
     "MD State Jobs": {
       "http": "200",
-      "raw": 611,
+      "raw": 633,
       "method": "anchor-scan",
       "kept": 2,
       "found": 2,
@@ -100,18 +101,18 @@
       "final": 0
     },
     "ONA Career Center": {
-      "http": "202",
+      "http": "403",
       "raw": 0,
       "kept": 0,
       "method": "none",
-      "note": "http 202"
+      "note": "blocked or rate limited"
     },
     "Adzuna": {
-      "kept": 23,
-      "found": 23,
+      "kept": 27,
+      "found": 27,
       "new": 13,
       "checked": 4,
-      "final": 4
+      "final": 0
     },
     "The Muse": {
       "http": 404,
@@ -119,85 +120,68 @@
       "kept": 0
     },
     "USAJobs": {
-      "kept": 7,
-      "found": 7,
-      "new": 0,
-      "checked": 0,
-      "final": 0
+      "kept": 8,
+      "found": 8,
+      "new": 1,
+      "checked": 1,
+      "final": 1
     },
     "Study Hall": {
       "kept": 0,
-      "note": "no new email (3 already read in an earlier run)"
+      "note": "1 new email(s), 0 relevant job(s), full text sent to Claude"
     },
     "LinkedIn": {
-      "kept": 12,
-      "note": "3 new email(s), 12 relevant job(s) out of 18 in the alerts",
-      "found": 12,
-      "new": 9,
-      "checked": 3,
-      "final": 3
+      "kept": 5,
+      "note": "2 new email(s), 5 relevant job(s) out of 8 in the alerts",
+      "found": 5,
+      "new": 2,
+      "checked": 2,
+      "final": 2
     }
   },
-  "newsletters": [],
+  "newsletters": [
+    {
+      "source": "Study Hall",
+      "subject": "Will You Be My Mentor?",
+      "id": "<cOBUPXdoQBelRCW3qC1V6g@geopod-ismtpd-106>",
+      "date": "Mon, 14 Dec 2026 21:04:38 +0000 (UTC)",
+      "body": "Will You Be My Mentor?\nPaul McAdory reports on mentorship in media now\nDecember 14, 2026\nWill You Be My Mentor?\nPaul McAdory reports on mentorship in media now\nStudy Hall Wrapped!\nIt's that time of year again! We\u2019re compiling the annual roundup of our members' work. Please send us one article (or podcast, documentary, or book-length project), you're particularly proud of this year for Study Hall Wrapped.\nPlease send along 3 - 4 sentences about the work and any links you'd like for us to include. Email daniel@studyhall.xyz with the subject line \"Study Hall Wrapped Submission.\n\" We look forward to sharing your work!\nDeadline: December 22.\nInterview with Jeet Heer\nOn the latest podcast\nepisode\n, Jeet Heer, a national affairs correspondent at\nThe Nation\n, discussed the state of progressive media after the Blue Tsunami and how independent media has appealed to anti-war sentiment. In addition, Heer offered advice for writers who want to dabble in political takes. Watch on\nYouTube\n.\nProgressive Media After the Blue Tsunami ft. Jeet Heer\nPodcast Episode \u00b7 The Study Hall Podcast \u00b7 December 14 \u00b7 31m\nApple Podcasts\nWill You Be My Mentor?\nBy Paul McAdory\nShare on\nBluesky\n, Share on\nX\nSay you\u2019re a fledgling journalist or another species of up-and-coming media professional in late 2026. In the last year, premier operations like the\nWashington Post\nhave laid off hundreds of staff, and the\nBureau of Labor Statistics\nhas forecast that 2,800 reporter and journalist jobs will vanish between 2025 and 2035. Web traffic from search engines and socials that outlets depend on has slowed. LLMs and their outputs continue to reshape what and how people read and write. You know this and more that is bleak \u2014 for instance, that your Substack will probably not number among the few, the loud, the economically viable \u2014 and you seek hope and counsel. One traditional source for both is a mentor, an experienced elder who will care about your prospects, show you the ropes, help you find a job, and facilitate your transformation from a mewling cub reporter into a grizzled bear. But given the changing state of the industry, not to mention the difficulty of landing scarce entry-level positions, where does one acquire a mentor? And are they necessary, or even desirable?\nIn order to gain a view, however partial, into the state of mentorship within the industry,\nStudy Hall\nspoke to 15 writers and editors. Some were fresh out of college; others boasted two decades of experience. Eight said they had found mentors. Four said they didn\u2019t have one but would like to. And others, including some who have mentors, said that a wider network of peers, acquaintances, and friends had proved most important to their professional development.\nAsking someone how to find a mentor is a bit like asking them how to get a boyfriend. Go to school. Get a job. Take a workshop. Slide into DMs. Ask Chat why no one wants you. You\u2019ll know when it\u2019s right. Most important: come ready to engage with another person, not just to get something from them.\nIndeed, several of the people I spoke to emphasized the importance of reciprocity and genuineness in cultivating such relationships. \u201cMentorship is an ongoing conversation \u2014 it\u2019s inquiry and curiosity,\u201d Meredith Turits, a 39-year-old editorial director at\nFront Office Sports\n, told me. Turits credits a former internship supervisor with bringing her on as an associate digital editor at\nGlamour\nshortly after she graduated from college, and she\u2019s endeavored to pay it forward several times over in the years since. Many of her mentees have been former interns, while others have come from LinkedIn or via the alumni network of her alma mater, Tufts University.\nFor Turits, naked transactionality isn\u2019t the path to a meaningful mentor relationship. \u201cFor someone to reach out and say, \u2018Can you get me a job?\u2019 it's an incredible turnoff,\u201d Turits said. \u201cYoung people who start these conversations by saying, \u2018Tell me about you, tell me about your career, tell me the best advice you ever got,\u2019 those are the people who I have tended to stay in touch with and wanted to mentor.\u201d\nWhile reciprocity is critical, meeting in person is not. A \u201cdigital mentorship\u201d is what Kelly Pau, a 27-year-old editor at\nThe Architect\u2019s Newspaper\nand a freelance culture writer, found when she was paired with Erin DeJesus at the inaugural edition of the (now-defunct) Vox Media Writers Workshop in 2021. Over Zoom, DeJesus, then an editor at\nEater\n, advised Pau on pitching, the ethics of interviewing sources, and more. For about a year after the workshop concluded, the two continued holding regular Zoom conversations in which DeJesus would give feedback on Pau\u2019s pitches and they\u2019d discuss the job hunt. (The two now primarily communicate via email.) Both women are Asian American, and in DeJesus, Pau has also found someone in whom she could confide about the industry\u2019s iniquities.\nNot everyone meets their mentor when they\u2019re starting out. Matt Wille, 33 and an associate editor at\nGizmodo\nand an editor at\nThrust\n, found his mentor five years into his career, when he landed a job as managing editor at\nPaper Magazine\n. Before then, Wille had benefited from editorial contacts he made on Twitter; he\u2019d also learned how to edit while working his first full-time journalism job at\nInverse\n. But when Wille disclosed during his interview for the role at\nPaper\nthat he did not have robust experience running a budget or managing a team, Justin Moran, then editor in chief of the magazine, didn\u2019t scoff or check out. Rather, according to Wille, Moran said, in so many words, \u201cI can teach you.\u201d And he did.\n\u201cAll the way through, even to the end, he was still very willing to take the time to show me where I was making mistakes, what he thought I could be doing better,\u201d said Wille, who was laid off from\nPaper\nin 2025. Now that he\u2019s no longer with the outlet, Moran has continued to be a source of support when it comes to finding work and other opportunities.\nAnother intact avenue for finding a mentor: graduate school. While a PhD student at Stanford University, Mitch Therieau met author and\nn+1\nfounder Mark Greif and author and professor Laura Goode. Now an assistant professor of English at West Virginia University and a freelance cultural critic who has published barnburners at outlets like\nThe\nNew Yorker\nand\nThe Drift\n, Therieau credited Greif and Goode with teaching him about \u201cthis world of magazine writing, to the extent that it still exists.\u201d\nFrom Greif in particular, Therieau came to grasp the value of \u201cnot chasing the hottest trend, not chasing the hottest take, just trying to do justice to the things that you are preoccupied with,\u201d regardless of whether the end product provokes a mass of likes and reposts.\nSome described mentorship as desirable, but not nearly as important as learning by doing in journalism jobs, which are themselves harder and harder to come by.\n\u201cIt\u2019s not about not having mentors. It\u2019s actually just about not having enough jobs,\u201d said Lucy Dean Stockton, a social media research lead at\nMore Perfect Union\n. \u201cI don't think having conversations about your career really helps you in the same way that doing reporting helps you.\u201d\nWhile applying for jobs, Dean Stockton, who is 31, was paired with a mentor through the now inactive Zenith Cooperative, which matched journalists with mentors. Her experience with her mentor was positive, she said, but not as helpful as feedback or skill training she has received while employed.\nDaniel Drake, digital editor at\nThe\nNew York Review of Books\n, also vouched for the importance of early-career opportunities that aren\u2019t formal mentorship. His first job at the\nReview\ninvolved reading the edits made by the senior editors, which were done by hand, and typesetting them, said Drake, who\u2019s 41. \u201cThe experience of having edits shoveled in your direction was a really good way to learn how to edit. Rather than a mentorship, it was more like an apprenticeship,\" he said.\nThis particular workflow no longer exists at the\nReview\n, and, in general, Drake has concerns about the industry\u2019s future if the apprenticeship model disappears completely. \"Without this version of passing knowledge down, I worry that we have no idea how we plan on replacing ourselves, how we plan on reproducing the editorial machine,\" he said.\nNot everyone I spoke to saw traditional mentorship as valuable. Mentorship is \u201ca very strange American nepo custom\u201d or, at best, the name for a vulgar and antimeritocratic formation best hidden from public view, if it must exist at all, according to British writer and critic Jo Livingstone, 39. Livingstone\u2019s criticisms of mentorship were numerous: among other things, it connotes unfair treatment and is, further, like a bandaid meant to cover the great suppurating wound of bad management at certain publications.\nLivingstone wondered aloud, and half-jokingly, whether mentorship was something \u201cstraight people have a word for because they never have any reason to speak with people outside of their own generation.\u201d I couldn\u2019t say.\nRather than seeking mentorship from a boss, Livingstone prefers to foster an oppositional relationship to whoever\u2019s in charge of them. \u201cConflict is good,\u201d they said. \u201cThey don\u2019t have to like you to bring out the best work in you.\u201d\nOthers described leaning on available resources, whether peers or professors, without cultivating a traditional mentor-mentee relationship. Benny Sun, a 22-year-old graduate of NYU,\nrelaunched a then-defunct university-affiliated music magazine called\nSTATIC\nwhile he was in college. Restarting and running the magazine was mostly a solo endeavor. \u201cThere was nobody above me. And so it was a lot of figuring out how to do [things] by myself,\u201d he said. But he did rely on the advice of older students and what he learned from his professors, such as how to write a press inquiry and formulate a pitch, to make the magazine a success. Sun indicated that running\nSTATIC\nis part of the reason he was hired as a news writer at\nResident Advisor\nover the summer. \u201cI had maybe the most conducive infrastructure \u2014 or petri dish \u2014 for this to occur,\u201d he said. (Sun has since been promoted to staff writer.)\nAnd then there\u2019s friendship, that wellspring of free support and advice and petty jealousies and resentment \u2014 of closeness, with its entanglement of antagonism and goodwill and mutual cheerleading. I don\u2019t have a mentor, but I have a collection of friends and associates who put me up for assignments. They give me feedback on my ideas and even provide inadvertent advice for pitching unresponsive editors.\nOver martinis at the start of summer, a friend who is an editor for a prestigious and well-paying publication shared with me one strategy that writers have used to win assignments: be so persistent as to be importunate. Wear down your quarry; rain down upon them your full quiver of ideas; trust that one will strike them at a vulnerable or sluggish moment; believe that they will want to make the deluge stop or that one of the pitches you loose will at last fly swift and true. Not everyone wins a mentor to their side, but anyone can be effectively annoying."
+    }
+  ],
   "jobs": [
     {
-      "title": "Android Police - News Writer",
-      "employer": "Valnet",
-      "location": "United States (Remote)",
-      "link": "https://www.linkedin.com/jobs/view/4501561510/",
-      "from_email": true,
-      "source": "LinkedIn",
-      "description": ""
+      "title": "Freelance Writers",
+      "employer": "",
+      "location": "New York",
+      "link": "https://www.journalismjobs.com/1694450-freelance-writers-olive-oil-times-llc",
+      "source": "JournalismJobs",
+      "description": "JournalismJobs.com - Job Listing - Freelance Writers Freelance Writers Olive Oil Times LLC New York, New York Save Share Facebook Twitter Linkedin Email Apply Now Date Posted December 14, 2026 Industry Digital Media Specialty General Assignment Job Status Freelance Salary Not Specified Description: Olive Oil Times , an independent international news publication established in 2010, is expanding its network of freelance journalists worldwide. We are particularly interested in writers based in olive oil-producing regions of Europe, North Africa, the Middle East, the Americas and Australia. Our coverage spans agriculture, business, international trade, science, health, climate, public policy, food and culture. Most assignments are concise news articles of 350\u2013650 words . Our editors provide story leads, background information and access to an extensive international network of sources to fa"
     },
     {
-      "title": "Communications Coordinator, Delivery",
-      "employer": "Amazon",
-      "location": "Fort Myer, Arlington County",
-      "link": "https://www.adzuna.com/details/6002496410",
-      "source": "Adzuna",
-      "description": "Communications Coordinator, Delivery Job in Fort Myer, VA What? Where? Search Advanced Communications Coordinator, Delivery \u276e back to last search Amazon Arlington, Virginia, 22212 $75,371 per year - estimated ? NEW Apply for this job Description Amazon is looking for a Communications Coordinator to join its Stores Communications team supporting Delivery. This role, which can be based in Seattle, WA, or Arlington, VA will drive help proactive storytelling and strategic communications support of Amazon's fast delivery speed programs. You'll work to help bring delivery speed stories to life, both nationally and in communities where we're launching new options for customers. The ideal candidate is a strong writer, highly organized and curious, and eager to learn how big announcements and communications campaigns come together from start to finish. This is a great role for someone who wants h"
+      "title": "Public Affairs Specialist",
+      "employer": "Veterans Health Administration",
+      "location": "Gainesville, Florida",
+      "link": "https://www.usajobs.gov:443/job/896521100",
+      "source": "USAJobs",
+      "description": "USAJOBS - Job Announcement Skip to main content Back to results Apply Back to results Public Affairs Specialist Department of Veterans Affairs Veterans Health Administration Veterans Health Administration - Malcom Randall VA Medical Center Apply Print Share Save Summary This job is open to Duties Requirements How you will be evaluated Required documents How to apply Summary The Public Affairs Specialist serves within the Medical Media Service of the North Florida/South Georgia Veterans Health System and is responsible for assisting with the planning, organization, coordination and day-to-day operation of comprehensive public affairs and medical media programs. The position supports the Healthcare System and its Community Based Outpatient Clinics and coordinates broadcast media interviews, news conferences and other media activities involving subject matter experts. Learn more about this "
     },
     {
-      "title": "MakeUseOf - Features Writer",
-      "employer": "Valnet",
-      "location": "United States (Remote)",
-      "link": "https://www.linkedin.com/jobs/view/4501558590/",
-      "from_email": true,
-      "source": "LinkedIn",
-      "description": ""
-    },
-    {
-      "title": "Obituaries Writer",
-      "employer": "Wall Street Journal",
-      "location": "New York City, New York",
-      "link": "https://www.adzuna.com/details/6002454574",
-      "source": "Adzuna",
-      "description": "Obituaries Writer Job in New York City, NY What? Where? Search Advanced Obituaries Writer \u276e back to last search Wall Street Journal New York City, New York 160000-190000 per year Full time NEW Apply for this job Job Description: The Wall Street Journal is seeking a dynamic reporter to write vibrant, compelling obituaries. We are looking for a master storyteller who can bring remarkable lives to life with wit, warmth and detail, creating engaging profiles that celebrate the trailblazers and influencers of our time. You will: Write lively, deeply reported obituaries that will appear throughout the week and run in print on Saturday. Keep a close watch on the news and people shaping it to identify subjects whose lives and legacies merit an obituary in the Journal. Move easily between deeply reported, character-rich obituaries and more timely, news-driven coverage of notable deaths. Bring a s"
-    },
-    {
-      "title": "Staff Writer/Editor",
-      "employer": "Columbia University",
+      "title": "Editorial Lead",
+      "employer": "Ralph Lauren",
       "location": "New York, NY",
-      "link": "https://www.linkedin.com/jobs/view/4499177901/",
+      "link": "https://www.linkedin.com/jobs/view/4483479518/",
       "from_email": true,
       "source": "LinkedIn",
       "description": ""
     },
     {
-      "title": "Android Police - News Editor",
-      "employer": "Valnet Tech Sites",
-      "location": "New York City, New York",
-      "link": "https://www.adzuna.com/details/6002430206",
-      "source": "Adzuna",
-      "description": "Android Police - News Editor Job in New York City, NY What? Where? Search Advanced Android Police - News Editor \u276e back to last search Valnet Tech Sites New York, New York $87,813 per year - estimated ? Contract NEW REMOTE Apply for this job This position will operate on a remote, contractual basis. Candidates must reside in the U.S. or Canada, or in countries within a few hours of the EST time zone. Android Police is looking for a passionate News Editor to lead daily news coverage across our tech portfolio. This role involves writing, assigning, and editing breaking news stories, managing a small team of news writers, and contributing to the ongoing editorial strategy. About Us: Valnet operates some of the internet\u2019s leading technology and lifestyle brands, reaching millions of readers worldwide. Our tech-focused sites provide timely news, expert reviews, and insightful coverage on the l"
-    },
-    {
-      "title": "Editor",
-      "employer": "Haymarket Media",
-      "location": "Chelsea and Clinton, Manhattan",
-      "link": "https://www.adzuna.com/details/6002285066",
-      "source": "Adzuna",
-      "description": "Editor Job in Chelsea and Clinton, NY What? Where? Search Advanced Editor \u276e back to last search Haymarket Media New York, New York, 10001 80000-90000 per year Contract Full time NEW Apply for this job Editor Haymarket Media, Inc. is seeking an Editor to join its Medical Communications Group and lead content production for websites within the immunology vertical of our Advisor brands. The Editor will be responsible for overseeing the development of timely news and in-depth reporting for our digital platforms, which are focused on clinical research and practice. This position is located in our New York, NY office on a hybrid work schedule; three (3) days in office depending on business needs. Job Overview: This position will oversee the creation, optimization, and distribution of high quality, accurate, and engaging multiformat clinical content for an audience of health care providers with"
+      "title": "Producer, Audio",
+      "employer": "Cond\u00e9 Nast",
+      "location": "New York, NY",
+      "link": "https://www.linkedin.com/jobs/view/4485108359/",
+      "from_email": true,
+      "source": "LinkedIn",
+      "description": ""
     }
   ]
 }
