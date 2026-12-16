@@ -1,12 +1,10 @@
 {
-  "generated": "2026-12-16T02:12:31.880350",
-  "count": 8,
+  "generated": "2026-12-16T17:01:43.148878",
+  "count": 3,
   "dead_links_dropped": 0,
-  "off_target_dropped": 0,
+  "off_target_dropped": 3,
   "source_counts": {
-    "USAJobs": 1,
-    "LinkedIn": 3,
-    "Adzuna": 4
+    "LinkedIn": 3
   },
   "diagnostics": {
     "JournalismJobs": {
@@ -45,12 +43,12 @@
     },
     "SPJ": {
       "http": "200",
-      "raw": 22,
+      "raw": 24,
       "method": "sitemap",
-      "kept": 3,
-      "found": 3,
-      "new": 0,
-      "checked": 0,
+      "kept": 4,
+      "found": 4,
+      "new": 1,
+      "checked": 1,
       "final": 0
     },
     "PRSA": {
@@ -76,13 +74,13 @@
       "method": "rss feed",
       "kept": 2,
       "found": 2,
-      "new": 0,
-      "checked": 0,
+      "new": 2,
+      "checked": 2,
       "final": 0
     },
     "Idealist": {
       "http": "200",
-      "raw": 117,
+      "raw": 114,
       "method": "sitemap",
       "kept": 2,
       "found": 2,
@@ -92,7 +90,7 @@
     },
     "MD State Jobs": {
       "http": "200",
-      "raw": 623,
+      "raw": 621,
       "method": "anchor-scan",
       "kept": 2,
       "found": 2,
@@ -101,18 +99,16 @@
       "final": 0
     },
     "ONA Career Center": {
-      "http": "202",
+      "http": "403",
       "raw": 0,
       "kept": 0,
       "method": "none",
-      "note": "http 202"
+      "note": "blocked or rate limited"
     },
     "Adzuna": {
-      "kept": 35,
-      "found": 35,
-      "new": 16,
-      "checked": 4,
-      "final": 4
+      "http": 503,
+      "kept": 0,
+      "note": "check ADZUNA_APP_ID / ADZUNA_APP_KEY secrets"
     },
     "The Muse": {
       "http": 404,
@@ -120,101 +116,53 @@
       "kept": 0
     },
     "USAJobs": {
-      "kept": 9,
-      "found": 9,
-      "new": 1,
-      "checked": 1,
-      "final": 1
+      "kept": 7,
+      "found": 7,
+      "new": 0,
+      "checked": 0,
+      "final": 0
     },
     "Study Hall": {
       "kept": 0,
-      "note": "1 new email(s), 0 relevant job(s), full text sent to Claude"
+      "note": "no new email (4 already read in an earlier run)"
     },
     "LinkedIn": {
-      "kept": 11,
-      "note": "3 new email(s), 11 relevant job(s) out of 18 in the alerts",
-      "found": 11,
-      "new": 6,
+      "kept": 14,
+      "note": "3 new email(s), 14 relevant job(s) out of 15 in the alerts",
+      "found": 14,
+      "new": 9,
       "checked": 3,
       "final": 3
     }
   },
-  "newsletters": [
-    {
-      "source": "Study Hall",
-      "subject": "Opps of the Week: Kotaku, Mothership, Financial Times",
-      "id": "<DOCqOcGSR9WLB6IY9e2B3w@geopod-ismtpd-37>",
-      "date": "Tue, 15 Dec 2026 19:03:09 +0000 (UTC)",
-      "body": "Opps of the Week: Kotaku, Mothership, Financial Times\nA tech editor role with a salary range of $110,000 - $130,000\nDecember 15, 2026\nOpps of the Week: Kotaku, Mothership, Financial Times\nA tech editor role with a salary range of $110,000 - $130,000\nStudy Hall Wrapped!\nIt's that time of year again! We\u2019re compiling the annual roundup of our members' work. Please send us one article (or podcast, documentary, or book-length project), you're particularly proud of this year for Study Hall Wrapped.\nPlease send along 3 - 4 sentences about the work and any links you'd like for us to include. Email daniel@studyhall.xyz with the subject line \"Study Hall Wrapped Submission.\n\" We look forward to sharing your work!\nDeadline: December 22.\nInterview with Jeet Heer\nOn the latest podcast\nepisode\n, Jeet Heer, a national affairs correspondent at\nThe Nation\n, discussed the state of progressive media after the Blue Tsunami and how independent media has appealed to anti-war sentiment. In addition, Heer offered advice for writers who want to dabble in political takes. Watch on\nYouTube\n.\nProgressive Media After the Blue Tsunami ft. Jeet Heer\nPodcast Episode \u00b7 The Study Hall Podcast \u00b7 December 14 \u00b7 31m\nApple Podcasts\nNews Opps\nJank\n\u00a3250 for a 1,000-1,750 word feature\nCalling for pitches of \"features, opinions, recommendations and things that introduce or e...\nJank is always calling for pitches of \u201cfeatures, opinions, recommendations and things that introduce or explain PC games.\u201d They want to \u201cencourage pitches from new writers, and those with diverse backgrounds.\u201dThe rate is \u00a3250 for a 1,000-1,750 word feature. Send pitches to pitches@jank.cool...\nDetails and pitch contact here\nKotaku\n$150 for short features (750-1,000 words)\nCalling for pitches of \"unique angles or access to provide our readers with exclusive insi...\nKotaku is always calling for pitches of \"unique angles or access to provide our readers with exclusive insights, information, or high-quality writing about something they never knew they wanted to read about before.\" They are particularly interested in feature stories, opinion pieces, essays, report...\nDetails and pitch contact here\nBroadview\n$.50-$1.00/word\nCalling for pitches on death, dying, grief, and the afterlife\nBroadview editor and writer, Nicole Schmidt, is calling for pitches on death, dying, grief, and the afterlife, including stories on mortality, palliative care, medical assistance in dying, death doulas, caregiving, and faith. They are seeking Q&As, short opinion columns, reported essays, and fea...\nDetails and pitch contact here\nThis is just a sample of this week's new opportunities. There are more News listings on the\nopps finder\n.\nArts and Culture Opps\nMothership\n$250 per story\nPitches of \"articles in a wide variety of story formats\" on the intersection of games and ...\nMothership is always looking for pitches of \u201carticles in a wide variety of story formats\u201d on the intersection of games and identity, specifically as it pertains to gender, sexuality, and the bodies we inhabit in reality and in games. They publish investigative reporting, coverage of game studios...\nDetails and pitch contact here\nThis is just a sample of this week's new opportunities. There are more Arts and culture listings on the\nopps finder\n.\nCreative Opps\nPlayboy\n$250-$1,000\nPitches of \"sharp voices and original ideas that push against convention.\"\nPlayboy is always calling for pitches of \u201csharp voices and original ideas that push against convention.\u201d They publish \u201ca mix of fiction, non-fiction, and poetry, with a particular focus on work that challenges the status quo and pushes the boundaries of traditional storytelling.\u201d The ra...\nDetails and pitch contact here\nChannel Kindness\n$50 for contributors between the ages of 15 and 24\nAccepting submissions of first-person essays and reports on acts of kindness.\nChannel Kindness is accepting submissions of first-person essays and reports on acts of kindness. They are \u201clooking for content that reports on the kind, compassionate, and brave individuals, organizations, and events that shape our communities!\u201dThe rate is $50 for contributors between the ages...\nDetails and pitch contact here\nThis is just a sample of this week's new opportunities. There are more Creative listings on the\nopps finder\n.\nContent Opps\nWorks in Progress\n$2,000 per published review\nCalling for pitches of essay-length reviews of nonfiction books\nWorks in Progress is calling for pitches of book reviews, primarily essay-length reviews of nonfiction books that summarize a book\u2019s central argument and key facts while adding original analysis or criticism. They are also open to shorter reviews, literary approaches, and reviews of other works or...\nDetails and pitch contact here\nThis is just a sample of this week's new opportunities. There are more Content listings on the\nopps finder\n.\nDeadline Approaching\nThe Utah Plum\n$30/hr\nHiring freelance political writers based in Utah to cover 2027 legislative session from Ja...\nThe Utah Plum producer, David Childs, shared with Study Hall that they are hiring freelance political writers based in Utah to cover Utah\u2019s 2027 legislative session from Jan. 19 to March 5. They will analyze bills and live policy debates, conduct research and interview outreach to present the stro...\nDetails and pitch contact here\nAfar\n$0.50-$1/word\nAccepting pitches for its quarterly print magazine and digital site\nAfar is accepting pitches for its quarterly print magazine and digital site exploring impactful, immersive travel storytelling. Contributors will write reported features, personal essays, destination guides, culinary and design columns, photo essays, and travel news stories centered on places and th...\nDetails and pitch contact here\nTech Policy Press\n$110,000-$130,000\nHiring an Editor based in the US\nTech Policy Press is hiring an Editor based in the US to shape its coverage of technology policy and democracy through original reporting, analysis, and commissioned work. They will set the US editorial agenda, commission and edit outside contributors, cover policy developments, and build relationsh...\nDetails and pitch contact here\nChronicle of Higher Education\n$55,000/year\nAccepting applications for its 2027 Journalism Fellowship from July 2027 to July 2028\nThe Chronicle of Higher Education is accepting applications for its 2027 Journalism Fellowship, a 12-month reporting program for recent college graduates and early-career journalists. Fellows will work as general-assignment reporters covering higher education, politics, finance, and changes in colle...\nDetails and pitch contact here\nThe Washington Post\n$73,600 to $110,400\nHiring a breaking news reporter based in Washington, DC\nThe Washington Post is hiring a breaking news reporter based in Washington, DC to cover major local developments and chronicle the culture and daily life of the Washington region. They will report breaking news across DC, Maryland and Virginia, produce live coverage and quick-turn enterprise stories...\nDetails and pitch contact here\nDigital Counsel\n$70,000-$75,000\nHiring a Brand Editor, Content & Community based in NYC\nDigital Counsel is hiring a Brand Editor, Content & Community based in NYC to lead content strategy and copy production for a global arts and culture platform. They will write across social, web, newsletters, and campaigns; manage community engagement; develop editorial plans and recurring forma...\nDetails and pitch contact here\nReach PLC\nUndisclosed/negotiable\nSeeking a temporary Digital Editor in Bristol, England\nReach is hiring a fixed-term Digital Editor for SomersetLive and GloucestershireLive based remotely in Bristol, England to manage day-to-day newsdesk operations and drive audience and subscription growth across both local titles. They will shape editorial workflows and brand values while supporting...\nDetails and pitch contact here\nThe New York Times\n$120,000-$140,000\nHiring a Business Correspondent based in Tokyo to cover business and economics.\nThe New York Times is hiring a Business Correspondent based in Tokyo to cover business and economics. They will break news, explain how Japanese business works for a broad audience, and build a network of sources. Candidates should have at least five years of experience in reporting roles, knowledge...\nDetails and pitch contact here\nFinancial Times\n$75,000-$90,000\nHiring a US Consulting Industry Reporter based in NYC\nThe Financial Times is hiring a US Consulting Industry Reporter based in NYC to cover the consulting industry and produce a newsletter for early-career consultants. They will pitch and report news on the consulting sector, write pithy entries for a weekly newsletter, and develop social media content...\nDetails and pitch contact here\nMediaite\n$5,000-$7,500 per month\nHiring a remote Senior Editor based in the US on a 6-month temporary contract.\nMediaite is hiring a remote Senior Editor based in the US on a six month temporary contract to cover breaking news in politics, media, entertainment, and sports. They will edit and report on news from the White House to cable news studios, write objective news articles and opinion pieces, and manage...\nDetails and pitch contact here"
-    }
-  ],
+  "newsletters": [],
   "jobs": [
     {
-      "title": "Supervisory Public Affairs Specialist",
-      "employer": "Indian Health Service",
-      "location": "Rockville, Maryland",
-      "link": "https://www.usajobs.gov:443/job/896800700",
-      "source": "USAJobs",
-      "description": "USAJOBS - Job Announcement Skip to main content Back to results Apply Back to results Supervisory Public Affairs Specialist Department of Health and Human Services Indian Health Service Office of the Director, Public Affair Staff Apply Print Share Save Summary This job is open to Duties Requirements How you will be evaluated Required documents How to apply Summary This position is located in the Public Affairs Staff, Office of External Affairs, Indian Health Service Headquarters, Rockville, MD. The primary purpose of this position is to serve as Director, Public Affairs Staff, and principal affairs advisor to the Director, planning, directing, integrating, and evaluating the overall IHS public affairs program and supervising the Public Affairs Staff. A REAL ID will be required beginning May 7, 2025, in accordance with 6 C.F.R. 37.5 (2021). Learn more about this agency Summary This positi"
-    },
-    {
-      "title": "Defence editor",
-      "employer": "DroneNews.org",
-      "location": "United States (Remote)",
-      "link": "https://www.linkedin.com/jobs/view/4499963381/",
+      "title": "Assistant Editorial Features Editor, Opinion",
+      "employer": "Dow Jones",
+      "location": "New York, NY (Hybrid)",
+      "link": "https://www.linkedin.com/jobs/view/4502728025/",
       "from_email": true,
       "source": "LinkedIn",
       "description": ""
     },
     {
-      "title": "Associate, Financial Communications, Litigation & Government Investigations- Burson Buchanan",
-      "employer": "Burson Cohn & Wolfe",
-      "location": "New York City, New York",
-      "link": "https://www.adzuna.com/details/6003624958",
-      "source": "Adzuna",
-      "description": "Associate, Financial Communications, Litigation & Government Investigations- Burson Buchanan Job in New York City, NY What? Where? Search Advanced Associate, Financial Communications, Litigation & Government Investigations- Burson Buchanan \u276e back to last search Burson Cohn & Wolfe New York, New York $91,222 per year - estimated ? NEW Apply for this job Who we are: Burson, part of WPP, is the global communications leader built to create value for clients through reputation. With highly specialized teams, industry-leading technologies and breakthrough creative, we help brands and businesses redefine reputation as a competitive advantage so they can lead today and into the future. When you work at Burson, you are part of a global community of lifelong learners who thrive at the edge of innovation. WPP (LSE/NYSE: WPP) is the trusted growth partner for the world\u2019s leading brands. We unite cut"
-    },
-    {
-      "title": "Freelance Trending & Human-Interest Reporter (US National Media)",
-      "employer": "LUXN",
-      "location": "United States (Remote)",
-      "link": "https://www.linkedin.com/jobs/view/4500923573/",
+      "title": "News Reporter - New York City",
+      "employer": "Northeastern University",
+      "location": "New York, NY (On-site)",
+      "link": "https://www.linkedin.com/jobs/view/4502206746/",
       "from_email": true,
       "source": "LinkedIn",
       "description": ""
     },
     {
-      "title": "Social Media & Content Creator Associate, Marketing & Communications",
-      "employer": "Forhyre",
-      "location": "New York City, New York",
-      "link": "https://www.adzuna.com/details/6005234257",
-      "source": "Adzuna",
-      "description": "Social Media & Content Creator Associate, Marketing & Communications Job in New York City, NY What? Where? Search Advanced Social Media & Content Creator Associate, Marketing & Communications \u276e back to last search Forhyre New York, New York $58,096 per year - estimated ? NEW Apply for this job Job DescriptionJob Description EB5Visa.io is seeking a motivated and well-rounded Social Media & Content Creator to help manage and grow our digital presence across social media, video, website content, and digital campaigns. This role is ideal for someone who is creative, organized, comfortable with both strategy and execution, and excited to create content for an international audience. The right candidate will be able to turn complex topics into clear, compelling digital content that builds trust, attracts engagement, and supports company growth. You will be responsible for planning, creating, p"
-    },
-    {
-      "title": "Gaming Writer",
-      "employer": "Polygon",
+      "title": "Social Media Editor, Basketball Lead, Yahoo Sports",
+      "employer": "Yahoo",
       "location": "United States (Remote)",
-      "link": "https://www.linkedin.com/jobs/view/4501996276/",
+      "link": "https://www.linkedin.com/jobs/view/4501465773/",
       "from_email": true,
       "source": "LinkedIn",
       "description": ""
-    },
-    {
-      "title": "Photo Editor (National Geographic)",
-      "employer": "The Walt Disney Company",
-      "location": "New York City, New York",
-      "link": "https://www.adzuna.com/details/6005453775",
-      "source": "Adzuna",
-      "description": "Photo Editor (National Geographic) Job in New York City, NY What? Where? Search Advanced Photo Editor (National Geographic) \u276e back to last search The Walt Disney Company New York, New York $105,577 per year - estimated ? NEW Apply for this job Job Requirements National Geographic is seeking a creative, collaborative, and visually driven Photo Editor to support storytelling across special projects, editorial packages, and enterprise content. Based in New York City, this role partners with editors, writers, photographers, and the Photo Manager, Special Projects to develop compelling visual narratives across print, digital, and social platforms. The ideal candidate has strong visual judgment, editorial instincts, and a passion for discovering talent and innovative approaches to visual storytelling. Responsibilities: Research, source, edit, and produce photography for special projects, edito"
-    },
-    {
-      "title": "Legal Transcriptionist/ Editor",
-      "employer": "Prevail",
-      "location": "New York City, New York",
-      "link": "https://www.adzuna.com/details/6005212450",
-      "source": "Adzuna",
-      "description": "Legal Transcriptionist/ Editor Job in New York City, NY What? Where? Search Advanced Legal Transcriptionist/ Editor \u276e back to last search Prevail New York, New York $58,534 per year - estimated ? NEW Apply for this job Job DescriptionJob Description About Prevail Legal A well-funded startup founded in San Francisco, our workforce includes a diverse collection of individuals located across the country. Our first-of-its-kind platform combines secure video conferencing with a collection of intuitive tools developed for conducting remote, in-person, and hybrid legal proceedings. By maintaining a dynamic work environment where employees collaborate and grow, we aim to modernize and transform the processes involved in court reporting, testimony management, trial preparation, use of video evidence, and more. Join us in disrupting the legal industry and beyond while working alongside our talente"
     }
   ]
 }
