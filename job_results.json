@@ -1,23 +1,23 @@
 {
-  "generated": "2026-12-15T01:22:47.590354",
-  "count": 4,
-  "dead_links_dropped": 4,
-  "off_target_dropped": 1,
+  "generated": "2026-12-16T02:12:31.880350",
+  "count": 8,
+  "dead_links_dropped": 0,
+  "off_target_dropped": 0,
   "source_counts": {
-    "JournalismJobs": 1,
     "USAJobs": 1,
-    "LinkedIn": 2
+    "LinkedIn": 3,
+    "Adzuna": 4
   },
   "diagnostics": {
     "JournalismJobs": {
       "http": "200",
-      "raw": 12,
+      "raw": 14,
       "method": "selectors",
-      "kept": 4,
-      "found": 4,
-      "new": 1,
-      "checked": 1,
-      "final": 1
+      "kept": 3,
+      "found": 3,
+      "new": 0,
+      "checked": 0,
+      "final": 0
     },
     "IRE": {
       "http": "200",
@@ -55,7 +55,7 @@
     },
     "PRSA": {
       "http": "404,200",
-      "raw": 26,
+      "raw": 27,
       "method": "sitemap",
       "kept": 4,
       "found": 4,
@@ -76,13 +76,13 @@
       "method": "rss feed",
       "kept": 2,
       "found": 2,
-      "new": 1,
-      "checked": 1,
+      "new": 0,
+      "checked": 0,
       "final": 0
     },
     "Idealist": {
       "http": "200",
-      "raw": 116,
+      "raw": 117,
       "method": "sitemap",
       "kept": 2,
       "found": 2,
@@ -92,7 +92,7 @@
     },
     "MD State Jobs": {
       "http": "200",
-      "raw": 633,
+      "raw": 623,
       "method": "anchor-scan",
       "kept": 2,
       "found": 2,
@@ -101,18 +101,18 @@
       "final": 0
     },
     "ONA Career Center": {
-      "http": "403",
+      "http": "202",
       "raw": 0,
       "kept": 0,
       "method": "none",
-      "note": "blocked or rate limited"
+      "note": "http 202"
     },
     "Adzuna": {
-      "kept": 27,
-      "found": 27,
-      "new": 13,
+      "kept": 35,
+      "found": 35,
+      "new": 16,
       "checked": 4,
-      "final": 0
+      "final": 4
     },
     "The Muse": {
       "http": 404,
@@ -120,8 +120,8 @@
       "kept": 0
     },
     "USAJobs": {
-      "kept": 8,
-      "found": 8,
+      "kept": 9,
+      "found": 9,
       "new": 1,
       "checked": 1,
       "final": 1
@@ -131,57 +131,90 @@
       "note": "1 new email(s), 0 relevant job(s), full text sent to Claude"
     },
     "LinkedIn": {
-      "kept": 5,
-      "note": "2 new email(s), 5 relevant job(s) out of 8 in the alerts",
-      "found": 5,
-      "new": 2,
-      "checked": 2,
-      "final": 2
+      "kept": 11,
+      "note": "3 new email(s), 11 relevant job(s) out of 18 in the alerts",
+      "found": 11,
+      "new": 6,
+      "checked": 3,
+      "final": 3
     }
   },
   "newsletters": [
     {
       "source": "Study Hall",
-      "subject": "Will You Be My Mentor?",
-      "id": "<cOBUPXdoQBelRCW3qC1V6g@geopod-ismtpd-106>",
-      "date": "Mon, 14 Dec 2026 21:04:38 +0000 (UTC)",
-      "body": "Will You Be My Mentor?\nPaul McAdory reports on mentorship in media now\nDecember 14, 2026\nWill You Be My Mentor?\nPaul McAdory reports on mentorship in media now\nStudy Hall Wrapped!\nIt's that time of year again! We\u2019re compiling the annual roundup of our members' work. Please send us one article (or podcast, documentary, or book-length project), you're particularly proud of this year for Study Hall Wrapped.\nPlease send along 3 - 4 sentences about the work and any links you'd like for us to include. Email daniel@studyhall.xyz with the subject line \"Study Hall Wrapped Submission.\n\" We look forward to sharing your work!\nDeadline: December 22.\nInterview with Jeet Heer\nOn the latest podcast\nepisode\n, Jeet Heer, a national affairs correspondent at\nThe Nation\n, discussed the state of progressive media after the Blue Tsunami and how independent media has appealed to anti-war sentiment. In addition, Heer offered advice for writers who want to dabble in political takes. Watch on\nYouTube\n.\nProgressive Media After the Blue Tsunami ft. Jeet Heer\nPodcast Episode \u00b7 The Study Hall Podcast \u00b7 December 14 \u00b7 31m\nApple Podcasts\nWill You Be My Mentor?\nBy Paul McAdory\nShare on\nBluesky\n, Share on\nX\nSay you\u2019re a fledgling journalist or another species of up-and-coming media professional in late 2026. In the last year, premier operations like the\nWashington Post\nhave laid off hundreds of staff, and the\nBureau of Labor Statistics\nhas forecast that 2,800 reporter and journalist jobs will vanish between 2025 and 2035. Web traffic from search engines and socials that outlets depend on has slowed. LLMs and their outputs continue to reshape what and how people read and write. You know this and more that is bleak \u2014 for instance, that your Substack will probably not number among the few, the loud, the economically viable \u2014 and you seek hope and counsel. One traditional source for both is a mentor, an experienced elder who will care about your prospects, show you the ropes, help you find a job, and facilitate your transformation from a mewling cub reporter into a grizzled bear. But given the changing state of the industry, not to mention the difficulty of landing scarce entry-level positions, where does one acquire a mentor? And are they necessary, or even desirable?\nIn order to gain a view, however partial, into the state of mentorship within the industry,\nStudy Hall\nspoke to 15 writers and editors. Some were fresh out of college; others boasted two decades of experience. Eight said they had found mentors. Four said they didn\u2019t have one but would like to. And others, including some who have mentors, said that a wider network of peers, acquaintances, and friends had proved most important to their professional development.\nAsking someone how to find a mentor is a bit like asking them how to get a boyfriend. Go to school. Get a job. Take a workshop. Slide into DMs. Ask Chat why no one wants you. You\u2019ll know when it\u2019s right. Most important: come ready to engage with another person, not just to get something from them.\nIndeed, several of the people I spoke to emphasized the importance of reciprocity and genuineness in cultivating such relationships. \u201cMentorship is an ongoing conversation \u2014 it\u2019s inquiry and curiosity,\u201d Meredith Turits, a 39-year-old editorial director at\nFront Office Sports\n, told me. Turits credits a former internship supervisor with bringing her on as an associate digital editor at\nGlamour\nshortly after she graduated from college, and she\u2019s endeavored to pay it forward several times over in the years since. Many of her mentees have been former interns, while others have come from LinkedIn or via the alumni network of her alma mater, Tufts University.\nFor Turits, naked transactionality isn\u2019t the path to a meaningful mentor relationship. \u201cFor someone to reach out and say, \u2018Can you get me a job?\u2019 it's an incredible turnoff,\u201d Turits said. \u201cYoung people who start these conversations by saying, \u2018Tell me about you, tell me about your career, tell me the best advice you ever got,\u2019 those are the people who I have tended to stay in touch with and wanted to mentor.\u201d\nWhile reciprocity is critical, meeting in person is not. A \u201cdigital mentorship\u201d is what Kelly Pau, a 27-year-old editor at\nThe Architect\u2019s Newspaper\nand a freelance culture writer, found when she was paired with Erin DeJesus at the inaugural edition of the (now-defunct) Vox Media Writers Workshop in 2021. Over Zoom, DeJesus, then an editor at\nEater\n, advised Pau on pitching, the ethics of interviewing sources, and more. For about a year after the workshop concluded, the two continued holding regular Zoom conversations in which DeJesus would give feedback on Pau\u2019s pitches and they\u2019d discuss the job hunt. (The two now primarily communicate via email.) Both women are Asian American, and in DeJesus, Pau has also found someone in whom she could confide about the industry\u2019s iniquities.\nNot everyone meets their mentor when they\u2019re starting out. Matt Wille, 33 and an associate editor at\nGizmodo\nand an editor at\nThrust\n, found his mentor five years into his career, when he landed a job as managing editor at\nPaper Magazine\n. Before then, Wille had benefited from editorial contacts he made on Twitter; he\u2019d also learned how to edit while working his first full-time journalism job at\nInverse\n. But when Wille disclosed during his interview for the role at\nPaper\nthat he did not have robust experience running a budget or managing a team, Justin Moran, then editor in chief of the magazine, didn\u2019t scoff or check out. Rather, according to Wille, Moran said, in so many words, \u201cI can teach you.\u201d And he did.\n\u201cAll the way through, even to the end, he was still very willing to take the time to show me where I was making mistakes, what he thought I could be doing better,\u201d said Wille, who was laid off from\nPaper\nin 2025. Now that he\u2019s no longer with the outlet, Moran has continued to be a source of support when it comes to finding work and other opportunities.\nAnother intact avenue for finding a mentor: graduate school. While a PhD student at Stanford University, Mitch Therieau met author and\nn+1\nfounder Mark Greif and author and professor Laura Goode. Now an assistant professor of English at West Virginia University and a freelance cultural critic who has published barnburners at outlets like\nThe\nNew Yorker\nand\nThe Drift\n, Therieau credited Greif and Goode with teaching him about \u201cthis world of magazine writing, to the extent that it still exists.\u201d\nFrom Greif in particular, Therieau came to grasp the value of \u201cnot chasing the hottest trend, not chasing the hottest take, just trying to do justice to the things that you are preoccupied with,\u201d regardless of whether the end product provokes a mass of likes and reposts.\nSome described mentorship as desirable, but not nearly as important as learning by doing in journalism jobs, which are themselves harder and harder to come by.\n\u201cIt\u2019s not about not having mentors. It\u2019s actually just about not having enough jobs,\u201d said Lucy Dean Stockton, a social media research lead at\nMore Perfect Union\n. \u201cI don't think having conversations about your career really helps you in the same way that doing reporting helps you.\u201d\nWhile applying for jobs, Dean Stockton, who is 31, was paired with a mentor through the now inactive Zenith Cooperative, which matched journalists with mentors. Her experience with her mentor was positive, she said, but not as helpful as feedback or skill training she has received while employed.\nDaniel Drake, digital editor at\nThe\nNew York Review of Books\n, also vouched for the importance of early-career opportunities that aren\u2019t formal mentorship. His first job at the\nReview\ninvolved reading the edits made by the senior editors, which were done by hand, and typesetting them, said Drake, who\u2019s 41. \u201cThe experience of having edits shoveled in your direction was a really good way to learn how to edit. Rather than a mentorship, it was more like an apprenticeship,\" he said.\nThis particular workflow no longer exists at the\nReview\n, and, in general, Drake has concerns about the industry\u2019s future if the apprenticeship model disappears completely. \"Without this version of passing knowledge down, I worry that we have no idea how we plan on replacing ourselves, how we plan on reproducing the editorial machine,\" he said.\nNot everyone I spoke to saw traditional mentorship as valuable. Mentorship is \u201ca very strange American nepo custom\u201d or, at best, the name for a vulgar and antimeritocratic formation best hidden from public view, if it must exist at all, according to British writer and critic Jo Livingstone, 39. Livingstone\u2019s criticisms of mentorship were numerous: among other things, it connotes unfair treatment and is, further, like a bandaid meant to cover the great suppurating wound of bad management at certain publications.\nLivingstone wondered aloud, and half-jokingly, whether mentorship was something \u201cstraight people have a word for because they never have any reason to speak with people outside of their own generation.\u201d I couldn\u2019t say.\nRather than seeking mentorship from a boss, Livingstone prefers to foster an oppositional relationship to whoever\u2019s in charge of them. \u201cConflict is good,\u201d they said. \u201cThey don\u2019t have to like you to bring out the best work in you.\u201d\nOthers described leaning on available resources, whether peers or professors, without cultivating a traditional mentor-mentee relationship. Benny Sun, a 22-year-old graduate of NYU,\nrelaunched a then-defunct university-affiliated music magazine called\nSTATIC\nwhile he was in college. Restarting and running the magazine was mostly a solo endeavor. \u201cThere was nobody above me. And so it was a lot of figuring out how to do [things] by myself,\u201d he said. But he did rely on the advice of older students and what he learned from his professors, such as how to write a press inquiry and formulate a pitch, to make the magazine a success. Sun indicated that running\nSTATIC\nis part of the reason he was hired as a news writer at\nResident Advisor\nover the summer. \u201cI had maybe the most conducive infrastructure \u2014 or petri dish \u2014 for this to occur,\u201d he said. (Sun has since been promoted to staff writer.)\nAnd then there\u2019s friendship, that wellspring of free support and advice and petty jealousies and resentment \u2014 of closeness, with its entanglement of antagonism and goodwill and mutual cheerleading. I don\u2019t have a mentor, but I have a collection of friends and associates who put me up for assignments. They give me feedback on my ideas and even provide inadvertent advice for pitching unresponsive editors.\nOver martinis at the start of summer, a friend who is an editor for a prestigious and well-paying publication shared with me one strategy that writers have used to win assignments: be so persistent as to be importunate. Wear down your quarry; rain down upon them your full quiver of ideas; trust that one will strike them at a vulnerable or sluggish moment; believe that they will want to make the deluge stop or that one of the pitches you loose will at last fly swift and true. Not everyone wins a mentor to their side, but anyone can be effectively annoying."
+      "subject": "Opps of the Week: Kotaku, Mothership, Financial Times",
+      "id": "<DOCqOcGSR9WLB6IY9e2B3w@geopod-ismtpd-37>",
+      "date": "Tue, 15 Dec 2026 19:03:09 +0000 (UTC)",
+      "body": "Opps of the Week: Kotaku, Mothership, Financial Times\nA tech editor role with a salary range of $110,000 - $130,000\nDecember 15, 2026\nOpps of the Week: Kotaku, Mothership, Financial Times\nA tech editor role with a salary range of $110,000 - $130,000\nStudy Hall Wrapped!\nIt's that time of year again! We\u2019re compiling the annual roundup of our members' work. Please send us one article (or podcast, documentary, or book-length project), you're particularly proud of this year for Study Hall Wrapped.\nPlease send along 3 - 4 sentences about the work and any links you'd like for us to include. Email daniel@studyhall.xyz with the subject line \"Study Hall Wrapped Submission.\n\" We look forward to sharing your work!\nDeadline: December 22.\nInterview with Jeet Heer\nOn the latest podcast\nepisode\n, Jeet Heer, a national affairs correspondent at\nThe Nation\n, discussed the state of progressive media after the Blue Tsunami and how independent media has appealed to anti-war sentiment. In addition, Heer offered advice for writers who want to dabble in political takes. Watch on\nYouTube\n.\nProgressive Media After the Blue Tsunami ft. Jeet Heer\nPodcast Episode \u00b7 The Study Hall Podcast \u00b7 December 14 \u00b7 31m\nApple Podcasts\nNews Opps\nJank\n\u00a3250 for a 1,000-1,750 word feature\nCalling for pitches of \"features, opinions, recommendations and things that introduce or e...\nJank is always calling for pitches of \u201cfeatures, opinions, recommendations and things that introduce or explain PC games.\u201d They want to \u201cencourage pitches from new writers, and those with diverse backgrounds.\u201dThe rate is \u00a3250 for a 1,000-1,750 word feature. Send pitches to pitches@jank.cool...\nDetails and pitch contact here\nKotaku\n$150 for short features (750-1,000 words)\nCalling for pitches of \"unique angles or access to provide our readers with exclusive insi...\nKotaku is always calling for pitches of \"unique angles or access to provide our readers with exclusive insights, information, or high-quality writing about something they never knew they wanted to read about before.\" They are particularly interested in feature stories, opinion pieces, essays, report...\nDetails and pitch contact here\nBroadview\n$.50-$1.00/word\nCalling for pitches on death, dying, grief, and the afterlife\nBroadview editor and writer, Nicole Schmidt, is calling for pitches on death, dying, grief, and the afterlife, including stories on mortality, palliative care, medical assistance in dying, death doulas, caregiving, and faith. They are seeking Q&As, short opinion columns, reported essays, and fea...\nDetails and pitch contact here\nThis is just a sample of this week's new opportunities. There are more News listings on the\nopps finder\n.\nArts and Culture Opps\nMothership\n$250 per story\nPitches of \"articles in a wide variety of story formats\" on the intersection of games and ...\nMothership is always looking for pitches of \u201carticles in a wide variety of story formats\u201d on the intersection of games and identity, specifically as it pertains to gender, sexuality, and the bodies we inhabit in reality and in games. They publish investigative reporting, coverage of game studios...\nDetails and pitch contact here\nThis is just a sample of this week's new opportunities. There are more Arts and culture listings on the\nopps finder\n.\nCreative Opps\nPlayboy\n$250-$1,000\nPitches of \"sharp voices and original ideas that push against convention.\"\nPlayboy is always calling for pitches of \u201csharp voices and original ideas that push against convention.\u201d They publish \u201ca mix of fiction, non-fiction, and poetry, with a particular focus on work that challenges the status quo and pushes the boundaries of traditional storytelling.\u201d The ra...\nDetails and pitch contact here\nChannel Kindness\n$50 for contributors between the ages of 15 and 24\nAccepting submissions of first-person essays and reports on acts of kindness.\nChannel Kindness is accepting submissions of first-person essays and reports on acts of kindness. They are \u201clooking for content that reports on the kind, compassionate, and brave individuals, organizations, and events that shape our communities!\u201dThe rate is $50 for contributors between the ages...\nDetails and pitch contact here\nThis is just a sample of this week's new opportunities. There are more Creative listings on the\nopps finder\n.\nContent Opps\nWorks in Progress\n$2,000 per published review\nCalling for pitches of essay-length reviews of nonfiction books\nWorks in Progress is calling for pitches of book reviews, primarily essay-length reviews of nonfiction books that summarize a book\u2019s central argument and key facts while adding original analysis or criticism. They are also open to shorter reviews, literary approaches, and reviews of other works or...\nDetails and pitch contact here\nThis is just a sample of this week's new opportunities. There are more Content listings on the\nopps finder\n.\nDeadline Approaching\nThe Utah Plum\n$30/hr\nHiring freelance political writers based in Utah to cover 2027 legislative session from Ja...\nThe Utah Plum producer, David Childs, shared with Study Hall that they are hiring freelance political writers based in Utah to cover Utah\u2019s 2027 legislative session from Jan. 19 to March 5. They will analyze bills and live policy debates, conduct research and interview outreach to present the stro...\nDetails and pitch contact here\nAfar\n$0.50-$1/word\nAccepting pitches for its quarterly print magazine and digital site\nAfar is accepting pitches for its quarterly print magazine and digital site exploring impactful, immersive travel storytelling. Contributors will write reported features, personal essays, destination guides, culinary and design columns, photo essays, and travel news stories centered on places and th...\nDetails and pitch contact here\nTech Policy Press\n$110,000-$130,000\nHiring an Editor based in the US\nTech Policy Press is hiring an Editor based in the US to shape its coverage of technology policy and democracy through original reporting, analysis, and commissioned work. They will set the US editorial agenda, commission and edit outside contributors, cover policy developments, and build relationsh...\nDetails and pitch contact here\nChronicle of Higher Education\n$55,000/year\nAccepting applications for its 2027 Journalism Fellowship from July 2027 to July 2028\nThe Chronicle of Higher Education is accepting applications for its 2027 Journalism Fellowship, a 12-month reporting program for recent college graduates and early-career journalists. Fellows will work as general-assignment reporters covering higher education, politics, finance, and changes in colle...\nDetails and pitch contact here\nThe Washington Post\n$73,600 to $110,400\nHiring a breaking news reporter based in Washington, DC\nThe Washington Post is hiring a breaking news reporter based in Washington, DC to cover major local developments and chronicle the culture and daily life of the Washington region. They will report breaking news across DC, Maryland and Virginia, produce live coverage and quick-turn enterprise stories...\nDetails and pitch contact here\nDigital Counsel\n$70,000-$75,000\nHiring a Brand Editor, Content & Community based in NYC\nDigital Counsel is hiring a Brand Editor, Content & Community based in NYC to lead content strategy and copy production for a global arts and culture platform. They will write across social, web, newsletters, and campaigns; manage community engagement; develop editorial plans and recurring forma...\nDetails and pitch contact here\nReach PLC\nUndisclosed/negotiable\nSeeking a temporary Digital Editor in Bristol, England\nReach is hiring a fixed-term Digital Editor for SomersetLive and GloucestershireLive based remotely in Bristol, England to manage day-to-day newsdesk operations and drive audience and subscription growth across both local titles. They will shape editorial workflows and brand values while supporting...\nDetails and pitch contact here\nThe New York Times\n$120,000-$140,000\nHiring a Business Correspondent based in Tokyo to cover business and economics.\nThe New York Times is hiring a Business Correspondent based in Tokyo to cover business and economics. They will break news, explain how Japanese business works for a broad audience, and build a network of sources. Candidates should have at least five years of experience in reporting roles, knowledge...\nDetails and pitch contact here\nFinancial Times\n$75,000-$90,000\nHiring a US Consulting Industry Reporter based in NYC\nThe Financial Times is hiring a US Consulting Industry Reporter based in NYC to cover the consulting industry and produce a newsletter for early-career consultants. They will pitch and report news on the consulting sector, write pithy entries for a weekly newsletter, and develop social media content...\nDetails and pitch contact here\nMediaite\n$5,000-$7,500 per month\nHiring a remote Senior Editor based in the US on a 6-month temporary contract.\nMediaite is hiring a remote Senior Editor based in the US on a six month temporary contract to cover breaking news in politics, media, entertainment, and sports. They will edit and report on news from the White House to cable news studios, write objective news articles and opinion pieces, and manage...\nDetails and pitch contact here"
     }
   ],
   "jobs": [
     {
-      "title": "Freelance Writers",
-      "employer": "",
-      "location": "New York",
-      "link": "https://www.journalismjobs.com/1694450-freelance-writers-olive-oil-times-llc",
-      "source": "JournalismJobs",
-      "description": "JournalismJobs.com - Job Listing - Freelance Writers Freelance Writers Olive Oil Times LLC New York, New York Save Share Facebook Twitter Linkedin Email Apply Now Date Posted December 14, 2026 Industry Digital Media Specialty General Assignment Job Status Freelance Salary Not Specified Description: Olive Oil Times , an independent international news publication established in 2010, is expanding its network of freelance journalists worldwide. We are particularly interested in writers based in olive oil-producing regions of Europe, North Africa, the Middle East, the Americas and Australia. Our coverage spans agriculture, business, international trade, science, health, climate, public policy, food and culture. Most assignments are concise news articles of 350\u2013650 words . Our editors provide story leads, background information and access to an extensive international network of sources to fa"
-    },
-    {
-      "title": "Public Affairs Specialist",
-      "employer": "Veterans Health Administration",
-      "location": "Gainesville, Florida",
-      "link": "https://www.usajobs.gov:443/job/896521100",
+      "title": "Supervisory Public Affairs Specialist",
+      "employer": "Indian Health Service",
+      "location": "Rockville, Maryland",
+      "link": "https://www.usajobs.gov:443/job/896800700",
       "source": "USAJobs",
-      "description": "USAJOBS - Job Announcement Skip to main content Back to results Apply Back to results Public Affairs Specialist Department of Veterans Affairs Veterans Health Administration Veterans Health Administration - Malcom Randall VA Medical Center Apply Print Share Save Summary This job is open to Duties Requirements How you will be evaluated Required documents How to apply Summary The Public Affairs Specialist serves within the Medical Media Service of the North Florida/South Georgia Veterans Health System and is responsible for assisting with the planning, organization, coordination and day-to-day operation of comprehensive public affairs and medical media programs. The position supports the Healthcare System and its Community Based Outpatient Clinics and coordinates broadcast media interviews, news conferences and other media activities involving subject matter experts. Learn more about this "
+      "description": "USAJOBS - Job Announcement Skip to main content Back to results Apply Back to results Supervisory Public Affairs Specialist Department of Health and Human Services Indian Health Service Office of the Director, Public Affair Staff Apply Print Share Save Summary This job is open to Duties Requirements How you will be evaluated Required documents How to apply Summary This position is located in the Public Affairs Staff, Office of External Affairs, Indian Health Service Headquarters, Rockville, MD. The primary purpose of this position is to serve as Director, Public Affairs Staff, and principal affairs advisor to the Director, planning, directing, integrating, and evaluating the overall IHS public affairs program and supervising the Public Affairs Staff. A REAL ID will be required beginning May 7, 2025, in accordance with 6 C.F.R. 37.5 (2021). Learn more about this agency Summary This positi"
     },
     {
-      "title": "Editorial Lead",
-      "employer": "Ralph Lauren",
-      "location": "New York, NY",
-      "link": "https://www.linkedin.com/jobs/view/4483479518/",
+      "title": "Defence editor",
+      "employer": "DroneNews.org",
+      "location": "United States (Remote)",
+      "link": "https://www.linkedin.com/jobs/view/4499963381/",
       "from_email": true,
       "source": "LinkedIn",
       "description": ""
     },
     {
-      "title": "Producer, Audio",
-      "employer": "Cond\u00e9 Nast",
-      "location": "New York, NY",
-      "link": "https://www.linkedin.com/jobs/view/4485108359/",
+      "title": "Associate, Financial Communications, Litigation & Government Investigations- Burson Buchanan",
+      "employer": "Burson Cohn & Wolfe",
+      "location": "New York City, New York",
+      "link": "https://www.adzuna.com/details/6003624958",
+      "source": "Adzuna",
+      "description": "Associate, Financial Communications, Litigation & Government Investigations- Burson Buchanan Job in New York City, NY What? Where? Search Advanced Associate, Financial Communications, Litigation & Government Investigations- Burson Buchanan \u276e back to last search Burson Cohn & Wolfe New York, New York $91,222 per year - estimated ? NEW Apply for this job Who we are: Burson, part of WPP, is the global communications leader built to create value for clients through reputation. With highly specialized teams, industry-leading technologies and breakthrough creative, we help brands and businesses redefine reputation as a competitive advantage so they can lead today and into the future. When you work at Burson, you are part of a global community of lifelong learners who thrive at the edge of innovation. WPP (LSE/NYSE: WPP) is the trusted growth partner for the world\u2019s leading brands. We unite cut"
+    },
+    {
+      "title": "Freelance Trending & Human-Interest Reporter (US National Media)",
+      "employer": "LUXN",
+      "location": "United States (Remote)",
+      "link": "https://www.linkedin.com/jobs/view/4500923573/",
       "from_email": true,
       "source": "LinkedIn",
       "description": ""
+    },
+    {
+      "title": "Social Media & Content Creator Associate, Marketing & Communications",
+      "employer": "Forhyre",
+      "location": "New York City, New York",
+      "link": "https://www.adzuna.com/details/6005234257",
+      "source": "Adzuna",
+      "description": "Social Media & Content Creator Associate, Marketing & Communications Job in New York City, NY What? Where? Search Advanced Social Media & Content Creator Associate, Marketing & Communications \u276e back to last search Forhyre New York, New York $58,096 per year - estimated ? NEW Apply for this job Job DescriptionJob Description EB5Visa.io is seeking a motivated and well-rounded Social Media & Content Creator to help manage and grow our digital presence across social media, video, website content, and digital campaigns. This role is ideal for someone who is creative, organized, comfortable with both strategy and execution, and excited to create content for an international audience. The right candidate will be able to turn complex topics into clear, compelling digital content that builds trust, attracts engagement, and supports company growth. You will be responsible for planning, creating, p"
+    },
+    {
+      "title": "Gaming Writer",
+      "employer": "Polygon",
+      "location": "United States (Remote)",
+      "link": "https://www.linkedin.com/jobs/view/4501996276/",
+      "from_email": true,
+      "source": "LinkedIn",
+      "description": ""
+    },
+    {
+      "title": "Photo Editor (National Geographic)",
+      "employer": "The Walt Disney Company",
+      "location": "New York City, New York",
+      "link": "https://www.adzuna.com/details/6005453775",
+      "source": "Adzuna",
+      "description": "Photo Editor (National Geographic) Job in New York City, NY What? Where? Search Advanced Photo Editor (National Geographic) \u276e back to last search The Walt Disney Company New York, New York $105,577 per year - estimated ? NEW Apply for this job Job Requirements National Geographic is seeking a creative, collaborative, and visually driven Photo Editor to support storytelling across special projects, editorial packages, and enterprise content. Based in New York City, this role partners with editors, writers, photographers, and the Photo Manager, Special Projects to develop compelling visual narratives across print, digital, and social platforms. The ideal candidate has strong visual judgment, editorial instincts, and a passion for discovering talent and innovative approaches to visual storytelling. Responsibilities: Research, source, edit, and produce photography for special projects, edito"
+    },
+    {
+      "title": "Legal Transcriptionist/ Editor",
+      "employer": "Prevail",
+      "location": "New York City, New York",
+      "link": "https://www.adzuna.com/details/6005212450",
+      "source": "Adzuna",
+      "description": "Legal Transcriptionist/ Editor Job in New York City, NY What? Where? Search Advanced Legal Transcriptionist/ Editor \u276e back to last search Prevail New York, New York $58,534 per year - estimated ? NEW Apply for this job Job DescriptionJob Description About Prevail Legal A well-funded startup founded in San Francisco, our workforce includes a diverse collection of individuals located across the country. Our first-of-its-kind platform combines secure video conferencing with a collection of intuitive tools developed for conducting remote, in-person, and hybrid legal proceedings. By maintaining a dynamic work environment where employees collaborate and grow, we aim to modernize and transform the processes involved in court reporting, testimony management, trial preparation, use of video evidence, and more. Join us in disrupting the legal industry and beyond while working alongside our talente"
     }
   ]
 }
