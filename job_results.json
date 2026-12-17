@@ -1,21 +1,21 @@
 {
-  "generated": "2026-12-16T17:01:43.148878",
-  "count": 3,
-  "dead_links_dropped": 0,
-  "off_target_dropped": 3,
+  "generated": "2026-12-17T12:50:55.186158",
+  "count": 2,
+  "dead_links_dropped": 4,
+  "off_target_dropped": 1,
   "source_counts": {
-    "LinkedIn": 3
+    "JournalismJobs": 2
   },
   "diagnostics": {
     "JournalismJobs": {
       "http": "200",
-      "raw": 14,
+      "raw": 17,
       "method": "selectors",
-      "kept": 3,
-      "found": 3,
-      "new": 0,
-      "checked": 0,
-      "final": 0
+      "kept": 6,
+      "found": 6,
+      "new": 3,
+      "checked": 3,
+      "final": 2
     },
     "IRE": {
       "http": "200",
@@ -47,8 +47,8 @@
       "method": "sitemap",
       "kept": 4,
       "found": 4,
-      "new": 1,
-      "checked": 1,
+      "new": 0,
+      "checked": 0,
       "final": 0
     },
     "PRSA": {
@@ -74,13 +74,13 @@
       "method": "rss feed",
       "kept": 2,
       "found": 2,
-      "new": 2,
-      "checked": 2,
+      "new": 0,
+      "checked": 0,
       "final": 0
     },
     "Idealist": {
       "http": "200",
-      "raw": 114,
+      "raw": 113,
       "method": "sitemap",
       "kept": 2,
       "found": 2,
@@ -90,7 +90,7 @@
     },
     "MD State Jobs": {
       "http": "200",
-      "raw": 621,
+      "raw": 601,
       "method": "anchor-scan",
       "kept": 2,
       "found": 2,
@@ -106,9 +106,11 @@
       "note": "blocked or rate limited"
     },
     "Adzuna": {
-      "http": 503,
-      "kept": 0,
-      "note": "check ADZUNA_APP_ID / ADZUNA_APP_KEY secrets"
+      "kept": 38,
+      "found": 38,
+      "new": 18,
+      "checked": 4,
+      "final": 0
     },
     "The Muse": {
       "http": 404,
@@ -124,45 +126,30 @@
     },
     "Study Hall": {
       "kept": 0,
-      "note": "no new email (4 already read in an earlier run)"
+      "note": "no new email (3 already read in an earlier run)"
     },
     "LinkedIn": {
-      "kept": 14,
-      "note": "3 new email(s), 14 relevant job(s) out of 15 in the alerts",
-      "found": 14,
-      "new": 9,
-      "checked": 3,
-      "final": 3
+      "kept": 0,
+      "note": "no new email (4 already read in an earlier run)"
     }
   },
   "newsletters": [],
   "jobs": [
     {
-      "title": "Assistant Editorial Features Editor, Opinion",
-      "employer": "Dow Jones",
-      "location": "New York, NY (Hybrid)",
-      "link": "https://www.linkedin.com/jobs/view/4502728025/",
-      "from_email": true,
-      "source": "LinkedIn",
-      "description": ""
+      "title": "Data Reporter",
+      "employer": "",
+      "location": "New York",
+      "link": "https://www.journalismjobs.com/1694466-data-reporter-arkansas-today",
+      "source": "JournalismJobs",
+      "description": "JournalismJobs.com - Job Listing - Data Reporter Data Reporter Arkansas Today Little Rock, Arkansas See other jobs from this company Save Share Facebook Twitter Linkedin Email Apply Now Date Posted December 15, 2026 Industry Other Specialty Not Specified Job Status Full-time Salary Not Specified Description: Data Reporter Location: Little Rock or Bentonville, AR (Arkansas Today) Reports to: Lead Investigative Editor A new model for local investigative journalism Deep South Today \u2014 the nonprofit newsroom network that includes Arkansas Today in Little Rock and Bentonville, Mississippi Today in Jackson, Verite News in New Orleans, and The Current in Lafayette \u2014 is launching a first-of-its-kind partnership with The New York Times to expand investigative journalism across the Deep South. Together, we\u2019re building a regional investigative team that will dig deep into the systems and decisions s"
     },
     {
-      "title": "News Reporter - New York City",
-      "employer": "Northeastern University",
-      "location": "New York, NY (On-site)",
-      "link": "https://www.linkedin.com/jobs/view/4502206746/",
-      "from_email": true,
-      "source": "LinkedIn",
-      "description": ""
-    },
-    {
-      "title": "Social Media Editor, Basketball Lead, Yahoo Sports",
-      "employer": "Yahoo",
-      "location": "United States (Remote)",
-      "link": "https://www.linkedin.com/jobs/view/4501465773/",
-      "from_email": true,
-      "source": "LinkedIn",
-      "description": ""
+      "title": "Video Journalist",
+      "employer": "",
+      "location": "Remote",
+      "link": "https://www.journalismjobs.com/1694471-video-journalist-the-washington-times",
+      "source": "JournalismJobs",
+      "description": "JournalismJobs.com - Job Listing - Video Journalist Video Journalist The Washington Times Washington, District of Columbia See other jobs from this company Save Share Facebook Twitter Linkedin Email Apply Now Date Posted December 16, 2026 Industry Newspapers Specialty Politics Required Education Bachelor's Degree Remote / Telecommute Hybrid Job Status Full-time Salary 60,000-80,000 Description: The Washington Times is seeking a creative, motivated Video Journalist to join our growing video team and help tell compelling stories through original digital journalism. We're looking for someone with strong storytelling instincts, sharp news judgment, and a passion for finding creative ways to bring important stories to life through video. The ideal candidate is a journalist first \u2014 someone who can identify interesting angles, research and develop stories, write engaging scripts, conduct interv"
     }
   ]
 }
