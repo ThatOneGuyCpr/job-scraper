@@ -1,10 +1,11 @@
 {
-  "generated": "2026-12-17T12:50:55.186158",
-  "count": 2,
+  "generated": "2026-12-18T12:29:40.199156",
+  "count": 4,
   "dead_links_dropped": 4,
   "off_target_dropped": 1,
   "source_counts": {
-    "JournalismJobs": 2
+    "USAJobs": 1,
+    "LinkedIn": 3
   },
   "diagnostics": {
     "JournalismJobs": {
@@ -13,9 +14,9 @@
       "method": "selectors",
       "kept": 6,
       "found": 6,
-      "new": 3,
-      "checked": 3,
-      "final": 2
+      "new": 0,
+      "checked": 0,
+      "final": 0
     },
     "IRE": {
       "http": "200",
@@ -43,7 +44,7 @@
     },
     "SPJ": {
       "http": "200",
-      "raw": 24,
+      "raw": 22,
       "method": "sitemap",
       "kept": 4,
       "found": 4,
@@ -55,8 +56,8 @@
       "http": "404,200",
       "raw": 27,
       "method": "sitemap",
-      "kept": 4,
-      "found": 4,
+      "kept": 3,
+      "found": 3,
       "new": 0,
       "checked": 0,
       "final": 0
@@ -72,15 +73,15 @@
       "http": "200",
       "raw": 25,
       "method": "rss feed",
-      "kept": 2,
-      "found": 2,
-      "new": 0,
-      "checked": 0,
+      "kept": 3,
+      "found": 3,
+      "new": 1,
+      "checked": 1,
       "final": 0
     },
     "Idealist": {
       "http": "200",
-      "raw": 113,
+      "raw": 120,
       "method": "sitemap",
       "kept": 2,
       "found": 2,
@@ -90,7 +91,7 @@
     },
     "MD State Jobs": {
       "http": "200",
-      "raw": 601,
+      "raw": 589,
       "method": "anchor-scan",
       "kept": 2,
       "found": 2,
@@ -108,7 +109,7 @@
     "Adzuna": {
       "kept": 38,
       "found": 38,
-      "new": 18,
+      "new": 15,
       "checked": 4,
       "final": 0
     },
@@ -120,36 +121,59 @@
     "USAJobs": {
       "kept": 7,
       "found": 7,
-      "new": 0,
-      "checked": 0,
-      "final": 0
+      "new": 1,
+      "checked": 1,
+      "final": 1
     },
     "Study Hall": {
       "kept": 0,
       "note": "no new email (3 already read in an earlier run)"
     },
     "LinkedIn": {
-      "kept": 0,
-      "note": "no new email (4 already read in an earlier run)"
+      "kept": 13,
+      "note": "3 new email(s), 13 relevant job(s) out of 15 in the alerts",
+      "found": 13,
+      "new": 7,
+      "checked": 3,
+      "final": 3
     }
   },
   "newsletters": [],
   "jobs": [
     {
-      "title": "Data Reporter",
-      "employer": "",
-      "location": "New York",
-      "link": "https://www.journalismjobs.com/1694466-data-reporter-arkansas-today",
-      "source": "JournalismJobs",
-      "description": "JournalismJobs.com - Job Listing - Data Reporter Data Reporter Arkansas Today Little Rock, Arkansas See other jobs from this company Save Share Facebook Twitter Linkedin Email Apply Now Date Posted December 15, 2026 Industry Other Specialty Not Specified Job Status Full-time Salary Not Specified Description: Data Reporter Location: Little Rock or Bentonville, AR (Arkansas Today) Reports to: Lead Investigative Editor A new model for local investigative journalism Deep South Today \u2014 the nonprofit newsroom network that includes Arkansas Today in Little Rock and Bentonville, Mississippi Today in Jackson, Verite News in New Orleans, and The Current in Lafayette \u2014 is launching a first-of-its-kind partnership with The New York Times to expand investigative journalism across the Deep South. Together, we\u2019re building a regional investigative team that will dig deep into the systems and decisions s"
+      "title": "Supervisory Public Affairs Specialist",
+      "employer": "U.S. Army Test and Evaluation Command",
+      "location": "Aberdeen Proving Ground, Maryland",
+      "link": "https://www.usajobs.gov:443/job/897061100",
+      "source": "USAJobs",
+      "description": "USAJOBS - Job Announcement Skip to main content Back to results Apply Back to results Supervisory Public Affairs Specialist Department of the Army U.S. Army Test and Evaluation Command U.S. Army Test and Evaluation Command Headquarters Apply Print Share Save Summary This job is open to Duties Requirements How you will be evaluated Required documents How to apply Summary About the Position: This announcement is for a Supervisory Public Affairs Specialist position located at the U.S. Army Evaluation Center Headquarters (HQ) with a duty location of Aberdeen Proving Ground, Maryland. (merit) The U.S. Army Test and Evaluation Command has various incentives that may be available for highly qualified candidates. This includes Permanent Change of Station Allowance. Learn more about this agency Summary About the Position: This announcement is for a Supervisory Public Affairs Specialist position l"
     },
     {
-      "title": "Video Journalist",
-      "employer": "",
-      "location": "Remote",
-      "link": "https://www.journalismjobs.com/1694471-video-journalist-the-washington-times",
-      "source": "JournalismJobs",
-      "description": "JournalismJobs.com - Job Listing - Video Journalist Video Journalist The Washington Times Washington, District of Columbia See other jobs from this company Save Share Facebook Twitter Linkedin Email Apply Now Date Posted December 16, 2026 Industry Newspapers Specialty Politics Required Education Bachelor's Degree Remote / Telecommute Hybrid Job Status Full-time Salary 60,000-80,000 Description: The Washington Times is seeking a creative, motivated Video Journalist to join our growing video team and help tell compelling stories through original digital journalism. We're looking for someone with strong storytelling instincts, sharp news judgment, and a passion for finding creative ways to bring important stories to life through video. The ideal candidate is a journalist first \u2014 someone who can identify interesting angles, research and develop stories, write engaging scripts, conduct interv"
+      "title": "Investigative Reporter",
+      "employer": "Project On Government Oversight",
+      "location": "Washington, DC (Remote)",
+      "link": "https://www.linkedin.com/jobs/view/4502717677/",
+      "from_email": true,
+      "source": "LinkedIn",
+      "description": ""
+    },
+    {
+      "title": "Investigative Reporter",
+      "employer": "National Association of Black Journalists (NABJ)",
+      "location": "Washington, DC",
+      "link": "https://www.linkedin.com/jobs/view/4503063167/",
+      "from_email": true,
+      "source": "LinkedIn",
+      "description": ""
+    },
+    {
+      "title": "Producer/Editor",
+      "employer": "Law & Crime",
+      "location": "New York City Metropolitan Area (Remote)",
+      "link": "https://www.linkedin.com/jobs/view/4501873037/",
+      "from_email": true,
+      "source": "LinkedIn",
+      "description": ""
     }
   ]
 }
