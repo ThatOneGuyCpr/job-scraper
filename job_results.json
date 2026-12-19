@@ -1,12 +1,9 @@
 {
-  "generated": "2026-12-18T12:29:40.199156",
-  "count": 4,
+  "generated": "2026-12-19T11:52:17.344876",
+  "count": 0,
   "dead_links_dropped": 4,
-  "off_target_dropped": 1,
-  "source_counts": {
-    "USAJobs": 1,
-    "LinkedIn": 3
-  },
+  "off_target_dropped": 3,
+  "source_counts": {},
   "diagnostics": {
     "JournalismJobs": {
       "http": "200",
@@ -14,8 +11,8 @@
       "method": "selectors",
       "kept": 6,
       "found": 6,
-      "new": 0,
-      "checked": 0,
+      "new": 2,
+      "checked": 2,
       "final": 0
     },
     "IRE": {
@@ -44,7 +41,7 @@
     },
     "SPJ": {
       "http": "200",
-      "raw": 22,
+      "raw": 20,
       "method": "sitemap",
       "kept": 4,
       "found": 4,
@@ -54,12 +51,12 @@
     },
     "PRSA": {
       "http": "404,200",
-      "raw": 27,
+      "raw": 32,
       "method": "sitemap",
-      "kept": 3,
-      "found": 3,
-      "new": 0,
-      "checked": 0,
+      "kept": 4,
+      "found": 4,
+      "new": 1,
+      "checked": 1,
       "final": 0
     },
     "States Newsroom": {
@@ -75,13 +72,13 @@
       "method": "rss feed",
       "kept": 3,
       "found": 3,
-      "new": 1,
-      "checked": 1,
+      "new": 0,
+      "checked": 0,
       "final": 0
     },
     "Idealist": {
       "http": "200",
-      "raw": 120,
+      "raw": 121,
       "method": "sitemap",
       "kept": 2,
       "found": 2,
@@ -91,7 +88,7 @@
     },
     "MD State Jobs": {
       "http": "200",
-      "raw": 589,
+      "raw": 571,
       "method": "anchor-scan",
       "kept": 2,
       "found": 2,
@@ -107,9 +104,9 @@
       "note": "blocked or rate limited"
     },
     "Adzuna": {
-      "kept": 38,
-      "found": 38,
-      "new": 15,
+      "kept": 31,
+      "found": 31,
+      "new": 18,
       "checked": 4,
       "final": 0
     },
@@ -119,61 +116,17 @@
       "kept": 0
     },
     "USAJobs": {
-      "kept": 7,
-      "found": 7,
-      "new": 1,
-      "checked": 1,
-      "final": 1
+      "kept": 8,
+      "found": 8,
+      "new": 0,
+      "checked": 0,
+      "final": 0
     },
-    "Study Hall": {
+    "Newsletters": {
       "kept": 0,
-      "note": "no new email (3 already read in an earlier run)"
-    },
-    "LinkedIn": {
-      "kept": 13,
-      "note": "3 new email(s), 13 relevant job(s) out of 15 in the alerts",
-      "found": 13,
-      "new": 7,
-      "checked": 3,
-      "final": 3
+      "note": "IMAP error: error"
     }
   },
   "newsletters": [],
-  "jobs": [
-    {
-      "title": "Supervisory Public Affairs Specialist",
-      "employer": "U.S. Army Test and Evaluation Command",
-      "location": "Aberdeen Proving Ground, Maryland",
-      "link": "https://www.usajobs.gov:443/job/897061100",
-      "source": "USAJobs",
-      "description": "USAJOBS - Job Announcement Skip to main content Back to results Apply Back to results Supervisory Public Affairs Specialist Department of the Army U.S. Army Test and Evaluation Command U.S. Army Test and Evaluation Command Headquarters Apply Print Share Save Summary This job is open to Duties Requirements How you will be evaluated Required documents How to apply Summary About the Position: This announcement is for a Supervisory Public Affairs Specialist position located at the U.S. Army Evaluation Center Headquarters (HQ) with a duty location of Aberdeen Proving Ground, Maryland. (merit) The U.S. Army Test and Evaluation Command has various incentives that may be available for highly qualified candidates. This includes Permanent Change of Station Allowance. Learn more about this agency Summary About the Position: This announcement is for a Supervisory Public Affairs Specialist position l"
-    },
-    {
-      "title": "Investigative Reporter",
-      "employer": "Project On Government Oversight",
-      "location": "Washington, DC (Remote)",
-      "link": "https://www.linkedin.com/jobs/view/4502717677/",
-      "from_email": true,
-      "source": "LinkedIn",
-      "description": ""
-    },
-    {
-      "title": "Investigative Reporter",
-      "employer": "National Association of Black Journalists (NABJ)",
-      "location": "Washington, DC",
-      "link": "https://www.linkedin.com/jobs/view/4503063167/",
-      "from_email": true,
-      "source": "LinkedIn",
-      "description": ""
-    },
-    {
-      "title": "Producer/Editor",
-      "employer": "Law & Crime",
-      "location": "New York City Metropolitan Area (Remote)",
-      "link": "https://www.linkedin.com/jobs/view/4501873037/",
-      "from_email": true,
-      "source": "LinkedIn",
-      "description": ""
-    }
-  ]
+  "jobs": []
 }
