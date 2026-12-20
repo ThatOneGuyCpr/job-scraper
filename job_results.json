@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-19T11:52:17.344876",
+  "generated": "2026-12-20T11:57:52.323719",
   "count": 0,
   "dead_links_dropped": 4,
-  "off_target_dropped": 3,
+  "off_target_dropped": 0,
   "source_counts": {},
   "diagnostics": {
     "JournalismJobs": {
@@ -11,8 +11,8 @@
       "method": "selectors",
       "kept": 6,
       "found": 6,
-      "new": 2,
-      "checked": 2,
+      "new": 0,
+      "checked": 0,
       "final": 0
     },
     "IRE": {
@@ -51,12 +51,12 @@
     },
     "PRSA": {
       "http": "404,200",
-      "raw": 32,
+      "raw": 31,
       "method": "sitemap",
-      "kept": 4,
-      "found": 4,
-      "new": 1,
-      "checked": 1,
+      "kept": 3,
+      "found": 3,
+      "new": 0,
+      "checked": 0,
       "final": 0
     },
     "States Newsroom": {
@@ -78,7 +78,7 @@
     },
     "Idealist": {
       "http": "200",
-      "raw": 121,
+      "raw": 119,
       "method": "sitemap",
       "kept": 2,
       "found": 2,
@@ -104,9 +104,9 @@
       "note": "blocked or rate limited"
     },
     "Adzuna": {
-      "kept": 31,
-      "found": 31,
-      "new": 18,
+      "kept": 33,
+      "found": 33,
+      "new": 16,
       "checked": 4,
       "final": 0
     },
