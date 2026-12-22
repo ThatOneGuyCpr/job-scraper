@@ -1,18 +1,16 @@
 {
-  "generated": "2026-12-21T14:55:30.595047",
-  "count": 3,
+  "generated": "2026-12-22T13:52:02.768091",
+  "count": 0,
   "dead_links_dropped": 4,
-  "off_target_dropped": 1,
-  "source_counts": {
-    "LinkedIn": 3
-  },
+  "off_target_dropped": 0,
+  "source_counts": {},
   "diagnostics": {
     "JournalismJobs": {
       "http": "200",
-      "raw": 19,
+      "raw": 17,
       "method": "selectors",
-      "kept": 6,
-      "found": 6,
+      "kept": 5,
+      "found": 5,
       "new": 0,
       "checked": 0,
       "final": 0
@@ -74,13 +72,13 @@
       "method": "rss feed",
       "kept": 4,
       "found": 4,
-      "new": 1,
-      "checked": 1,
+      "new": 0,
+      "checked": 0,
       "final": 0
     },
     "Idealist": {
       "http": "200",
-      "raw": 114,
+      "raw": 117,
       "method": "sitemap",
       "kept": 1,
       "found": 1,
@@ -90,10 +88,10 @@
     },
     "MD State Jobs": {
       "http": "200",
-      "raw": 581,
+      "raw": 569,
       "method": "anchor-scan",
-      "kept": 2,
-      "found": 2,
+      "kept": 1,
+      "found": 1,
       "new": 0,
       "checked": 0,
       "final": 0
@@ -106,8 +104,8 @@
       "note": "blocked or rate limited"
     },
     "Adzuna": {
-      "kept": 24,
-      "found": 24,
+      "kept": 29,
+      "found": 29,
       "new": 15,
       "checked": 4,
       "final": 0
@@ -118,61 +116,17 @@
       "kept": 0
     },
     "USAJobs": {
-      "kept": 8,
-      "found": 8,
+      "kept": 5,
+      "found": 5,
       "new": 0,
       "checked": 0,
       "final": 0
     },
-    "Study Hall": {
+    "Newsletters": {
       "kept": 0,
-      "note": "1 new email(s), 0 relevant job(s), full text sent to Claude"
-    },
-    "LinkedIn": {
-      "kept": 15,
-      "note": "4 new email(s), 15 relevant job(s) out of 20 in the alerts",
-      "found": 15,
-      "new": 9,
-      "checked": 3,
-      "final": 3
+      "note": "IMAP error: error"
     }
   },
-  "newsletters": [
-    {
-      "source": "Study Hall",
-      "subject": "Media Opps: Morning Brew, Bon App\u00e9tit, Fansplaining",
-      "id": "<mwo0zHZTSTyLhqFNzwo0CQ@geopod-ismtpd-46>",
-      "date": "Fri, 18 Dec 2026 19:08:22 +0000 (UTC)",
-      "body": "Media Opps: Morning Brew, Bon Appe\u0301tit, Fansplaining\nWrite about fan culture for $300\nDecember 18, 2026\nMedia Opps: Morning Brew, Bon Appe\u0301tit, Fansplaining\nWrite about fan culture for $300\nClassified Ads\nVideo is increasingly becoming the place to get as many eyeballs as possible for your reporting. But as a journalist, it can be difficult to manage editing, uploading, and monitoring your content.\nbeehiiv\nis making it easier than ever. With beehiiv\u2019s podcast video feature, you don\u2019t have to upload your content on separate platforms. Just upload it on beehiiv and your video will appear across Apple Podcasts, Spotify, and YouTube. If you also want an audio version of your podcast (media in 2026, am I right?), beehiiv takes care of that too by automatically posting the audio on all platforms. You can monitor all of your data all in one place.\nSign up for free\n, or use code STUDYHALL30 for 30% off free months.\nStudy Hall Wrapped!\nIt's that time of year again! We\u2019re compiling the annual roundup of our members' work. Please send us one article (or podcast, documentary, or book-length project), you're particularly proud of this year for Study Hall Wrapped.\nPlease send along 3 - 4 sentences about the work and any links you'd like for us to include. Email daniel@studyhall.xyz with the subject line \"Study Hall Wrapped Submission.\n\" We look forward to sharing your work!\nDeadline: December 22.\nInterview with Jeet Heer\nOn the latest podcast\nepisode\n, Jeet Heer, a national affairs correspondent at\nThe Nation\n, discussed the state of progressive media after the Blue Tsunami and how independent media has appealed to anti-war sentiment. In addition, Heer offered advice for writers who want to dabble in political takes. Watch on\nYouTube\n.\nProgressive Media After the Blue Tsunami ft. Jeet Heer\nPodcast Episode \u00b7 The Study Hall Podcast \u00b7 December 14 \u00b7 31m\nApple Podcasts\nThe listings are now posted throughout the week on our\nOpportunity Finder\n.\nIf you have any technical questions or want to submit an opportunity m, please email \u2018\nsupport AT studyhall DOT xyz\nwith \u201cOpps:\u201d in the subject line.\nPlease note:\nAnything marked as \u201c\nNEW\n\u201d is from the past seven days and is included alongside newly added opps (but more than one week old). Finally, old opps from previous issues with upcoming deadlines are listed at the end of the newsletter.\nCALLS FOR PITCHES\nPlease note:\nWe are not endorsing every publication or company listed here. Engaging with a publication or company is entirely up to the reader. We currently sort each section from the most to least recently posted.\nFinal note:\nBefore pitching,\nalways\ncheck the links to confirm the opportunities are still available.\nTIME-SENSITIVE PITCH CALLS\nNEW:\n-Short Story, Long is\naccepting submissions\nof short stories 2k-8k words long (with the 3,000-5,500 range being preferred). Every published story will be paired with original art, and both writer and artist are each paid $150. Submit through their\nSubmittable page\nthrough the end of 2026. See our\nOpps Finder listing\nfor more info.\n(Dec 17)\nNEW:\n-Sask Dispatch is always\ncalling for pitches\nof \u201cshort essays, profiles, and reviews\u201d on \u201cgrassroots activism, environmental activism, rural stories, Indigenous rights, arts and culture, economic justice, ecology, gender equity, harm reduction, and more.\u201d \u201cWe welcome pitches from unpublished writers, seasoned freelancers, front-line activists, and anyone with a compelling story.\u201d The rate is $100 for profiles, short essays, and reviews (less than 1,000 words). Send pitches to\namielle@briarpatchmagazine.com\nby December 30. See our\nOpps Finder listing\nfor more info.\n(Dec 17)\nNEW:\n-Limit Break Comics is\ncalling for pitches\nof crime noir comics featuring Greek mythology for its upcoming anthology,\nReturn to Shadow\n. The book will feature 24 four-page comics, with each story incorporating an element of Greek myth and a crime noir twist. The editors are seeking 20th-century settings for retellings of Greek myths, and all stories must be completed in full color. The rate is \u20ac100 per page, payable via PayPal to one specified address. Submit pitches through the\npitch form\nby January 30\n. See our\nOpps Finder listing\nfor more info.\n(Dec 14)\n-Works in Progress is\ncalling for pitches\nof book reviews, primarily essay-length reviews of nonfiction books that summarize a book\u2019s central argument and key facts while adding original analysis or criticism. They are also open to shorter reviews, literary approaches, and reviews of other works or subjects. The rate is $2,000 per published review. Submit a review of about 3,000 words, up to 5,000 words, with any accompanying links, images, and data visualizations through the\nsubmission page\nby January 4\n. See our Opps Finder listing for more info.\n(Dec 10)\n-Broadview editor and writer, Nicole Schmidt, is\ncalling for pitches\non death, dying, grief, and the afterlife, including stories on mortality, palliative care, medical assistance in dying, death doulas, caregiving, and faith. They are seeking Q&As, short opinion columns, reported essays, and features, including lighter or unexpected angles. Rates start at 50 cents per word, with features paying $1 per word. Email pitches to\nn.schmidt@broadview.org\nby\nJanuary 8\n, after reviewing the\nsubmission guidelines\n. See our\nOpps Finder listing\nfor more info.\n(Dec 10)\n-Floodlight is\ncalling for pitches\nfor 1,000 to 2,000-word investigations into the plastics industry. Contributors will pursue clear accountability angles examining plastic pollution, public health effects, industry lobbying, disinformation, and greenwashing, with priority given to stories highlighting environmental injustices affecting vulnerable communities. The publication is seeking freelance journalists with relevant writing samples to deliver thoroughly fact-checked stories\nslated for January publication\n. Pay is $2 per word. See our\nOpps Finder listing\nfor more info.\n(Nov 25)\nEVERGREEN PITCH CALLS\nNEW:\n-Fansplaining is\ncalling for pitches\nof \u201cfeatures, criticism, and personal essays on fandom and fan culture.\u201d They are \u201cespecially interested in global perspectives and marginalized demographics, and want to encourage early career writers to reach out as well\u2014while our editorial standards are rigorous, we are excited to work with new voices.\u201d The rate is $300 per piece. Send pitches through their\npitch form\n. See our\nOpps Finder listing\nfor more info.\n(Dec 17)\nNEW:\n-Playboy is always\ncalling for pitches\nof \u201csharp voices and original ideas that push against convention.\u201d They publish \u201ca mix of fiction, non-fiction, and poetry, with a particular focus on work that challenges the status quo and pushes the boundaries of traditional storytelling.\u201d The rates range from $250 to $1,000. Send pitches through their\npitch form\n. See our\nOpps Finder listing\nfor more info.\n(Dec 14)\nNEW:\n-Mothership is always looking for pitches of \u201carticles in a wide variety of story formats\u201d on the intersection of games and identity, specifically as it pertains to gender, sexuality, and the bodies we inhabit in reality and in games. They publish investigative reporting, coverage of game studios run by people who aren\u2019t cisgender men, and games criticism through a gender or queer lens. They also publish well-considered news analysis and opinion, and personal essays from people of marginalized genders, races, classes, and abilities. The rate is $250 per story, and they accept pitches from new voices. Send pitches to\nteam@mothership.blog\n. See our\nOpps Finder listing\nfor more info.\n(Dec 14)\nNEW:\n-Channel Kindness is\naccepting submissions\nof first-person essays and reports on acts of kindness. They are \u201clooking for content that reports on the kind, compassionate, and brave individuals, organizations, and events that shape our communities!\u201d The rate is $50 for contributors between the ages of 15 and 24. Send pitches through their\nsubmission form\n. See our\nOpps Finder listing\nfor more info.\n(Dec 14)\nNEW:\n-Kotaku is always\ncalling for pitches\nof \"unique angles or access to provide our readers with exclusive insights, information, or high-quality writing about something they never knew they wanted to read about before.\" They are particularly interested in feature stories, opinion pieces, essays, reported scoops, sweeping investigations, and fascinating interviews. They are not interested in reviews or previews. The rate is $150 for short features (750-1,000 words) and $300 for more in-depth articles. Send pitches to\npitches@kotaku.com\n. See our\nOpps Finder listing\nfor more info.\n(Dec 14)\nNEW:\n-Jank is always\ncalling for pitches\nof \u201cfeatures, opinions, recommendations and things that introduce or explain PC games.\u201d They want to \u201cencourage pitches from new writers, and those with diverse backgrounds.\u201d The rate is \u00a3250 for a 1,000-1,750 word feature. Send pitches to\npitches@jank.cool\n. See our\nOpps Finder listing\nfor more info.\n(Dec 14)\n-Aftermath is always looking for pitches of investigative or reported stories and stories that include the voices of players, workers, and community members. They are especially interested in essays that connect games, technology, and the internet to politics, current events, cultural trends, and other areas. They are open to experimental formats that tell stories in ways beyond text. The rate is $300 for shorter pieces, and $500 for more in-depth reporting and analysis. Send pitches to\nfreelance@aftermath.site\n. See our\nOpps Finder listing\nfor more info.\n(Nov 24)\n-The Nerve is always\nlooking for pitches\nof \u201cinvestigations, which tend to be around the dangers of big tech, the rise of the hard right and the climate emergency.\u201d They also publish \u201cfeature articles that fit within our core areas: culture in its broadest baggiest sense, politics and technology or articles that sit at the intersection of these main areas.\u201d The rate is $1.25 per word, paid on publication.\u201d Send pitches to\nthenerve.news@gmail.com\n. See our\nOpps Finder listing\nfor more info.\n(Nov 24)\n-Balls & Strikes is always\nlooking for pitches\nof stories about the Supreme Court, the legal profession, the federal judiciary, and election-denying judges. \u201cIf you have a story idea in our wheelhouse, please email me at\npitches@ballsandstrikes.org\nso that I can pay you money to write it.\u201d The rate is $300 for 800-1,000 words. Send pitches to\npitches@ballsandstrikes.org\n. See our\nOpps Finder listing\nfor more info.\n(Nov 23)\nFELLOWSHIPS, INTERNSHIPS, AND RESIDENCIES\nNEW:\n-New America is\naccepting applications\nfor its Class of 2028 New America Fellows program, which supports \u201cthinkers, creators, and storytellers whose work shapes public conversation on the defining issues of our time.\u201d The fellowship provides unrestricted funding, a supportive community, and increased visibility for narrative-driven nonfiction projects, including books, films, longform articles, and podcasts. Applicants should have substantial reporting on their project or significant experience in the field it covers. The stipend is $50,000, and the program is open to U.S. citizens and permanent residents.\nApply through the\napplication page\nby February 1.\nSee our\nOpps Finder listing\nfor more info.\n(Dec 17)\nNEW:\n-STAT is\naccepting applications\nfor its Disability in Health Care Reporting Fellowship, a 12-month program for journalists interested in covering disability issues while building their health and science reporting skills. The fellow will report on barriers to health care access for disabled people, cultivate sources, and write a mix of breaking news, scoops, and enterprise. Candidates should have up to five years of professional journalism experience, with a strong interest in reporting on disability issues. The salary is $75,000.\nApply through the\nfellowship page\nby January 22.\nSee our\nOpps Finder listing\nfor more info.\n(Dec 16)\nNEW:\n-Fader is\nhiring\na Spring 2027 Writing Intern based in NYC to cover music news and interview artists. They will cover music news, transcribe interviews, and research cultural trends, with the opportunity to interview artists and write about regional scenes. Candidates should be enrolled in an undergraduate or graduate program, have a deep curiosity about music across genres, and have a willingness to learn and meet deadlines. This is an unpaid role, but will count toward college credit. See our\nOpps Finder listing\nfor more info.\n(Dec 14)\nNEW:\n-The International Women\u2019s Media Foundation is\naccepting applications\nfor the 2026 Alicia C. Shepard Legacy Fellowship, which provides grants of up to $3,500 to women and nonbinary journalists of any nationality for ambitious reporting projects, professional development, and opportunities that advance diversity in journalism. Applicants must work primarily as journalists and have at least three years of professional journalism experience outside internships. Applications must be submitted in English, though reporting may be conducted in any language. Grants of up to $3,500 are available.\nApply through the\nfellowship page\nby January 11.\nSee our\nOpps Finder listing\nfor more info.\n(Dec 14)\n-The Chronicle of Higher Education is\naccepting applications\nfor its 2027 Journalism Fellowship, a 12-month reporting program for recent college graduates and early-career journalists. Fellows will work as general-assignment reporters covering higher education, politics, finance, and changes in colleges and universities. Applicants should have a bachelor\u2019s degree, strong storytelling and reporting skills, and the ability to pitch stories, work on deadline, and handle multiple assignments. Previous higher-education reporting experience is not required. The salary is $55,000 a year. The fellowship runs from July 2027 to July 2028 and may be remote in Virginia, Maryland, Michigan, Washington, Texas, Florida, North Carolina, and New York, or hybrid from Washington, DC.\nApply\nwith a cover letter, r\u00e9sum\u00e9, five clips in a single PDF, three story pitches, and three references. Applications will be reviewed\nstarting January 15\n. See our\nOpps Finder listing\nfor more info.\n(Dec 10)\n-The Allbritton Journalism Institute is\naccepting applications\nfor its two-year journalism fellowship program, which is open to applicants authorized to work in the US for the full duration of the fellowship. Applicants must be able to work in the US without employment-based immigration sponsorship. Apply through the fellowship\napplication page\nby January 31, 2027\n. See our\nOpps Finder listing\nfor more info.\n(Dec 09)\n-Defector is\naccepting applications\nfor its 2027 Editorial Fellows program, hiring three early-career media workers for 12-month contracts as Editorial Assistant, Newsletters and Engagement Fellow, and Reporting Fellow. Positions are remote and open to US-based applicants, with preference given to equally qualified candidates based in New York State. Contracts may be extended for an additional 12 months. The salary is $65,000 for each position. Apply through the individual\njob pages\nby January 7, 2027\n. Separate applications are required for each role. See our\nOpps Finder listing\nfor more info.\n(Dec 09)\n-UC Berkeley is\naccepting applications\nfor the Ferriss-UC Berkeley Psychedelic Journalism Fellowship, which supports journalists producing in-depth print and audio reporting on the science, policy, business, and culture of psychedelics. The program awards eight $10,000 reporting fellowships and two $15,000 investigative reporting fellowships annually. Applicants should have compelling, underreported story ideas grounded in political, economic, scientific, or cultural contexts. Journalists of all nationalities and backgrounds are eligible. Fellowships provide $10,000 or $15,000.\nApply through the\nfellowship page\nby January 31.\nSee our\nOpps Finder listing\nfor more info.\n(Dec 03)\nFULL-TIME JOURNALISM JOBS\nNEW YORK CITY\nNEW:\n-Bon App\u00e9tit is\nhiring\na Test Kitchen Editor based in NYC to develop and oversee recipes and food content across digital, print, video, social, and other platforms. They will set recipe lineups, manage development and production from concept to publication, collaborate with chefs and contributors, use SEO and audience insights to guide content, create recipes and editorial stories, and mentor junior team members. Candidates should have at least two years of hands-on culinary experience and two years of editorial experience, a strong editorial voice, project management and collaboration skills, and an interest in on-camera work. The salary range is $80,000 to $90,000, and this is a guild position. See our\nOpps Finder listing\nfor more info.\n(Dec 17)\nNEW:\n-Vogue is\nhiring\na Senior Editor, Features and News based in NYC to guide its culture, arts, and news coverage across digital and print. They will assign, edit, and publish stories; oversee breaking news and coverage of major cultural events; manage the editorial calendar and daily digital lineup; develop writers; and coordinate cross-platform publishing and promotion. Candidates should have at least five years of experience in a fast-paced, news-driven editorial environment, strong writing and editing skills, experience managing a team and developing writers, and the ability to oversee stories from pitch to publication. The salary range is $92,000 to $140,000, and this is a guild position. See our\nOpps Finder listing\nfor more info.\n(Dec 17)\nNEW:\n-Ars Technica is\nhiring\na Senior IT Reporter based in Albany, NY to produce daily content on artificial intelligence and machine learning. They will write news and analysis, collaborate with editors across beats, and advise on AI-related coverage. Candidates should have two to three years of reporting experience, strong technical communication skills, and expertise in AI/ML architecture, open-source ecosystems, or enterprise deployments. The salary range is $86,000 to $100,000. See our\nOpps Finder listing\nfor more info.\n(Dec 16)\nNEW:\n-Fox News Media is\nhiring\na Freelance Writer based in NYC for Fox & Friends to write compelling headlines and scripts for the morning show. They will produce graphics, cut video and sound bites, and collaborate with the writing team. Candidates should have at least one year of writing or television experience, exceptional scriptwriting skills, and the ability to work overnight hours. The rate is $28.85 to $36.06 per hour. See our\nOpps Finder listing\nfor more info.\n(Dec 16)\nNEW:\n-The WNET Group is\nhiring\na Chief Storytelling Officer based in NYC to lead the organization\u2019s storytelling vision across broadcast, streaming, digital, and social platforms. They will set a creative strategy, hold greenlight authority for new initiatives, and oversee the development of nonfiction, documentary films, and series. Candidates should have a record of delivering exceptional nonfiction storytelling, experience leading creative teams, and sound commercial judgment. The salary range is $375,000 to $425,000. See our\nOpps Finder listing\nfor more info.\n(Dec 16)\nNEW:\n-The New York Times is\nhiring\na New England Bureau Chief based in the US to lead coverage of the region. They will direct coverage plans, cultivate source networks, manage stringers and freelancers, and produce stories across print and digital platforms. Candidates should have at least 10 years of experience in journalism, including five years in a leadership role, and a deep understanding of New England. The salary range is $180,000 to $190,000. See our\nOpps Finder listing\nfor more info.\n(Dec 15)\nNEW:\n-The New York Post is\nhiring\na Digital Production Editor based in NYC to program the homepage and optimize digital stories for a 6-day night shift. They will balance the homepage, use analytics to guide decisions, and pitch stories of interest to the audience. Candidates should have at least three years of experience as a breaking news/homepage editor, strong editorial judgment, and hands-on experience with WordPress. The salary range is $72,500 to $85,000. See our\nOpps Finder listing\nfor more info.\n(Dec 16)\nNEW:\n-NBCUniversal is\nhiring\na Content Supply Chain Specialist based in NYC to design and support end-to-end digital asset management (DAM) and media asset management (MAM) workflows. They will build automation for the media asset lifecycle, from ingest through delivery, and integrate supplementary CSC systems. Candidates should have three years of experience in media operations or technology, one year of workflow or automation platform support, and experience with DAM/MAM solutions. The salary range is $100,000 to $130,000. See our\nOpps Finder listing\nfor more info.\n(Dec 14)\nNEW:\n-WNYC is\nhiring\na Politics Editor based in NYC to lead its multiplatform politics coverage. They will oversee journalists covering New York City and Albany, manage coverage of the mayor and state policymaking, and collaborate with the New York Public News Network. Candidates should have five years of professional journalism experience, familiarity with the New York political landscape, and strong text and audio editing skills. The salary range is $115,000 to $130,000. See our\nOpps Finder listing\nfor more info.\n(Dec 14)\n-CBS News is\nhiring\na WGA Assignment Editor based in NYC to cover the 24/7 assignment desk and coordinate news coverage for the CBS News Streaming Network. They will monitor news wires and social media, build and optimize video content, and secure guests and witnesses for live coverage. Candidates should have three years of experience in a local, cable, or network newsroom, including two years as an assignment desk editor, and be available for early mornings, nights, weekends, and holidays. The salary range is $81,150 to $83,000. See our\nOpps Finder listing\nfor more info.\n(Dec 09)\n-GQ is\nhiring\na Staff Writer, Culture based in NYC to cover entertainment, internet culture, politics, and emerging digital subcultures for\nGQ.com\nand print. They will write breaking news and blog posts, report interviews and features, pitch original stories, and identify emerging cultural trends and personalities. Candidates should h"
-    }
-  ],
-  "jobs": [
-    {
-      "title": "Writing Associate Producer, The Briefing with Jen Psaki",
-      "employer": "Versant Media",
-      "location": "New York, NY (Hybrid)",
-      "link": "https://www.linkedin.com/jobs/view/4504345276/",
-      "from_email": true,
-      "source": "LinkedIn",
-      "description": ""
-    },
-    {
-      "title": "Deputy Editor",
-      "employer": "Capital B",
-      "location": "United States (Remote)",
-      "link": "https://www.linkedin.com/jobs/view/4502582401/",
-      "from_email": true,
-      "source": "LinkedIn",
-      "description": ""
-    },
-    {
-      "title": "Jr. Content Writer - WFH",
-      "employer": "Torentify",
-      "location": "United States (Remote)",
-      "link": "https://www.linkedin.com/jobs/view/4504366047/",
-      "from_email": true,
-      "source": "LinkedIn",
-      "description": ""
-    }
-  ]
+  "newsletters": [],
+  "jobs": []
 }
