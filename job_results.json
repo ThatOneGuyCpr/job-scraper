@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T07:48:00+00:00",
+ "generated": "2026-12-23T08:18:08+00:00",
  "digest_date": "2026-12-23",
  "count": 25,
  "alerts": [],
@@ -51,10 +51,10 @@
   },
   "PRSA": {
    "http": "200",
-   "raw": 52,
+   "raw": 51,
    "method": "selectors",
-   "kept": 2,
-   "found": 2,
+   "kept": 1,
+   "found": 1,
    "new": 0,
    "final": 0
   },
@@ -86,7 +86,7 @@
    "final": 0
   },
   "ONA Career Center": {
-   "http": "403",
+   "http": "202",
    "raw": 0,
    "kept": 0,
    "method": "none",
@@ -94,7 +94,7 @@
    "page": ""
   },
   "Employer feeds": {
-   "raw": 1330,
+   "raw": 1324,
    "kept": 54,
    "note": "51 of 51 company feeds read",
    "found": 54,
@@ -102,12 +102,12 @@
    "final": 0
   },
   "Adzuna": {
-   "raw": 914,
-   "kept": 84,
+   "raw": 916,
+   "kept": 87,
    "miami_read": 229,
    "miami_kept": 5,
-   "found": 84,
-   "new": 39,
+   "found": 87,
+   "new": 40,
    "final": 0
   },
   "USAJobs": {
@@ -159,7 +159,8 @@
    "source": "Idealist",
    "description": "Health Justice Policy Analyst - Job - Idealist Get Involved Find a Job Find a Job Jobs Internships Organizations Nonprofit Salary Explorer Crowdsourced compensation data in the nonprofit sector. Insights for job seekers and employers. Career Advice Informative and practical resources to help guide you throughout your social-impact career. Volunteer Volunteer Find Volunteer Opportunities Search Organizations ... Mid-level Salary : | USD $73,765 - $90,459 / year Idealist encourages all organizations to include salary ranges when possible. | Yearly Salary Description The National Partnership for Women & Families is a nonprofit, nonpartisan 501(c)(3) organization that fights for equity for all women and families. | The Policy Analyst for Health Justice position is based in Washington, DC and reports to the Director for Health System Transformation.",
    "link_checked": true,
-   "digest_date": "2026-12-23"
+   "digest_date": "2026-12-23",
+   "id": "3df70e60d1f4"
   },
   {
    "title": "Editor, Florida Phoenix",
@@ -169,7 +170,8 @@
    "source": "States Newsroom",
    "description": "Editor, Florida Phoenix \u2022 States Newsroom Staff Openings Editor, Florida Phoenix Join States Newsroom as Editor-in-Chief of the Florida Phoenix, an award-winning site for news about Sunshine State government, policy and politics. States Newsroom, the nation\u2019s largest state-focused nonprofit news network, is looking for an experienced journalist to serve as editor-in-chief of the Florida Phoenix . Based in ... QUALIFICATIONS & COMPENSATION The ideal candidate will have at least 10 years of professional reporting and/or editing experience, a history of effectively developing and coaching reporters and a deep knowledge of Florid | The minimum salary for this position is $95,000.",
    "link_checked": true,
-   "digest_date": "2026-12-23"
+   "digest_date": "2026-12-23",
+   "id": "b215ff3e31ac"
   },
   {
    "title": "EMERGENCY MEDICAL SERVICES COMMUNICATION OPERATOR I",
@@ -179,7 +181,8 @@
    "source": "MD State Jobs",
    "description": "Job Announcement: EMERGENCY MEDICAL SERVICES COMMUNICATION OPERATOR I - State of Maryland Skip to Main Content Menu Menu Maryland.gov Phone Directory State Agencies Online Services EMERGENCY MEDICAL SERVICES COMMUNICATION OPERATOR I Recruitment # 26-004421-0001 Job details and properties Department MD Institute for Emergency Medical Svcs Systems Date Opened 12/10/2026 5:00:00 PM Filing Deadline 12/24/2026 11:59:00 ... PM Salary $49,214.00 - $77,620.00/year Employment Type Full-Time Work Location Baltimore City Go Back Apply View Benefits GRADE 11 LOCATION OF POSITION 653 W.",
    "link_checked": true,
-   "digest_date": "2026-12-23"
+   "digest_date": "2026-12-23",
+   "id": "8e50e7e29741"
   },
   {
    "title": "Reporter",
@@ -189,7 +192,8 @@
    "source": "JournalismJobs",
    "description": "JournalismJobs.com - Job Listing - Reporter Reporter Status Coup News Remote, United States Save Share Facebook Twitter Linkedin Email Date Posted December 22, 2026 Industry Digital Media Specialty National/World News Required Education Bachelor's Degree Remote / Telecommute Telecommute Job Status Full-time Salary $65,000-70,000 w/ healthcare, paid vacation, potential bonuses Description: ***This is NOT your typical ... 2-4 years reporting experience (preferably w/ on-camera experience) .",
    "link_checked": true,
-   "digest_date": "2026-12-23"
+   "digest_date": "2026-12-23",
+   "id": "e4f6a89b6a0c"
   },
   {
    "title": "Public Affairs Specialist (Civics Education Outreach Coordinator)",
@@ -199,7 +203,8 @@
    "description": "Grade 00/00. Pay $121785 to $197200. Application deadline 2027-01-11. The Public Affairs Specialist (Civics Education Outreach Coordinator) position is dedicated to managing the civics education program in the Office of Public Affairs (OPA). OPA provides communication services for judges, court staff, the AO, and is the liaison between the judiciary, news media, and the public. The OPA's core programs are media ... Applicants must have at least one full year (52 weeks) (preferably 6 years) of specialized experience which is in or directly related to the line of work of this position. | Specialized experience must demonstrate experience in ALL areas defined below: | Leadership experience in federal or state court or a government agency;",
    "source": "USAJobs",
    "link_checked": false,
-   "digest_date": "2026-12-23"
+   "digest_date": "2026-12-23",
+   "id": "dc1366f5a744"
   },
   {
    "title": "Local News Reporter",
@@ -209,7 +214,8 @@
    "source": "MediaBistro",
    "description": "Local News Reporter Job in Baltimore, MD USA at Hearst Television Local News Reporter Hearst Television \u00b7 Baltimore, MD USA \u00b7 1 days ago National multimedia company reaching 24 million households Pay : $65,000-$68,000/yr Job type : Full Time Save Job Apply with MB WBAL-TV, the NBC affiliate in Baltimore, Maryland is looking for a Reporter who can create story ideas, conduct informed interviews, develop sources, and ... You will be a versatile, enterprising self-starter who is fast, efficient, works well under tight deadlines, can develop sources, and has excellent live reporting skills. | The salary range for this position is $65,000.00 - $68,000.00. | Have and exhibit unwavering journalistic integrity and ethical standards Requirements Professional reporting experience Experience with enterprise reporting and ability to uncover details Your demo reel is indicative of ",
    "link_checked": true,
-   "digest_date": "2026-12-23"
+   "digest_date": "2026-12-23",
+   "id": "53f999daed16"
   },
   {
    "title": "Associate Editor, Spectrum",
@@ -219,7 +225,8 @@
    "source": "SPJ",
    "description": "Associate Editor, Spectrum in New York City, NY | Society of Professional Journalists Job Summary IEEE Spectrum is seeking a journalist to take ownership of our AI and cybersecurity coverage. You\u2019ll investigate how emerging technologies work, test the claims made for them, and explain both the engineering advances and failures that matter. This is a chance to develop a distinctive beat, pursue ambitious stories, and ... Five or more years of experience in journalism. | IEEE employees enjoy a competitive salary commensurate with experience and a comprehensive benefits package, including medical, dental, 401(k) plan with company match, a tuition reimbursement program, flexible spending a",
    "link_checked": true,
-   "digest_date": "2026-12-23"
+   "digest_date": "2026-12-23",
+   "id": "a571e8a19176"
   },
   {
    "title": "Temporary Assistant Deals Editor",
@@ -229,7 +236,8 @@
    "source": "Employer feeds",
    "description": "Forbes is an iconic global media brand that has symbolized success for over a century. Fueled by journalism that informs and inspires, Forbes spotlights the doers and doings shaping industries, achieving success and making an impact on the world. Forbes connects and convenes the most influential communities ranging from billionaires, business leaders and rising entrepreneurs to creators and innovators. The Forbes ... Has at least 3-4 years of experience writing and editing commerce content (deals and news coverage preferred) Has impeccable writing skills Thrives in a fast-paced, deadline-oriented environment Understands SEO best prac | #LI-RL1 #LI-REMOTE This role may evolve over time. | Some positions may require candidates to be based in a specific location for consideration while some roles may be fully remote (within the U.S.) if it aligns with the needs of the position.",
    "link_checked": false,
-   "digest_date": "2026-12-23"
+   "digest_date": "2026-12-23",
+   "id": "fbdbb8f8253f"
   },
   {
    "title": "Regional Communications Specialist (Research and Development)",
@@ -239,7 +247,8 @@
    "description": "About the Role As a key member of our Research and Development team, you\u2019ll shape how our research, insights, and innovations are communicated and shared. This role combines strategic communications, editorial expertise, and creative storytelling to make complex research accessible and engaging. You\u2019ll collaborate with researchers, marketing leaders, and communications partners to develop compelling content, elevate thought leadership, and strengthen the visibility and impact of our research bo\u2026",
    "source": "Adzuna",
    "link_checked": false,
-   "digest_date": "2026-12-23"
+   "digest_date": "2026-12-23",
+   "id": "7b02bfb3c149"
   },
   {
    "title": "Congressional beat reporter",
@@ -249,7 +258,8 @@
    "source": "JournalismJobs",
    "description": "JournalismJobs.com - Job Listing - Congressional beat reporter Congressional beat reporter Stars and Stripes Washington, District of Columbia See other jobs from this company Save Share Facebook Twitter Linkedin Email Apply Now Date Posted December 21, 2026 Industry Newspapers Specialty Not Specified Job Status Full-time Salary $62,000-$67,000 Description: Stars and Stripes, the editorially independent daily ... military worldwide, is seeking a congressional beat reporter based in Washington, D.C. | Proven experience in daily journalism Strong reporting, writing and interviewing skills under deadline pressure Familiarity with social media platforms and digital storytelling tools Knowledge of the military or defense ",
    "link_checked": true,
-   "digest_date": "2026-12-23"
+   "digest_date": "2026-12-23",
+   "id": "9b08af4866b2"
   },
   {
    "title": "Media Relations Coordinator #88",
@@ -259,7 +269,8 @@
    "description": "Grade 00/00. Pay $74367 to $130143. Application deadline 2027-01-05. The Senate Sergeant at Arms is seeking a Media Relations Coordinator. The complete vacancy announcement and application can be found on the United States Senate Career Page at https://sen.gov/1VNZQ. This vacancy announcement closes at 11:59pm EST on the closing date. Late applications will not be accepted. Desired Qualifications Strong customer ... Experience in or understanding of media relations, including working with journalists and news organizations. | Required Work Experience At least two years of relevant experience.",
    "source": "USAJobs",
    "link_checked": false,
-   "digest_date": "2026-12-23"
+   "digest_date": "2026-12-23",
+   "id": "fed5534af2f4"
   },
   {
    "title": "Editorial Fellowship",
@@ -269,7 +280,8 @@
    "source": "MediaBistro",
    "description": "Editorial Fellowship Job in New York City, NY at Mansueto Ventures Editorial Fellowship Mansueto Ventures \u00b7 New York City, NY, USA \u00b7 6 days ago Publisher of Inc. and Fast Company, empowering innovators and entrepreneurs. Pay : $25-$25/hr Level : Entry Level Job type : Internship Save Job Apply on Company Site ABOUT THE ROLE The Mansueto Ventures Editorial Fellowship is a one-year internship designed to give recent ... This is a hybrid role and will require weekly in-office presence on Tuesday, Wednesday, and Thursday at our corporate office at 7 World Trade Center, New York, NY. | $25 + Paid Time Off (PTO) and benefits eligible.",
    "link_checked": true,
-   "digest_date": "2026-12-23"
+   "digest_date": "2026-12-23",
+   "id": "ba8da693d4bb"
   },
   {
    "title": "Assistant Editor, Data Journalism",
@@ -279,7 +291,8 @@
    "source": "SPJ",
    "description": "Assistant Editor, Data Journalism in Watervliet, NY | Society of Professional Journalists The mission of The New York Times is to seek the truth and help people understand the world. That means independent journalism is at the heart of all we do as a company. It\u2019s why we have a world-renowned newsroom that sends journalists to report on the ground from nearly 160 countries. It\u2019s why we focus deeply on how our ... You will report to the Data Editor, who is based in New York City. | 5+ years of data journalism experience Proficiency working with data in Python and/or R, spreadsheets and relational databases Preferred Qualifications: | 2+ years of leadership, editing and/or mentorship experience Experience leading a data journalism team Experience with, and a preference for, working collaboratively on multidisciplinary teams Experience data-editing in ",
    "link_checked": true,
-   "digest_date": "2026-12-23"
+   "digest_date": "2026-12-23",
+   "id": "5c096b782ad1"
   },
   {
    "title": "Associate Account Executive, Public Affairs",
@@ -289,7 +302,8 @@
    "source": "Employer feeds",
    "description": "ABOUT BERLINROSEN BerlinRosen is part of Orchestra, a strategic communications and marketing company built for today\u2019s complex and fragmented world. From decoding audiences to designing bold strategies, Orchestra integrates people, platforms, and stories that stick to help clients build lasting influence. The company offers programs that span from the highest level of strategic business counsel through to tactical ... The best-suited candidate will have excellent writing and organizational skills, plus internship or other relevant experience in strategic communications, journalism, political campaigns, and/or government. | This role is based in our New York, N.Y. | office on a hybrid basis. | $66,500 - $70,000 We're part of Orchestra, the first communications company built for today\u2019s media landscape.",
    "link_checked": false,
-   "digest_date": "2026-12-23"
+   "digest_date": "2026-12-23",
+   "id": "92f2e3c290e4"
   },
   {
    "title": "Communications and Multimedia Specialist Role",
@@ -299,7 +313,8 @@
    "description": "About OPEN Data Jobs OPEN Data Jobs (ODJ) connects communications, multimedia, and audiovisual specialists with meaningful work on federal programs. Our aim reaches beyond any single opening. We want to help you understand your strengths, find the right role, and grow throughout your career. ODJ is organized around Roles and Openings. A Role is a durable career type, such as Data Engineer or Communications and Multimedia Specialist: it describes the work, the skills that count, and where the pa\u2026",
    "source": "Adzuna",
    "link_checked": false,
-   "digest_date": "2026-12-23"
+   "digest_date": "2026-12-23",
+   "id": "ce71f1e60c15"
   },
   {
    "title": "Diagnostic Radiologic Technologist-Picture Archival Communication System (PACS)-Amended",
@@ -309,7 +324,8 @@
    "description": "Grade 11/11. Pay $87776 to $114114. Application deadline 2026-12-31. *****A recruitment/relocation incentive may be offered to highly qualified candidate(s).***** The PACS Technologist provides planning, guidance, instruction, maintenance, and troubleshooting for all aspects of the daily operations relating to the Picture Archiving and Communications Systems section. This position serves as a specialist providing ... Minimum of three (3) years experience as a PACS administrator at a large Healthcare facility and able to provide remote access support as necessary.",
    "source": "USAJobs",
    "link_checked": false,
-   "digest_date": "2026-12-23"
+   "digest_date": "2026-12-23",
+   "id": "aa8483e503bb"
   },
   {
    "title": "Freelance Media Relations Consultant (16 - 24 hours per week)",
@@ -319,7 +335,8 @@
    "source": "MediaBistro",
    "description": "Freelance Media Relations Consultant (16 - 24 hours per week) Job in New York at SpareRoom Freelance Media Relations Consultant (16 - 24 hours per week) SpareRoom \u00b7 New York \u00b7 Remote \u00b7 26 days ago Level : Manager Job type : Freelance Save Job Apply on Company Site SpareRoom is looking for a freelance, ideally East Coast-based, media relations expert to secure press coverage in our key US markets. The ideal person ... The right person will act as an extension of the existing marcomms team based in the UK (which is why we have a preference for East-Coast), focusing on generating quality consumer media coverage for SpareRoom, using data",
    "link_checked": true,
-   "digest_date": "2026-12-23"
+   "digest_date": "2026-12-23",
+   "id": "1124cb3fda2c"
   },
   {
    "title": "MLex M&A Reporter",
@@ -329,7 +346,8 @@
    "source": "SPJ",
    "description": "MLex M&A Reporter in Washington, DC | Society of Professional Journalists Law360, a LexisNexis company, is an online newswire for business lawyers that covers major litigation, transactions, and regulatory issues. Founded in 2004 and acquired by LexisNexis in 2012, Law360 is a cutting-edge organization and one of the fastest-growing subscription news services in the U.S. Our subscribers include the largest law firms ... $72,500/annually We know your well-being and happiness are key to a long and successful career.",
    "link_checked": true,
-   "digest_date": "2026-12-23"
+   "digest_date": "2026-12-23",
+   "id": "804ba7e778b9"
   },
   {
    "title": "Associate Account Executive, Public Affairs",
@@ -339,7 +357,8 @@
    "source": "Employer feeds",
    "description": "ABOUT BERLINROSEN BerlinRosen is part of Orchestra, a strategic communications and marketing company built for today\u2019s complex and fragmented world. From decoding audiences to designing bold strategies, Orchestra integrates people, platforms, and stories that stick to help clients build lasting influence. The company offers programs that span from the highest level of strategic business counsel through to tactical ... The best-suited candidate will have excellent writing and organizational skills, plus internship or other relevant experience in strategic communications, journalism, political campaigns, and/or government. | This role is based in our New York, N.Y. | office on a hybrid basis. | $66,500 - $70,000 Orchestra is the first communications company built for today\u2019s media landscape.",
    "link_checked": false,
-   "digest_date": "2026-12-23"
+   "digest_date": "2026-12-23",
+   "id": "90f103a0a8a7"
   },
   {
    "title": "Junior Motion Graphics Editor (Remote)",
@@ -349,7 +368,8 @@
    "description": "Job Description Remote | Flexible Hours | Contract | Data Labeling \\n Pay Rate: $17/hr (USD) \\n At Workada, we're not just labeling data, we're helping improve the technology people use every day. Our work creates the examples and feedback that make advanced systems more accurate, consistent, and useful. \\n What You'll Do \\n Evaluate outputs from AI models, text, images, video, and documents against detailed criteria. Assess quality, spot errors and inconsistencies, and write clear, well-reason\u2026",
    "source": "Adzuna",
    "link_checked": false,
-   "digest_date": "2026-12-23"
+   "digest_date": "2026-12-23",
+   "id": "25d854e72513"
   },
   {
    "title": "Editor, Axios Local",
@@ -359,7 +379,8 @@
    "source": "Employer feeds",
    "description": "The big picture: Axios is a growth-stage company dedicated to providing trustworthy, essential news in a format that respects readers' time. We publish daily newsletters in 43 cities across America \u2014 and counting. We're hiring editors to work with our teams across the country. Why it matters: You'll work with reporters in multiple cities, helping them get their local readers smarter, faster on the news, events and ... You're comfortable guiding expert reporters in a remote-first environment. | Experience in a fast-paced newsroom. | Starting salary for this role is in the range of $95,000 - $120,000 and is dependent on numerous factors, including but not limited to location, work experience, and skills. | What Axios brings to the table besides salary:",
    "link_checked": false,
-   "digest_date": "2026-12-23"
+   "digest_date": "2026-12-23",
+   "id": "ae1db0af5050"
   },
   {
    "title": "Junior User Guide Writer (Remote)",
@@ -369,7 +390,8 @@
    "description": "Job Description Remote | Flexible Hours | Contract | Data Labeling \\n Pay Rate: $17/hr (USD) \\n At Workada, we're not just labeling data, we're helping improve the technology people use every day. Our work creates the examples and feedback that make advanced systems more accurate, consistent, and useful. \\n What You'll Do \\n Evaluate outputs from AI models, text, images, video, and documents against detailed criteria. Assess quality, spot errors and inconsistencies, and write clear, well-reason\u2026",
    "source": "Adzuna",
    "link_checked": false,
-   "digest_date": "2026-12-23"
+   "digest_date": "2026-12-23",
+   "id": "3c1faaaef89d"
   },
   {
    "title": "Business Editor",
@@ -379,7 +401,8 @@
    "source": "Employer feeds",
    "description": "Who we are Semafor is a global news platform for an increasingly complex world in which consumers are overwhelmed by too many news sources and unsure what to trust. We are building Semafor to enable world-class journalists to deliver reporting and insights with rigor in journalistic forms that ensure a new level of transparency. Our editors and reporters distill the most important stories from all over in formats ... Ideal candidates bring a strong track record of coaching reporters, elevating coverage, and delivering fast and sparkling copy, as well as experience in the pace and platforms of online breaking news and daily newsletter | This senior editor position will be based in Semafor's New York office. | The base salary range for this role is $150,000 - $200,000 annually based on individual candidate experience.",
    "link_checked": false,
-   "digest_date": "2026-12-23"
+   "digest_date": "2026-12-23",
+   "id": "72a943e71f05"
   },
   {
    "title": "Copy Editor, FOX & Friends",
@@ -389,7 +412,8 @@
    "description": "OVERVIEW OF THE COMPANY Fox News Media FOX News Media operates the FOX News Channel (FNC), FOX Business Network (FBN), FOX News Digital, FOX News Audio, FOX News Books, the direct-to-consumer digital streaming services FOX Nation and FOX News International and the newly announced platform FOX Weather. Currently the number one network in all of cable, FNC has also been the most watched television news channel for 20 consecutive years, while FBN currently ranks among the top business channels on \u2026",
    "source": "Adzuna",
    "link_checked": false,
-   "digest_date": "2026-12-23"
+   "digest_date": "2026-12-23",
+   "id": "0e583b2cff00"
   },
   {
    "title": "Deputy Editor of Live Journalism",
@@ -399,7 +423,8 @@
    "source": "Employer feeds",
    "description": "Who we are Semafor is a global news platform for an increasingly complex world in which consumers are overwhelmed by too many news sources and unsure what to trust. We are building Semafor to enable world-class journalists to deliver reporting and insights with rigor in journalistic forms that ensure a new level of transparency. Our editors and reporters distill the most important stories from all over in formats ... 12-15 years of experience in business journalism, with a deep understanding of how US and global business leaders and their teams operate A strong existing network globally across the C-suite, finance, policy, and the pr | Salary Range: | $150,000 -$180,000 Additional job details Semafor offers a Flexible Paid Time Off (PTO) policy to our full-time, salaried employees who may take paid time off as-needed without a prescribed limit or defined balance.",
    "link_checked": false,
-   "digest_date": "2026-12-23"
+   "digest_date": "2026-12-23",
+   "id": "727d0f44ee8c"
   }
  ]
 }
