@@ -22,6 +22,12 @@ check('mediabistro employer',j.employer_from_page('https://www.mediabistro.com/j
 f=lambda e:{'title':'Associate Account Executive, Public Affairs','employer':e,'location':'NY','link':e}
 check('one owner',len(j.fuzzy_dedupe([f('BerlinRosen'),f('Orchestra'),f('Prosek Partners')])),2)
 check('widget','membersuite' in j.widget_clues(B('<script src="https://ire.membersuite.com/w.js"></script>','html.parser'),''),True)
+# IRE's data file
+class R:
+    status_code=200
+    def json(s): return [dict(job_title=t,company='Co',location=m,city=c,state=st,expires_on='2027-01-16T16:28:47.000Z',posting_url='https://ire.users.membersuite.com/'+t) for t,m,c,st in [('Investigative Reporter','Remote','Washington','DC'),('Editorial Fellows','Remote','',''),('News Editor','Hybrid','',''),('Reporter','In-Office','Houston','TX'),('Managing Editor','','New York','NY'),('Fact-Checker','Hybrid','New York','NY')]]
+j.fetch=lambda *a,**k:R()
+check('ire',[(x['title'],x['location']) for x in j.scrape_board('IRE','x')],[('Investigative Reporter','Washington, DC (Remote)'),('Editorial Fellows','Remote'),('Fact-Checker','New York, NY')])
 # Gmail: stray whitespace trimmed, address quoted, encoded login on the second try
 tries=[]
 class M:

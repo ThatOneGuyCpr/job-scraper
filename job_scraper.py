@@ -1045,6 +1045,42 @@ def widget_clues(soup, raw):
     return "; loads from: " + ", ".join(h[:140] for h in hits[:14]) if hits else ""
 
 
+def scrape_ire(url):
+    """
+    IRE's page is drawn by a widget that reads this public data file, so read
+    the file. The postings themselves are drawn by a script too, which is why
+    they skip the link check.
+    """
+    try:
+        r = fetch(url)
+        rows = r.json() if r.status_code == 200 else None
+    except Exception as e:
+        r, rows = None, None
+        print(f"  IRE: {type(e).__name__}")
+    if not isinstance(rows, list):
+        diag("IRE", http=str(r.status_code) if r is not None else "error", raw=0, kept=0,
+             note="IRE's data file didn't load; the widget on ire.org/jobs may have changed")
+        print("  IRE: 0  (data file didn't load)")
+        return []
+    jobs = []
+    for p in rows:
+        title = clean_title(p.get("job_title") or "")
+        spot = ", ".join(x for x in (p.get("city"), p.get("state")) if x)
+        mode = p.get("location") or ""
+        if mode == "Remote":
+            spot = f"{spot} (Remote)" if spot else "Remote"
+        ends = str(p.get("expires_on") or "")[:10]
+        # With no city, "Hybrid" means somewhere it doesn't say
+        if title and p.get("posting_url") and is_relevant(title, spot or mode):
+            jobs.append({"title": title, "employer": p.get("company") or "",
+                         "location": spot, "link": p["posting_url"], "source": "IRE",
+                         "description": f"Listing expires {ends}." if ends else "",
+                         "trusted": True})
+    diag("IRE", http="200", raw=len(rows), kept=len(jobs), method="data file")
+    print(f"  IRE: {len(jobs)}  (via data file, {len(rows)} listings read)")
+    return jobs
+
+
 def scrape_board(name, urls):
     """
     Collect listings from a job board, trying several ways in until one works.
@@ -1055,6 +1091,8 @@ def scrape_board(name, urls):
     feed, or the sitemap. The first method that turns anything up wins, and the
     diagnostics record which one, so a board going quiet shows why.
     """
+    if name == "IRE":
+        return scrape_ire(urls)
     if isinstance(urls, str):
         urls = [urls]
     jobs, methods, statuses, raw_total = [], [], [], 0
@@ -1069,6 +1107,8 @@ def scrape_board(name, urls):
             statuses.append(f"error {type(e).__name__}")
             continue
         statuses.append(str(r.status_code))
+        if r.status_code in (202, 403, 429) and not methods:
+            break            # it said no; asking for the other pages won't help
         if r.status_code != 200:
             continue
 
@@ -1113,8 +1153,8 @@ def scrape_board(name, urls):
     method = "/".join(dict.fromkeys(methods)) or "none"
     http = ",".join(dict.fromkeys(statuses))
     if not methods:
-        if statuses and all(s in ("403", "429") for s in statuses):
-            note = "blocked or rate limited"
+        if statuses and all(s in ("202", "403", "429") for s in statuses):
+            note = "the site refuses requests from GitHub's servers"
         elif statuses and all(s == "404" for s in statuses):
             note = "page not found (404): the board moved its listings"
         elif statuses and not any(s == "200" for s in statuses):
@@ -1138,7 +1178,7 @@ HTML_BOARDS = [
     ("JournalismJobs",   ["https://www.journalismjobs.com/job-listings",
                           "https://www.journalismjobs.com/job-listings?location=7",   # DC
                           "https://www.journalismjobs.com/"]),
-    ("IRE",              "https://www.ire.org/jobs/"),
+    ("IRE",              "https://ire-assets.s3.us-west-1.amazonaws.com/widgets/ire-approved-job-postings.json"),
     ("MediaBistro",      ["https://www.mediabistro.com/jobs?category=Writing+%26+Editing",
                           "https://www.mediabistro.com/jobs?category=Marketing+%26+Communications"]),
     # Moved in 2026. The old jobs.mediajobboard.com address refused every request.
@@ -1390,6 +1430,8 @@ def open_mailbox():
             else:
                 mail.login(f'"{user}"', password)
             mail.select("inbox", readonly=True)
+            diag("Gmail", note="logged in on try " + {15: "1", 45: "2 (encoded)"}.get(wait, "3"))
+            print(f"  Gmail: {DIAG['Gmail']['note']}")
             return mail
         except Exception:
             if wait is None:
