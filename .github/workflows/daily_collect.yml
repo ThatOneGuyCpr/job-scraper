@@ -2,23 +2,29 @@ name: Daily Job Collection
 
 on:
   schedule:
-    # 06:07 UTC is 2:07 AM Eastern.
+    # Two runs a day, because GitHub's scheduled runs are best effort and have
+    # been landing anywhere from 2 to 19 hours late. Every job is stamped with
+    # the morning digest it belongs to, so it only takes one of these landing
+    # before 7 AM Eastern for the digest to be current, and a second run adds
+    # to the list instead of replacing it.
     #
-    # Two deliberate choices here. GitHub's scheduled runs are best effort and
-    # get delayed under load, sometimes by hours. Minute :07 avoids the :00 and
-    # :30 spikes when everyone else's jobs fire. Running at 2 AM instead of
-    # 6:30 AM leaves roughly five hours of slack before the Cowork task reads
-    # the file at 7:30 AM Eastern, so even a badly delayed run still lands
-    # in time.
-    - cron: "7 6 * * *"
+    # Times are UTC. 20:23 is mid-afternoon Eastern, 03:47 is late evening.
+    - cron: "23 20 * * *"
+    - cron: "47 3 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
 
+# Never let two runs overlap and fight over the same files
+concurrency:
+  group: job-collection
+  cancel-in-progress: false
+
 jobs:
   collect:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
 
     steps:
       - name: Check out the repo
@@ -30,7 +36,7 @@ jobs:
           python-version: "3.12"
 
       - name: Install dependencies
-        run: pip install requests beautifulsoup4 lxml
+        run: pip install -r requirements.txt
 
       - name: Collect jobs
         env:
@@ -48,4 +54,5 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add job_results.json seen_jobs.json
           git diff --staged --quiet || git commit -m "Job results $(date -u +%Y-%m-%d)"
+          git pull --rebase
           git push

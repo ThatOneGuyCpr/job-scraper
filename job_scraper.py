@@ -1,5 +1,5 @@
 """
-JOB SCRAPER — collection only.
+JOB SCRAPER: collection only.
 
 This script does NOT score jobs and does NOT send email. It gathers listings,
 filters them, removes duplicates, checks that every link actually works, and
@@ -15,13 +15,16 @@ Memory file:  seen_jobs.json  (do not delete unless you want repeats)
 
 import requests
 from bs4 import BeautifulSoup
+import html as html_lib
 import json, os, re, time, difflib, warnings
+from concurrent.futures import ThreadPoolExecutor
 from bs4 import XMLParsedAsHTMLWarning
 warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
 
 # ═══════════════════════════════════════════════════════════
-#  SETTINGS — the only part you need to edit
+#  SETTINGS: the only part you need to edit
 # ═══════════════════════════════════════════════════════════
 
 ADZUNA_APP_ID    = os.environ.get("ADZUNA_APP_ID",    "your-adzuna-app-id")
@@ -30,7 +33,7 @@ USAJOBS_API_KEY  = os.environ.get("USAJOBS_API_KEY",  "your-usajobs-api-key")
 USAJOBS_EMAIL    = os.environ.get("USAJOBS_EMAIL",    "your.email@gmail.com")
 
 # Gmail account the job newsletters land in. Use a DEDICATED address that these
-# newsletters forward to, not your primary mailbox — an app password grants full
+# newsletters forward to, not your primary mailbox: an app password grants full
 # read access to whatever account it belongs to.
 GMAIL_ADDRESS  = os.environ.get("GMAIL_ADDRESS",  "your.address@gmail.com")
 GMAIL_APP_PASS = os.environ.get("GMAIL_APP_PASS", "your-16-char-app-password")
@@ -74,78 +77,225 @@ NEWSLETTER_TOTAL_CAP     = 50000  # across all emails in one run, so a busy week
 # which is why LinkedIn flooded the digest.
 DIGEST_SOURCES = {"Study Hall"}
 
-MAX_FINALISTS = 25          # how many jobs get handed to Claude
 DESC_CHARS    = 900         # characters of job description kept per listing
 
-# Per-source caps. Stops one high-volume API from crowding out the smaller
-# boards. Adzuna alone can return hundreds; without this it fills the list.
+# How many jobs one morning's digest should have to choose from. The scraper
+# first takes a varied set using the per-source caps below. If that comes to
+# fewer than DAILY_TARGET, it fills the gap with the best of what was left over,
+# whatever the source. Anything still left waits in a queue for a later day.
+DAILY_TARGET  = 15
+DAILY_MAX     = 25
+EMPLOYER_CAP  = 2           # per digest, so one company can't fill the list
+QUEUE_DAYS    = 5           # how long a leftover job waits before it's dropped
+FILL_MIN_SCORE = 5          # leftovers below this prescore are never used
+
+# The morning digest reads this file at 7:30 AM Eastern. Every job is stamped
+# with the digest it belongs to, so it doesn't matter what time GitHub gets
+# around to running this. Jobs collected after the cutoff go to tomorrow's.
+DIGEST_CUTOFF_HOUR = 7
+EASTERN = ZoneInfo("America/New_York")
+
+# Per-source caps, per digest.
 PER_SOURCE_CAP = 3
 SOURCE_CAPS = {
-    "Adzuna": 4,
-    "Study Hall": 5,      # curated, high signal, worth more slots
-    "LinkedIn": 3,        # cannot be reached any other way, but it was
-                          # crowding out every other source at 5
-    "Indeed": 3,
-    "The Muse": 3,
+    "Employer feeds": 8,  # straight from the newsroom's own hiring system
+    "Adzuna": 5,
+    "LinkedIn": 5,
+    "JournalismJobs": 5,
 }
 
-# TOPIC keywords. A title must match at least one of these to survive.
-# These are all media, communications, and editorial terms. Nothing generic.
+# Companies whose own hiring systems publish an open feed. These are the best
+# source there is: full description, exact location, posting date, and the link
+# goes straight to the application. To add one, open any job on the company's
+# careers page and look at the address:
+#   job-boards.greenhouse.io/NAME/...  ->  ("greenhouse", "NAME", "Display name")
+#   jobs.lever.co/NAME/...             ->  ("lever", "NAME", "Display name")
+#   jobs.ashbyhq.com/NAME/...          ->  ("ashby", "NAME", "Display name")
+EMPLOYER_FEEDS = [
+    # newsrooms and magazines
+    ("greenhouse", "axios",              "Axios"),
+    ("greenhouse", "semafor",            "Semafor"),
+    ("greenhouse", "voxmedia",           "Vox Media"),
+    ("greenhouse", "newsweek",           "Newsweek"),
+    ("greenhouse", "propublica",         "ProPublica"),
+    ("greenhouse", "themarshallproject", "The Marshall Project"),
+    ("greenhouse", "couriernewsroom",    "Courier Newsroom"),
+    ("greenhouse", "thenewyorktimes",    "The New York Times"),
+    ("greenhouse", "forbes",             "Forbes"),
+    ("greenhouse", "gallerymediagroup",  "Gallery Media Group"),
+    ("lever",      "morningbrew",        "Morning Brew"),
+    ("lever",      "slate",              "Slate"),
+    ("lever",      "thefp",              "The Free Press"),
+    ("lever",      "BDG",                "BDG"),
+    ("lever",      "therealdeal",        "The Real Deal"),
+    ("lever",      "AfarMedia",          "AFAR"),
+    ("ashby",      "stacker",            "Stacker"),
+    ("ashby",      "substack",           "Substack"),
+    # sports
+    ("lever",      "theathletic",        "The Athletic"),
+    ("greenhouse", "nflcareers",         "NFL"),
+    ("greenhouse", "excelsportsmanagement", "Excel Sports Management"),
+    # communications and public affairs
+    ("greenhouse", "berlinrosen",        "BerlinRosen"),
+    ("greenhouse", "orchestra",          "Orchestra"),
+    ("greenhouse", "fgsglobal",          "FGS Global"),
+    ("greenhouse", "voxglobal",          "VOX Global"),
+    ("greenhouse", "wecommunications",   "WE Communications"),
+    ("greenhouse", "blueroseresearch",   "Blue Rose Research"),
+    ("greenhouse", "partnershipforpublicservice", "Partnership for Public Service"),
+    # Miami
+    ("greenhouse", "dorsia",             "Dorsia"),
+]
+FEED_MAX_AGE_DAYS = 45      # older postings on a careers page are usually stale
+
+# TOPIC keywords. A title must match at least one of these to survive. Each one
+# must start at the beginning of a word. As plain substrings, "communications"
+# matched "Telecommunications Specialist" and sent you Air Force radio jobs.
 TOPIC_KEYWORDS = [
     # editorial
-    "reporter", "editor", "writer", "journalist", "copy editor", "copy desk",
-    "editorial", "correspondent", "producer", "newsroom",
+    "reporter", "editor", "writer", "journalist", "copy editor", "copyeditor",
+    "copy desk", "editorial", "correspondent", "producer", "newsroom",
+    "news assistant", "news associate", "proofreader", "sportswriter",
     # communications and PR
-    "communications", "public affairs", "public relations", "media relations",
-    "press secretary", "press officer", "press assistant", "spokesperson",
-    "marketing communications",
+    "communication", "public affairs", "public relations", "public information",
+    "media relations", "press secretary", "press officer", "press assistant",
+    "press associate", "spokesperson", "publicist", "speechwriter",
+    "account coordinator", "assistant account executive",
+    "associate account executive",
     # content and digital
     "content", "copywriter", "digital media", "social media", "multimedia",
-    "audience", "newsletter", "digital content", "publications",
+    "audience", "newsletter", "publications", "media coordinator",
+    "media associate", "media specialist",
     # sports
-    "sports information", "sports communications", "sports media",
-    "sports writer", "sports editor", "athletic communications",
+    "sports information", "sports media",
     # policy, his actual beat
-    "policy", "fact-check",
+    "policy", "fact-check", "fact check",
 ]
+TOPIC_RE = re.compile(r"\b(?:" + "|".join(map(re.escape, TOPIC_KEYWORDS)) + ")", re.I)
 
-# LEVEL keywords. These are NOT sufficient on their own — "Associate Attorney"
+# LEVEL keywords. These are NOT sufficient on their own: "Associate Attorney"
 # and "Service Loyalty Coordinator" both passed the old flat list because of
 # these words. They are used only for prescoring, never for relevance.
 LEVEL_KEYWORDS = [
-    "associate", "coordinator", "assistant editor", "specialist", "junior",
+    "associate", "coordinator", "assistant", "specialist", "junior", "fellow",
 ]
 
-# Titles to throw out regardless of anything else
-EXCLUDE_TITLE = [
-    # seniority
-    "senior", "sr.", "director", "vp ", "vice president", "chief", "head of",
-    "managing editor", "executive editor", "principal", "lead ", "manager",
-    "president", "founder", "partner",
-    # "intern" is checked as a whole word in is_relevant. As a plain substring
-    # it also matched "Internal Communications" and threw those roles out.
-    # wrong field entirely — these slipped through the old filter
-    "attorney", "paralegal", "veterinar", "nurse", "physician", "dentist",
-    "customer service", "loyalty", "sales associate", "retail", "cashier",
-    "technician", "engineer", "accountant", "bookkeep", "teacher", "tutor",
-    "driver", "warehouse", "insurance", "mortgage", "real estate", "claims",
-    "therapist", "counselor", "caregiver", "security guard", "janitor",
-]
+# Too senior. Whole words only.
+SENIOR_RE = re.compile(
+    r"\b(senior|sr|director|vp|avp|svp|evp|vice president|chief|head of|"
+    r"managing editor|executive editor|executive producer|editor[- ]in[- ]chief|"
+    r"principal|lead|manager|president|founder|partner|supervisory|supervising|"
+    r"supervisor)\b", re.I)
 
-# Locations we care about. Order does not matter here — Claude ranks later.
-LOCATIONS = [
-    # Miami / South Florida (preferred)
-    "miami", "coral gables", "fort lauderdale", "west palm", "boca raton",
-    "south florida", "doral", "hialeah", "fl,", ", fl", "(fl)", "florida",
-    # New York
-    "new york", "nyc", "brooklyn", "manhattan", "queens", "ny,", ", ny", "(ny)",
-    # DMV
-    "washington, dc", "washington dc", "dc,", ", dc", "arlington", "alexandria",
-    "maryland", "baltimore", "annapolis", "bethesda", "silver spring",
-    "rockville", "college park", "md,", ", md", "(md)", "virginia", "va,", ", va",
-    # remote
-    "remote", "work from home", "hybrid", "anywhere",
+# Not a job he's after, whatever else the title says
+NEVER_RE = re.compile(
+    r"\b(intern|interns|internship|internships|co-op|professor|lecturer|"
+    r"instructor|faculty|dean|telecommunications?|future opportunit(y|ies)|"
+    r"pitch form|talent (pool|community|network))\b", re.I)
+
+# The wrong field, unless the job is covering that field. A blanket ban on
+# "real estate" and "retail" was also throwing out Real Estate Reporter.
+WRONG_FIELD_RE = re.compile(
+    r"\b(attorney|paralegal|veterinar\w*|nurse|physician|dentist|"
+    r"customer service|loyalty|sales|retail|cashier|technician|engineer|"
+    r"accountant|bookkeep\w*|teacher|tutor|driver|warehouse|insurance|mortgage|"
+    r"real estate|claims|therapist|counselor|caregiver|security guard|janitor)\b",
+    re.I)
+COVERS_IT_RE = re.compile(r"\b(reporter|editor|writer|journalist|correspondent)\b", re.I)
+
+# Places he'd take a job. Names match in any case; state abbreviations have to
+# look like one ("Tampa, FL"), so "va" in ordinary text doesn't count. Hybrid is
+# not a location: it used to be on this list, which let through hybrid jobs
+# anywhere in the country.
+PLACE_NAMES = [
+    ("Miami",      4, r"miami|coral gables|fort lauderdale|west palm|boca raton|"
+                      r"south florida|doral|hialeah|key biscayne|hollywood, fl"),
+    ("New York",   3, r"new york city|new york, (?:ny|new york)|nyc\b|brooklyn|"
+                      r"manhattan|queens\b|new york"),
+    ("Washington, DC", 3, r"washington,? d\.?\s?c\b|district of columbia"),
+    ("Maryland",   3, r"maryland|baltimore|annapolis|bethesda|silver spring|"
+                      r"rockville|college park"),
+    ("Virginia",   3, r"(?<!west )virginia\b|arlington(?!,? (?:tx|texas))|alexandria, va"),
+    ("Florida",    2, r"florida"),
 ]
+PLACE_NAMES = [(n, w, re.compile(r"\b(?:" + p + ")", re.I)) for n, w, p in PLACE_NAMES]
+STATE_ABBR = [("Florida", 2, "FL"), ("New York", 2, "NY"), ("New York", 2, r"N\.Y\."),
+              ("Maryland", 3, "MD"), ("Virginia", 3, "VA"), ("Washington, DC", 3, "DC")]
+STATE_ABBR = [(n, w, re.compile(r"(?:^|[,(/]\s*)" + a + r"(?![A-Za-z])")) for n, w, a in STATE_ABBR]
+REMOTE_RE  = re.compile(r"\b(remote|work from home|telecommute|anywhere|nationwide)\b", re.I)
+WHOLE_US_RE = re.compile(r"^\s*(united states( of america)?|usa?|u\.s\.a?\.?|nationwide)\s*$", re.I)
+ABROAD_RE  = re.compile(
+    r"\b(united kingdom|uk|london|(?<!new )england|scotland|ireland|canada|toronto|"
+    r"montreal|india|argentina|germany|berlin|france|paris|spain|australia|"
+    r"philippines|korea|seoul|japan|tokyo|singapore|hong kong|kenya|nairobi|"
+    r"nigeria|mexico|brazil|emea|apac|europe|latam)\b", re.I)
+
+
+def place_match(loc):
+    """(name, weight) of the best target place in a location, or None."""
+    best = None
+    for name, weight, rx in PLACE_NAMES + STATE_ABBR:
+        if rx.search(loc) and (best is None or weight > best[1]):
+            best = (name, weight)
+    return best
+
+
+def location_ok(loc):
+    """Is this somewhere he'd work? Blank counts as unknown and passes."""
+    if not loc or not loc.strip():
+        return True
+    if place_match(loc):
+        return True
+    if ABROAD_RE.search(loc):
+        return False                 # "Remote, United Kingdom"
+    return bool(REMOTE_RE.search(loc) or WHOLE_US_RE.match(loc))
+
+
+US_STATES = ("alabama alaska arizona arkansas california colorado connecticut delaware "
+    "district-of-columbia florida georgia hawaii idaho illinois indiana iowa kansas "
+    "kentucky louisiana maine maryland massachusetts michigan minnesota mississippi "
+    "missouri montana nebraska nevada new-hampshire new-jersey new-mexico new-york "
+    "north-carolina north-dakota ohio oklahoma oregon pennsylvania rhode-island "
+    "south-carolina south-dakota tennessee texas utah vermont west-virginia virginia "
+    "washington wisconsin wyoming").split()
+SLUG_CITIES = ("washington-dc new-york-city new-york silver-spring college-park "
+    "fort-lauderdale coral-gables boca-raton west-palm-beach st-petersburg "
+    "los-angeles san-francisco san-diego las-vegas").split()
+
+def split_slug(url):
+    """
+    Title and location from a posting's address. SPJ and PRSA put both there:
+    /job/general-assignment-reporter-new-york-new-york-0639. Reading them means
+    a New York job is recognised as one even when its page can't be opened.
+    """
+    parts = [p for p in url.split("?")[0].rstrip("/").split("/") if p]
+    slug = next((p for p in reversed(parts)
+                 if "-" in p and re.search("[a-z]", p, re.I)
+                 and not p.endswith((".html", ".asp"))), "")
+    slug = re.sub(r"^(?:[0-9a-f]{24,}|\d+)-", "", slug.lower())   # leading ID
+    slug = re.sub(r"-\d+$", "", slug)                            # trailing ID
+    title, loc = slug, ""
+    if "idealist.org" in url:
+        # Idealist ends with the city alone, so "washington" means D.C.
+        for tail, name in (("washington", "Washington, DC"), ("new-york", "New York, NY"),
+                           ("brooklyn", "New York, NY"), ("miami", "Miami, FL"),
+                           ("baltimore", "Baltimore, MD"), ("arlington", "Arlington, VA"),
+                           ("remote", "Remote")):
+            if slug.endswith("-" + tail):
+                return slug[:-len(tail) - 1].replace("-", " ").title(), name
+        return slug.replace("-", " ").title(), ""
+    state = next((s for s in sorted(US_STATES, key=len, reverse=True)
+                  if slug.endswith("-" + s)), "")
+    if state:
+        head = slug[:-len(state) - 1]
+        city = next((c for c in SLUG_CITIES if head.endswith("-" + c)), "") \
+               or (head.rsplit("-", 1)[-1] if "-" in head else "")
+        if city and head != city:
+            title = head[:-len(city) - 1]
+            loc = f"{city.replace('-', ' ').title()}, {state.replace('-', ' ').title()}"
+            loc = loc.replace("Washington Dc, District Of Columbia", "Washington, DC")
+    return title.replace("-", " ").strip().title(), loc
+
 
 # A bare User-Agent is the most common reason a board returns 403. Real browsers
 # send a dozen headers; sending only one is a strong bot signal. This set mimics
@@ -156,7 +306,10 @@ HEADERS = {
     "Accept": ("text/html,application/xhtml+xml,application/xml;q=0.9,"
                "image/avif,image/webp,image/apng,*/*;q=0.8"),
     "Accept-Language": "en-US,en;q=0.9",
-    "Accept-Encoding": "gzip, deflate, br",
+    # Do NOT add "br" here. It tells sites this script can read Brotli
+    # compression. GitHub's runner can't, so pages came back as scrambled bytes
+    # and were reported as "page loaded but no listings" for two months.
+    "Accept-Encoding": "gzip, deflate",
     "Cache-Control": "max-age=0",
     "Connection": "keep-alive",
     "Upgrade-Insecure-Requests": "1",
@@ -206,7 +359,7 @@ def normalize_link(url):
         return f"https://www.linkedin.com/jobs/view/{m.group(1)}/"
     from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
     try:
-        s = urlsplit(url)
+        s = urlsplit(url.replace(".gov:443/", ".gov/"))
         q = [(k, v) for k, v in parse_qsl(s.query, keep_blank_values=True)
              if not k.lower().startswith(TRACKING_PARAMS)]
         return urlunsplit((s.scheme, s.netloc, s.path, urlencode(q), ""))
@@ -214,7 +367,28 @@ def normalize_link(url):
         return url
 
 
+def job_key(url):
+    """
+    A short, permanent ID for a posting. Adzuna, for one, puts a fresh session
+    code in every link it hands out, so the same ad never matched itself.
+    """
+    url = normalize_link(url or "")
+    for name, rx in (("linkedin", r"linkedin\.com/jobs/view/(\d+)"),
+                     ("adzuna", r"adzuna\.com/(?:land/ad|details)/(\d+)"),
+                     ("usajobs", r"usajobs\.gov.*?/job/(\d+)"),
+                     ("journalismjobs", r"journalismjobs\.com/(\d+)"),
+                     ("greenhouse", r"greenhouse\.io/.*?jobs/(\d+)"),
+                     ("mediabistro", r"mediabistro\.com/jobs/(\d+)")):
+        m = re.search(rx, url)
+        if m:
+            return f"{name}:{m.group(1)}"
+    return url
+
+
 SEEN_FILE   = "seen_jobs.json"
+SEEN_LINK_DAYS  = 180      # forget old entries so the file stops growing
+SEEN_TITLE_DAYS = 60       # after this, the same title at the same employer is
+                           # treated as a new opening
 
 def fingerprint(job):
     """
@@ -276,6 +450,9 @@ OUTPUT_FILE = "job_results.json"
 # returned what it returned.
 DIAG = {}
 
+# Problems worth a line in the morning digest, in plain English
+ALERTS = []
+
 def diag(source, **kw):
     DIAG.setdefault(source, {}).update(kw)
 
@@ -327,25 +504,63 @@ def is_job_url(url):
     return has_digits or long_slug
 
 
+ANY_STATE_RE = re.compile(
+    r"([A-Z][\w.'’-]*(?: [A-Z][\w.'’-]*){0,3}), ?("
+    + "|".join(s.replace("-", " ").title().replace(" Of ", " of ") for s in US_STATES)
+    + r"|A[LKZR]|C[AOT]|D[CE]|FL|GA|HI|I[DLNA]|K[SY]|LA|M[EDAINSOT]|N[EVHJMYCD]|"
+      r"O[HKR]|PA|RI|S[CD]|T[NX]|UT|V[TA]|W[AVIY])\b")
+
+def locate(text, title="", employer=""):
+    """
+    Work out where a job is from the text of its page, or return "".
+
+    Two things used to go wrong here. A posting in Maine was filed under New
+    York because the page mentioned New York further down. And JournalismJobs
+    labels hybrid roles "Remote / Telecommute: Hybrid", so in-person jobs in
+    Pittsburgh and Berkeley were passed along as remote.
+    """
+    head = text[:1500]
+    jj = re.match(r"JournalismJobs\.com - Job Listing - (.*?)(?:See other jobs|Save Share)", head)
+    if jj:
+        remote = bool(re.search(r"Remote / Telecommute:? (?:Telecommute|Remote|Yes)", head))
+        spot = jj.group(1).strip()
+        for known in (title, employer):          # they come first on the page
+            at = spot.lower().rfind(known.lower()) if known else -1
+            if at >= 0:
+                spot = spot[at + len(known):].strip()
+        if re.search(r"nationwide|all locations", spot, re.I):
+            return "Remote"
+        return f"{spot} (Remote)" if remote and spot else spot
+
+    head = re.sub(r"Remote\s*/\s*Telecommute:?\s*(?:Hybrid|No)", " ", head)
+    first = ANY_STATE_RE.search(head[:900])
+    if first:
+        remote = REMOTE_RE.search(head[max(0, first.start() - 60):first.end() + 60])
+        spot = re.sub(r"^.*\b(?:Street|St\.|Avenue|Ave\.?|Road|Rd\.?|Blvd\.?)[^A-Za-z]*(?=[A-Z])", "",
+                      first.group(0).replace("\u00c2", " "))
+        return re.sub(r"\s+", " ", spot).strip() + (" (Remote)" if remote else "")
+    place = place_match(head)
+    if place:
+        return place[0]
+    return "Remote" if REMOTE_RE.search(head) else ""
+
+
 def is_relevant(title, location=""):
     """
     A title must contain a TOPIC word. Level words like "associate" and
-    "coordinator" are never sufficient on their own — that bug is what let
+    "coordinator" are never sufficient on their own: that bug is what let
     "Associate Attorney" and "Service Loyalty Coordinator" through.
     """
-    t, l = title.lower(), location.lower()
-    if any(bad in t for bad in EXCLUDE_TITLE):
+    if NEVER_RE.search(title) or SENIOR_RE.search(title):
         return False
-    if re.search(r"\bintern(s|ship|ships)?\b", t):
+    if WRONG_FIELD_RE.search(title) and not COVERS_IT_RE.search(title):
         return False
-    if not any(kw in t for kw in TOPIC_KEYWORDS):
+    if not TOPIC_RE.search(title):
         return False
-    if location and not any(loc in l for loc in LOCATIONS):
-        return False
-    return True
+    return location_ok(location)
 
 
-def fuzzy_dedupe(jobs, threshold=0.85):
+def fuzzy_dedupe(jobs):
     """Collapse the same job posted on several boards."""
     out = []
     for job in jobs:
@@ -353,11 +568,18 @@ def fuzzy_dedupe(jobs, threshold=0.85):
         dupe = False
         for kept in out:
             tb, eb = kept["title"].lower().strip(), kept.get("employer", "").lower().strip()
-            same_title = difflib.SequenceMatcher(None, ta, tb).ratio() >= threshold
-            same_emp = (not ea or not eb or
+            if ea and eb:
+                dupe = (difflib.SequenceMatcher(None, ta, tb).ratio() >= 0.92 and
                         difflib.SequenceMatcher(None, ea, eb).ratio() > 0.8)
-            if same_title and same_emp:
-                dupe = True
+            else:
+                # No employer to compare, so only an identical and fairly
+                # specific title counts. Otherwise every board's plain
+                # "Reporter" would be folded into one.
+                dupe = ta == tb and len(ta.split()) >= 4
+            if dupe:
+                # Prefer the copy that arrived with a description
+                if job.get("description") and not kept.get("description"):
+                    kept.update(job)
                 break
         if not dupe:
             out.append(job)
@@ -367,79 +589,61 @@ def fuzzy_dedupe(jobs, threshold=0.85):
     return out
 
 
+def excerpt(text):
+    """
+    The part of a posting worth reading: how it opens, plus any sentence about
+    experience, pay, deadlines or where you have to live. Those usually sit far
+    below the first 900 characters, so scoring used to miss "5+ years required".
+    """
+    text = re.sub(r"\s+", " ", text or "").strip()
+    if len(text) <= DESC_CHARS:
+        return text
+    lead = text[:420].rsplit(" ", 1)[0]
+    want = re.compile(r"\b\d+\s*(?:\+|to|-|–)?\s*\d*\s*years?\b|years of|experience (?:in|with|required)|"
+                      r"\$\s?\d|salary|deadline|apply by|must (?:be based|live|reside)|"
+                      r"based in|hybrid|remote", re.I)
+    extra, used = [], len(lead)
+    for sent in re.split(r"(?<=[.!?;:])\s+|\s[•·]\s", text[len(lead):]):
+        s = sent.strip()[:220]
+        if len(s) > 12 and want.search(s) and used + len(s) < DESC_CHARS:
+            extra.append(s)
+            used += len(s) + 5
+    return lead + (" ... " + " | ".join(extra) if extra else text[len(lead):DESC_CHARS])
+
+
 def prescore(job):
     """
-    Cheap quality heuristic used only to decide which jobs from a single
-    source are worth spending a link check on. This is NOT the real score —
-    Claude does that later against the full description. This just picks the
-    best few from a source that returned fifty.
+    A cheap guess at quality, used only to decide which jobs are worth one of
+    the day's slots. This is NOT the real score. Claude does that later against
+    the description.
     """
     t = job["title"].lower()
-    l = job.get("location", "").lower()
-    s = 0
-
-    # Title signals we specifically want
-    for good in ("associate", "coordinator", "assistant editor", "editor",
-                 "communications", "writer", "reporter", "content"):
-        if good in t:
-            s += 2
-            break
-    if any(lv in t for lv in LEVEL_KEYWORDS):
+    loc = job.get("location", "")
+    s = 2 if re.search(r"\b(editor|editorial|writer|reporter|communication|content|"
+                       r"copy|media relations|public affairs)", t) else 0
+    if any(re.search(rf"\b{lv}\b", t) for lv in LEVEL_KEYWORDS):
         s += 2
+    if re.search(r"\bsports?\b", t):
+        s += 1
+    if re.search(r"\b(video|photo|motion|audio) editor\b", t):
+        s -= 2                       # a different craft from text editing
 
-    # Location priority
-    if any(p in l for p in ("miami", "coral gables", "fort lauderdale",
-                            "south florida", "boca raton")):
-        s += 4
-    elif any(p in l for p in ("new york", "nyc", "brooklyn", "manhattan")):
-        s += 3
-    elif any(p in l for p in ("washington", "maryland", "baltimore",
-                              "annapolis", "arlington", "bethesda")):
-        s += 3
-    elif "remote" in l:
-        s += 3
+    place = place_match(loc)
+    if place:
+        s += place[1]
+    elif REMOTE_RE.search(loc) or WHOLE_US_RE.match(loc):
+        # "Madison, WI - Remote" usually still means living in Madison
+        s += 1 if re.search(r",\s*[A-Z]{2}\b", loc) else 3
 
-    # Knowing the employer is a sign of a real, complete listing
     if job.get("employer"):
         s += 1
-
+    if job.get("source") == "Employer feeds":
+        s += 1
     return s
 
 
-def balance_sources(jobs):
-    """
-    Reorder so the finalist list is varied by construction.
-
-    Groups by source, sorts each group by prescore, then takes one from each
-    source in rotation. A board that returned two jobs still gets both of them
-    looked at before Adzuna's fifth-best.
-    """
-    buckets = {}
-    for job in jobs:
-        buckets.setdefault(job["source"], []).append(job)
-
-    for src in buckets:
-        cap = SOURCE_CAPS.get(src, PER_SOURCE_CAP)
-        buckets[src].sort(key=prescore, reverse=True)
-        buckets[src] = buckets[src][:cap]
-
-    # Round-robin: one per source per pass, smallest sources first so they
-    # are never the ones squeezed out by the finalist limit.
-    order = sorted(buckets, key=lambda s: len(buckets[s]))
-    out, depth = [], 0
-    while any(len(buckets[s]) > depth for s in order):
-        for src in order:
-            if len(buckets[src]) > depth:
-                out.append(buckets[src][depth])
-        depth += 1
-
-    print(f"  Balanced across {len(buckets)} sources "
-          f"({', '.join(f'{s}:{len(b)}' for s, b in sorted(buckets.items()))})")
-    return out
-
-
 # ═══════════════════════════════════════════════════════════
-#  LINK CHECKING — fixes the dead-link problem in code
+#  LINK CHECKING
 # ═══════════════════════════════════════════════════════════
 
 DEAD_PAGE_SIGNS = [
@@ -447,8 +651,6 @@ DEAD_PAGE_SIGNS = [
     "posting is closed", "this job is no longer", "no longer available",
     "page not found", "error 404", "404 error", "404 not found",
     "position filled",
-    # A bare "404" used to be on this list. It matched federal pay ranges
-    # like "$84,404" and threw out live USAJobs postings.
 ]
 
 # If the link lands on one of these, it's a careers homepage, not a posting
@@ -487,7 +689,12 @@ def link_is_good(url):
     if len(text) < 300:
         return False, "page too thin to be a posting"
 
-    return True, text[:DESC_CHARS]
+    return True, text
+
+
+# Reasons that mean "couldn't look", as opposed to "looked, and it's gone"
+COULD_NOT_LOOK = ("page too thin", "unreachable", "http 401", "http 403",
+                  "http 429", "http 5")
 
 
 # ═══════════════════════════════════════════════════════════
@@ -520,13 +727,7 @@ def _abs(link, base):
 
 
 def _slug_title(url):
-    """Best-effort title from a URL slug: /job/associate-editor/83086473/."""
-    parts = [p for p in url.split("?")[0].rstrip("/").split("/") if p]
-    for p in reversed(parts):
-        p = re.sub(r"^\d+-", "", p)           # MediaBistro: 3543053054-junior-writer
-        if re.search(r"[a-z]", p, re.I) and "-" in p and not p.endswith((".html", ".asp")):
-            return p.replace("-", " ").strip().title()
-    return ""
+    return split_slug(url)[0]
 
 
 def _from_jsonld(soup, base):
@@ -636,7 +837,11 @@ def _from_feed(soup, url, base):
         except Exception:
             continue
         if r.status_code == 200 and ("<rss" in r.text[:500] or "<feed" in r.text[:500]):
-            jobs = _parse_feed(r.text)
+            # Plenty of sites have a feed of blog posts. Only keep entries whose
+            # address looks like a job, or articles get reported as listings.
+            jobs = [j for j in _parse_feed(r.text)
+                    if any(h in j["link"].lower() for h in JOB_LINK_HINTS)
+                    and is_job_url(j["link"])]
             if jobs:
                 return jobs
     return []
@@ -669,9 +874,9 @@ def _from_sitemap(base):
     out = []
     for loc in locs:
         if JOB_URL_IN_SITEMAP.search(loc.split("?")[0]):
-            title = _slug_title(loc)
+            title, place = split_slug(loc)
             if title:
-                out.append({"title": title, "employer": "", "location": "", "link": loc})
+                out.append({"title": title, "employer": "", "location": place, "link": loc})
     return out[-400:]     # newest postings are usually listed last
 
 
@@ -720,6 +925,26 @@ def _from_html(soup, url, base):
     return out, "anchor-scan"
 
 
+def employer_from_link(link, title):
+    """JournalismJobs addresses read NUMBER-job-title-employer-name."""
+    m = re.search(r"journalismjobs\.com/\d+-([a-z0-9-]+)$", link.lower())
+    if not m:
+        return ""
+    # The site drops punctuation when it builds the address, so compare
+    # letters only and take whatever follows the title.
+    want = re.sub(r"[^a-z0-9]", "", title.lower())
+    got = ""
+    slug = m.group(1)
+    for i, ch in enumerate(slug):
+        if ch.isalnum():
+            got += ch
+        if got == want:
+            return slug[i + 1:].strip("-").replace("-", " ").title()
+        if not want.startswith(got):
+            break
+    return ""
+
+
 def scrape_board(name, urls):
     """
     Collect listings from a job board, trying several ways in until one works.
@@ -734,6 +959,7 @@ def scrape_board(name, urls):
         urls = [urls]
     jobs, methods, statuses, raw_total = [], [], [], 0
     seen_links = set()
+    sample = ""
 
     for url in urls:
         base = "/".join(url.split("/")[:3])
@@ -747,6 +973,8 @@ def scrape_board(name, urls):
             continue
 
         soup = BeautifulSoup(r.text, "html.parser")
+        page_title = soup.title.get_text(strip=True)[:60] if soup.title else "no title"
+        sample = f"{len(r.text)} chars, {len(soup.find_all('a'))} links, '{page_title}'"
         # Structured data and the visible links are read together, since a
         # page can carry structured data for only a featured job or two.
         ld = _from_jsonld(soup, base)
@@ -770,8 +998,9 @@ def scrape_board(name, urls):
             link = j["link"]
             if not title or not link or link in seen_links:
                 continue
-            if method == "anchor-scan" and not is_job_url(link):
+            if link.rstrip("/") == url.rstrip("/") or not is_job_url(link):
                 continue
+            j["employer"] = j.get("employer") or employer_from_link(link, title)
             if is_relevant(title, j.get("location", "")):
                 seen_links.add(link)
                 jobs.append({"title": title, "employer": j.get("employer", ""),
@@ -790,7 +1019,8 @@ def scrape_board(name, urls):
             note = f"http {http}"
         else:
             note = "page loaded but no listings found by any method"
-        diag(name, http=http, raw=0, kept=0, method="none", note=note)
+        # What the site actually sent, so the next fix isn't a guess
+        diag(name, http=http, raw=0, kept=0, method="none", note=note, page=sample)
         print(f"  {name}: 0  ({note})")
     else:
         diag(name, http=http, raw=raw_total, method=method, kept=len(jobs))
@@ -798,12 +1028,14 @@ def scrape_board(name, urls):
     return jobs
 
 
-# Job boards. Each entry is a name and one or more listing pages. Several of
-# these draw their listings with JavaScript; scrape_board works around that
-# (see its docstring). Addresses were updated in October 2026: MediaBistro,
-# Media Job Board, SPJ, PRSA and Maryland had all moved their listings.
+# Job boards. Each entry is a name and one or more listing pages.
+#
+# Dropped in December 2026: The Muse closed its public API in November, and
+# Ragan's TalentHub page is a stream of articles with no listings on it.
 HTML_BOARDS = [
-    ("JournalismJobs",   "https://www.journalismjobs.com/"),
+    ("JournalismJobs",   ["https://www.journalismjobs.com/job-listings",
+                          "https://www.journalismjobs.com/job-listings?location=7",   # DC
+                          "https://www.journalismjobs.com/"]),
     ("IRE",              "https://www.ire.org/jobs/"),
     ("MediaBistro",      ["https://www.mediabistro.com/jobs?category=Writing+%26+Editing",
                           "https://www.mediabistro.com/jobs?category=Marketing+%26+Communications"]),
@@ -811,16 +1043,105 @@ HTML_BOARDS = [
                           "https://jobs.mediajobboard.com/search?keyword=communications"]),
     ("SPJ",              ["https://jobs.spj.org/q-reporter-jobs.html",
                           "https://jobs.spj.org/q-editor-jobs.html"]),
-    ("PRSA",             ["https://jobs.prsa.org/q-communications-jobs.html",
+    ("PRSA",             ["https://jobs.prsa.org/jobs",
                           "https://jobs.prsa.org/l-remote-jobs.html"]),
     ("States Newsroom",  "https://statesnewsroom.com/staff-openings/"),
-    ("Ragan TalentHub",  "https://www.ragan.com/talenthub/"),
     ("Idealist",         "https://www.idealist.org/en/jobs?q=communications"),
     ("MD State Jobs",    "https://www.jobapscloud.com/MD/"),
-    # ONA blocks GitHub's servers outright (403). It stays in case that
-    # changes, but its job alert email is the reliable route.
     ("ONA Career Center","https://journalists.careerwebsite.com/jobs/"),
 ]
+
+
+# ═══════════════════════════════════════════════════════════
+#  EMPLOYER FEEDS
+# ═══════════════════════════════════════════════════════════
+
+def html_text(raw):
+    """Plain text from HTML that may have been escaped once already."""
+    raw = html_lib.unescape(raw or "")
+    return re.sub(r"\s+", " ", BeautifulSoup(raw, "html.parser").get_text(" ")).strip()
+
+
+def _age_days(stamp):
+    """Days since a posting date, given ISO text or epoch milliseconds."""
+    try:
+        if isinstance(stamp, (int, float)):
+            when = datetime.fromtimestamp(stamp / 1000, timezone.utc)
+        else:
+            when = datetime.fromisoformat(str(stamp).replace("Z", "+00:00"))
+            if when.tzinfo is None:
+                when = when.replace(tzinfo=timezone.utc)
+        return (datetime.now(timezone.utc) - when).days
+    except (ValueError, TypeError, OverflowError):
+        return 0
+
+
+def read_feed(kind, token, name):
+    """One company's open jobs as (jobs, total listed, error)."""
+    url = {"greenhouse": f"https://boards-api.greenhouse.io/v1/boards/{token}/jobs?content=true",
+           "lever":      f"https://api.lever.co/v0/postings/{token}?mode=json",
+           "ashby":      f"https://api.ashbyhq.com/posting-api/job-board/{token}"}[kind]
+    try:
+        r = requests.get(url, timeout=25, headers={"Accept": "application/json"})
+        if r.status_code != 200:
+            return [], 0, f"{name} (http {r.status_code})"
+        data = r.json()
+    except Exception as e:
+        return [], 0, f"{name} ({type(e).__name__})"
+
+    postings = data if isinstance(data, list) else data.get("jobs", [])
+    out = []
+    for p in postings:
+        if kind == "greenhouse":
+            title = p.get("title", "")
+            loc   = (p.get("location") or {}).get("name", "")
+            link, posted, body = p.get("absolute_url", ""), p.get("first_published"), p.get("content", "")
+        elif kind == "lever":
+            cats  = p.get("categories") or {}
+            title = p.get("text", "")
+            loc   = "; ".join(cats.get("allLocations") or [cats.get("location") or ""])
+            if p.get("workplaceType") == "remote" and "remote" not in loc.lower():
+                loc = f"{loc} (Remote)".strip()
+            link, posted = p.get("hostedUrl", ""), p.get("createdAt")
+            # Lever keeps the requirements in separate lists
+            body = (p.get("descriptionPlain") or "") + " " + " ".join(
+                f"{l.get('text', '')}: {l.get('content', '')}" for l in p.get("lists") or [])
+        else:
+            if p.get("isListed") is False:
+                continue
+            title = p.get("title", "")
+            others = [s.get("location", "") for s in p.get("secondaryLocations") or []]
+            loc   = "; ".join(x for x in [p.get("location") or ""] + others if x)
+            if p.get("isRemote") and "remote" not in loc.lower():
+                loc = f"{loc} (Remote)".strip()
+            link, posted, body = p.get("jobUrl", ""), p.get("publishedAt"), p.get("descriptionPlain", "")
+
+        title = clean_title(title)
+        if not title or not link or not loc or not is_relevant(title, loc):
+            continue
+        if _age_days(posted) > FEED_MAX_AGE_DAYS:
+            continue
+        out.append({"title": title, "employer": name, "location": loc, "link": link,
+                    "source": "Employer feeds", "trusted": True,
+                    "description": excerpt(html_text(body))})
+    return out, len(postings), ""
+
+
+def scrape_employer_feeds():
+    jobs, listed, errors = [], 0, []
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        for found, total, err in pool.map(lambda f: read_feed(*f), EMPLOYER_FEEDS):
+            jobs += found
+            listed += total
+            if err:
+                errors.append(err)
+    ok = len(EMPLOYER_FEEDS) - len(errors)
+    note = f"{ok} of {len(EMPLOYER_FEEDS)} company feeds read"
+    if errors:
+        note += "; failed: " + ", ".join(errors)
+    diag("Employer feeds", raw=listed, kept=len(jobs), note=note)
+    print(f"  Employer feeds: {len(jobs)}  ({listed} listings read, {note})")
+    return jobs
 
 
 # ═══════════════════════════════════════════════════════════
@@ -940,6 +1261,25 @@ def generic_email_jobs(soup, label):
 INVISIBLE = re.compile(r"[͏​-‏ ­﻿]")
 
 
+def open_mailbox():
+    """
+    Log in to Gmail, retrying with a pause. Logins from GitHub's shared servers
+    get turned away now and then and work again a minute later. Opened
+    read-only, so this never marks his mail as read.
+    """
+    import imaplib
+    for wait in (15, 45, None):
+        try:
+            mail = imaplib.IMAP4_SSL("imap.gmail.com")
+            mail.login(GMAIL_ADDRESS, GMAIL_APP_PASS)
+            mail.select("inbox", readonly=True)
+            return mail
+        except Exception:
+            if wait is None:
+                raise
+            time.sleep(wait)
+
+
 def scrape_newsletters(seen_emails=frozenset()):
     """
     Read job newsletters out of Gmail over IMAP.
@@ -957,22 +1297,20 @@ def scrape_newsletters(seen_emails=frozenset()):
     this, so the split follows the usual rule: Python does the mechanical part,
     Claude does the judgment.
     """
-    import imaplib, email as email_lib
+    import email as email_lib
     from email.header import decode_header
 
     jobs, digests, processed = [], [], set()
 
     if GMAIL_APP_PASS.startswith("your-"):
-        diag("Newsletters", kept=0, note="SKIPPED — GMAIL_APP_PASS not set")
+        diag("Newsletters", kept=0, note="SKIPPED: GMAIL_APP_PASS not set")
         print("  Newsletters: skipped (no Gmail app password)")
         return jobs, digests, set()
 
     since = (datetime.now() - timedelta(days=NEWSLETTER_LOOKBACK_DAYS)).strftime("%d-%b-%Y")
 
     try:
-        mail = imaplib.IMAP4_SSL("imap.gmail.com")
-        mail.login(GMAIL_ADDRESS, GMAIL_APP_PASS)
-        mail.select("inbox")
+        mail = open_mailbox()
 
         # Counts are kept per source, not per sender address. LinkedIn sends
         # alerts from two addresses; reporting each address separately let the
@@ -986,17 +1324,18 @@ def scrape_newsletters(seen_emails=frozenset()):
                 _, data = mail.search(None, f'(FROM "{domain}" SINCE {since})')
                 ids = data[0].split()
 
-                for num in ids[-4:]:              # newest four at most
-                    _, raw = mail.fetch(num, "(RFC822)")
-                    msg = email_lib.message_from_bytes(raw[0][1])
-
-                    msg_id = (msg.get("Message-ID") or "").strip()
+                # LinkedIn sends about three a day. Reading only the newest four
+                # meant two missed runs lost a day of alerts.
+                for num in ids[-24:]:
+                    _, head = mail.fetch(num, "(BODY.PEEK[HEADER.FIELDS (MESSAGE-ID)])")
+                    msg_id = (email_lib.message_from_bytes(head[0][1])
+                              .get("Message-ID") or "").strip()
                     if msg_id and msg_id in seen_emails:
                         st["seen"] += 1
                         continue
+                    _, raw = mail.fetch(num, "(BODY.PEEK[])")
+                    msg = email_lib.message_from_bytes(raw[0][1])
                     st["new"] += 1
-                    if msg_id:
-                        processed.add(msg_id)
 
                     subject = ""
                     for part, enc in decode_header(msg.get("Subject", "")):
@@ -1026,6 +1365,8 @@ def scrape_newsletters(seen_emails=frozenset()):
                         if label == "LinkedIn":
                             found, cards = parse_linkedin_alert(soup, label)
                             st["cards"] += cards
+                        elif label in DIGEST_SOURCES:
+                            found = []       # Claude reads the text instead
                         else:
                             found = generic_email_jobs(soup, label)
                         jobs += found
@@ -1047,6 +1388,11 @@ def scrape_newsletters(seen_emails=frozenset()):
                                         "id": msg_id,
                                         "date": msg.get("Date", ""), "body": clean})
 
+                    # Only now is the email safely read. Marking it earlier
+                    # would lose it if anything above failed.
+                    if msg_id:
+                        processed.add(msg_id)
+
             except Exception as e:
                 st["error"] = type(e).__name__
 
@@ -1059,7 +1405,8 @@ def scrape_newsletters(seen_emails=frozenset()):
                 note = (f"no new email ({st['seen']} already read in an "
                         f"earlier run)")
             else:
-                note = f"{st['new']} new email(s), {st['links']} relevant job(s)"
+                note = (f"{st['new']} new email(s)" if label in DIGEST_SOURCES else
+                        f"{st['new']} new email(s), {st['links']} relevant job(s)")
                 if label == "LinkedIn":
                     note += f" out of {st['cards']} in the alerts"
                 if label in DIGEST_SOURCES:
@@ -1072,123 +1419,98 @@ def scrape_newsletters(seen_emails=frozenset()):
         mail.logout()
 
     except Exception as e:
-        diag("Newsletters", kept=0, note=f"IMAP error: {type(e).__name__}")
-        print(f"  Newsletters: IMAP error ({type(e).__name__})")
-        print("  → check GMAIL_ADDRESS, GMAIL_APP_PASS, and that IMAP is on in Gmail settings")
+        # This file is public, so strip any address out of Gmail's message
+        why = re.sub(r"\S+@\S+", "[address]", str(e))[:140]
+        diag("Newsletters", kept=0, note=f"Gmail error: {why or type(e).__name__}")
+        ALERTS.append("Couldn't read Gmail, so no LinkedIn or Study Hall today. The "
+                      f"emails will be picked up next time it works. Gmail said: {why}")
+        print(f"  Newsletters: Gmail error ({why})")
 
     return jobs, digests, processed
 
 
 def scrape_adzuna():
-    """Aggregates hundreds of sources including LinkedIn and Glassdoor."""
-    jobs = []
+    """
+    Aggregates hundreds of sources. The free plan allows 25 calls a minute and
+    1,000 a week. This makes 28 per run, spaced out; two runs a day is 392 a week.
+    """
+    jobs, errors = [], 0
     if ADZUNA_APP_ID.startswith("your-"):
-        diag("Adzuna", kept=0, note="SKIPPED — no API key set")
+        diag("Adzuna", kept=0, note="SKIPPED: no API key set")
         print("  Adzuna: skipped (no key)")
         return jobs
     queries = ["communications", "editor", "content writer", "public affairs",
                "journalist", "social media"]
-    places = ["miami", "new york", "washington dc", "maryland"]
-    for q in queries:
-        for where in places:
-            try:
-                r = requests.get(
-                    "https://api.adzuna.com/v1/api/jobs/us/search/1",
-                    params={"app_id": ADZUNA_APP_ID, "app_key": ADZUNA_APP_KEY,
-                            "results_per_page": 20, "what": q, "where": where,
-                            "sort_by": "date", "max_days_old": 5},
-                    timeout=15)
-                if r.status_code != 200:
-                    diag("Adzuna", http=r.status_code, kept=0,
-                         note="check ADZUNA_APP_ID / ADZUNA_APP_KEY secrets")
-                    print(f"  Adzuna: 0  (http {r.status_code})")
-                    return jobs
-                for it in r.json().get("results", []):
-                    title = it.get("title", "")
-                    loc = it.get("location", {}).get("display_name", "")
-                    if is_relevant(title, loc):
-                        jobs.append({
-                            "title": title,
-                            "employer": it.get("company", {}).get("display_name", ""),
-                            "location": loc,
-                            "link": it.get("redirect_url", ""),
-                            "source": "Adzuna"})
-                time.sleep(0.4)
-            except Exception:
-                pass
+    searches = [(q, where) for q in queries
+                for where in ("miami", "new york", "washington dc", "maryland")]
+    searches += [(q + " remote", "") for q in ("editor", "writer", "communications", "reporter")]
+
+    for what, where in searches:
+        params = {"app_id": ADZUNA_APP_ID, "app_key": ADZUNA_APP_KEY,
+                  "results_per_page": 50, "what": what, "sort_by": "date",
+                  "max_days_old": 5}
+        if where:
+            params["where"] = where
+        try:
+            r = requests.get("https://api.adzuna.com/v1/api/jobs/us/search/1",
+                             params=params, timeout=20)
+            if r.status_code != 200:
+                errors += 1
+                diag("Adzuna", http=r.status_code)
+                if r.status_code in (401, 403) or errors >= 4:
+                    break
+                time.sleep(8)
+                continue
+            for it in r.json().get("results", []):
+                title = clean_title(html_text(it.get("title", "")))
+                desc  = html_text(it.get("description", ""))
+                loc   = (it.get("location") or {}).get("display_name", "")
+                if not where:
+                    if not re.search(r"\bremote\b", f"{title} {desc}", re.I):
+                        continue
+                    loc = f"{loc} (Remote)".strip()
+                if title and is_relevant(title, loc):
+                    jobs.append({
+                        "title": title,
+                        "employer": (it.get("company") or {}).get("display_name", ""),
+                        "location": loc,
+                        "link": it.get("redirect_url", ""),
+                        "description": excerpt(desc),
+                        # Adzuna only returns live ads, and it blocks GitHub's
+                        # servers from opening them. The old link check read
+                        # that as a dead link and threw out 94% of its jobs.
+                        "trusted": True,
+                        "source": "Adzuna"})
+        except Exception:
+            errors += 1
+        time.sleep(2.6)
     diag("Adzuna", kept=len(jobs))
-    print(f"  Adzuna: {len(jobs)}")
+    if errors >= len(searches) // 2 or (errors and not jobs):
+        diag("Adzuna", note=f"{errors} of its searches failed")
+        ALERTS.append(f"Adzuna failed on {errors} searches, last status "
+                      f"{DIAG['Adzuna'].get('http', 'no response')}.")
+    print(f"  Adzuna: {len(jobs)}  ({errors} failed searches)")
     return jobs
 
 
-def scrape_muse():
-    """
-    The Muse public API. Free, no key.
-    Category names must match theirs exactly, so try a few spellings, then fall
-    back to plain location queries if none of them return anything.
-    """
-    jobs, raw = [], 0
-    categories = [
-        "Media, PR, and Communications",
-        "Media, PR & Communications",
-        "Editorial and Writing",
-        "Creative and Design",
-    ]
-    locations = ["Miami, FL", "New York City, NY", "Washington, DC", "Flexible / Remote"]
-
-    def harvest(params):
-        nonlocal raw
-        try:
-            r = SESSION.get("https://www.themuse.com/api/public/jobs",
-                            params=params, timeout=15)
-            diag("The Muse", http=r.status_code)
-            if r.status_code != 200:
-                return 0
-            batch = r.json().get("results", [])
-            raw += len(batch)
-            for it in batch:
-                title = it.get("name", "")
-                loc = ", ".join(l.get("name", "") for l in it.get("locations", []))
-                if is_relevant(title, loc):
-                    jobs.append({"title": title,
-                                 "employer": it.get("company", {}).get("name", ""),
-                                 "location": loc,
-                                 "link": it.get("refs", {}).get("landing_page", ""),
-                                 "source": "The Muse"})
-            return len(batch)
-        except Exception as e:
-            diag("The Muse", note=f"error: {type(e).__name__}")
-            return 0
-
-    for cat in categories:
-        got = harvest({"category": cat, "page": 1, "descending": "true"})
-        time.sleep(0.4)
-        if got:
-            break                      # found the right spelling
-
-    if raw == 0:                       # no category worked, go by location
-        for loc in locations:
-            harvest({"location": loc, "page": 1, "descending": "true"})
-            time.sleep(0.4)
-
-    seen, out = set(), []
-    for j in jobs:
-        if j["link"] and j["link"] not in seen:
-            seen.add(j["link"])
-            out.append(j)
-
-    diag("The Muse", raw=raw, kept=len(out))
-    note = f"  ({raw} returned by API, none matched filters)" if raw and not out else ""
-    print(f"  The Muse: {len(out)}{note}")
-    return out
+def usajobs_summary(p):
+    """Grade, pay, closing date and duties, from the official record."""
+    pay = (p.get("PositionRemuneration") or [{}])[0]
+    details = (p.get("UserArea") or {}).get("Details") or {}
+    grade = "/".join(x for x in (details.get("LowGrade"), details.get("HighGrade")) if x)
+    bits = [f"Grade {grade}." if grade else "",
+            f"Pay ${pay.get('MinimumRange')} to ${pay.get('MaximumRange')}." if pay.get("MinimumRange") else "",
+            f"Application deadline {str(p.get('ApplicationCloseDate'))[:10]}." if p.get("ApplicationCloseDate") else "",
+            details.get("JobSummary") or "", p.get("QualificationSummary") or ""]
+    return excerpt(html_text(" ".join(b for b in bits if b)))
 
 
 def scrape_usajobs():
-    """Federal roles — free official API."""
+    """Federal roles, from the free official API."""
     jobs = []
     if USAJOBS_API_KEY.startswith("your-"):
         diag("USAJobs", kept=0,
-             note="SKIPPED — USAJOBS_API_KEY secret not set in the repo")
+             note="SKIPPED: USAJOBS_API_KEY secret not set in the repo")
         print("  USAJobs: skipped (no key)")
         return jobs
     for kw in ["communications", "public affairs", "writer editor"]:
@@ -1215,6 +1537,8 @@ def scrape_usajobs():
                                      "employer": p.get("OrganizationName", ""),
                                      "location": loc,
                                      "link": p.get("PositionURI", ""),
+                                     "description": usajobs_summary(p),
+                                     "trusted": True,
                                      "source": "USAJobs"})
                 time.sleep(0.6)
             except Exception:
@@ -1235,8 +1559,8 @@ def preflight():
     running somewhere with a restricted network, and the digest looks fine
     while being silently empty every day.
     """
-    probes = ["https://www.themuse.com/api/public/jobs?page=1",
-              "https://www.journalismjobs.com/"]
+    probes = ["https://www.journalismjobs.com/", "https://www.usajobs.gov/",
+              "https://api.lever.co/v0/postings/slate?mode=json"]
     for url in probes:
         try:
             r = fetch(url, timeout=10, retry_403=False)
@@ -1259,171 +1583,303 @@ def tally(jobs):
     return out
 
 
-def record_funnel(collected, new, checked, final):
-    """
-    Where each source's jobs went, stage by stage. Before this, the diagnostics
-    showed only the first count, so a board that found eight jobs and had all
-    eight filtered out as already sent looked broken when it was working.
+def digest_date_for(now):
+    """The morning digest a job collected right now belongs to."""
+    local = now.astimezone(EASTERN)
+    day = local.date()
+    if local.hour >= DIGEST_CUTOFF_HOUR:
+        day += timedelta(days=1)
+    return day.isoformat()
 
+
+def load_seen(today):
+    """History from earlier runs. Reads every format this file has ever had."""
+    state = {"links": {}, "fingerprints": {}, "emails": {}, "queue": [], "health": {}}
+    if not os.path.exists(SEEN_FILE):
+        return state
+    with open(SEEN_FILE) as f:
+        raw = json.load(f)
+    if isinstance(raw, list):                      # the original: a list of links
+        raw = {"links": raw}
+    for part, clean in (("links", job_key), ("fingerprints", str), ("emails", str)):
+        old = raw.get(part, {})
+        if isinstance(old, list):                  # no dates yet: start from today
+            old = {x: today for x in old}
+        state[part] = {clean(k): d for k, d in old.items()}
+    state["queue"]  = raw.get("queue", [])
+    state["health"] = raw.get("health", {})
+    return state
+
+
+def save_seen(state, today):
+    def since(days):
+        return (datetime.fromisoformat(today) - timedelta(days=days)).date().isoformat()
+    for part, days in (("links", SEEN_LINK_DAYS), ("fingerprints", SEEN_TITLE_DAYS),
+                       ("emails", 60)):
+        limit = since(days)
+        state[part] = {k: d for k, d in sorted(state[part].items()) if d >= limit}
+    with open(SEEN_FILE, "w") as f:
+        json.dump(state, f, indent=1)
+
+
+def vet(job, dropped):
+    """
+    Final check on one job. Returns "ok", "gone" (never show it), or "later"
+    (couldn't tell today, so try again on the next run).
+    """
+    def drop(reason, verdict="gone"):
+        per = dropped.setdefault(job["source"], {})
+        per[reason] = per.get(reason, 0) + 1
+        return verdict
+
+    # Straight from an employer, an official API, or an alert email. These are
+    # current by definition, and several of the sites block GitHub's servers.
+    if job.get("trusted") or job.get("from_email"):
+        job.setdefault("description", "")
+        job["link_checked"] = False
+        return "ok"
+
+    ok, result = link_is_good(job["link"])
+    time.sleep(0.3)
+    if not ok:
+        if not result.startswith(COULD_NOT_LOOK):
+            return drop(result)
+        # The page wouldn't open for us, but the board lists it right now.
+        # If we know where the job is, that's enough to pass it along.
+        if job.get("location"):
+            job["description"] = ""
+            job["link_checked"] = False
+            return "ok"
+        return drop(result, "later")
+
+    if not job.get("location"):
+        where = locate(result, job["title"], job.get("employer", ""))
+        if not where or not location_ok(where):
+            return drop("outside target areas")
+        job["location"] = where
+    job["description"] = excerpt(result)
+    job["link_checked"] = True
+    return "ok"
+
+
+def choose(pool, already, dropped):
+    """
+    Pick this run's jobs for the upcoming digest.
+
+    First pass is varied: one job per source in turn, up to each source's cap.
+    Second pass only runs if the digest would still be short of DAILY_TARGET,
+    and takes the best leftovers from anywhere. Even then no source goes past
+    twice its cap, so a slow day can't turn into a list of LinkedIn links.
+    Returns (picked, gone, left).
+    """
+    picked, gone, left = [], [], []
+    per_source, per_employer = tally(already), {}
+
+    def employer(j):
+        return re.sub(r"[^a-z0-9]", "", (j.get("employer") or "").lower())
+    for j in already:
+        if employer(j):
+            per_employer[employer(j)] = per_employer.get(employer(j), 0) + 1
+
+    def take(job):
+        """True if the job was used up, whether it was picked or thrown out."""
+        e = employer(job)
+        if e and per_employer.get(e, 0) >= EMPLOYER_CAP:
+            return False
+        verdict = vet(job, dropped)
+        if verdict == "ok":
+            picked.append(job)
+            per_source[job["source"]] = per_source.get(job["source"], 0) + 1
+            if e:
+                per_employer[e] = per_employer.get(e, 0) + 1
+        elif verdict == "gone":
+            gone.append(job)
+        return True
+
+    def room(limit):
+        return len(already) + len(picked) < limit
+
+    buckets = {}
+    for job in sorted(pool, key=prescore, reverse=True):
+        buckets.setdefault(job["source"], []).append(job)
+    while any(buckets.values()) and room(DAILY_MAX):
+        for src in sorted(buckets, key=lambda s: len(buckets[s])):
+            cap = SOURCE_CAPS.get(src, PER_SOURCE_CAP)
+            while buckets[src] and room(DAILY_MAX):
+                if per_source.get(src, 0) >= cap:
+                    left += buckets[src]
+                    buckets[src] = []
+                    break
+                before = len(picked)
+                job = buckets[src].pop(0)
+                if not take(job):
+                    left.append(job)
+                if len(picked) > before:
+                    break                          # next source's turn
+    for rest in buckets.values():
+        left += rest
+
+    still_left = []
+    for job in sorted(left, key=prescore, reverse=True):
+        ceiling = 2 * SOURCE_CAPS.get(job["source"], PER_SOURCE_CAP)
+        if not (room(DAILY_TARGET) and prescore(job) >= FILL_MIN_SCORE
+                and per_source.get(job["source"], 0) < ceiling and take(job)):
+            still_left.append(job)
+    return picked, gone, still_left
+
+
+def record_funnel(found, new, final, dropped):
+    """
+    Where each source's jobs went.
       found    matched the filters this run
       new      not sent on an earlier day
-      checked  made the per-source cap and had its link tested
-      final    in today's file
+      final    added to the file this run
+      dropped  thrown out at the final check, with reasons
     """
-    for src in set(collected) | set(final):
-        diag(src, found=collected.get(src, 0), new=new.get(src, 0),
-             checked=checked.get(src, 0), final=final.get(src, 0))
-    print("\n  Source funnel (found > new > checked > final):")
-    for src in sorted(collected, key=lambda s: -collected[s]):
-        print(f"    {src:18} {collected.get(src,0):>3} > {new.get(src,0):>3} > "
-              f"{checked.get(src,0):>3} > {final.get(src,0):>3}")
+    for src in sorted(set(found) | set(new) | set(final)):
+        diag(src, found=found.get(src, 0), new=new.get(src, 0), final=final.get(src, 0))
+        if dropped.get(src):
+            diag(src, dropped=dropped[src])
+    print("\n  Source funnel (found > new > final):")
+    for src in sorted(found, key=lambda s: -found[s]):
+        print(f"    {src:18} {found.get(src,0):>4} > {new.get(src,0):>4} > "
+              f"{final.get(src,0):>3}   {dropped.get(src) or ''}")
+
+
+def check_health(health, today):
+    """
+    Notice a source that has quietly stopped working. Several boards returned
+    nothing for two months and nobody could tell, because a zero looks the same
+    on a slow day and on a broken one. Reported once a week, on Mondays.
+    """
+    names = [n for n, _ in HTML_BOARDS] + ["Employer feeds", "Adzuna", "USAJobs"] + \
+            sorted(set(NEWSLETTER_SENDERS.values()) - DIGEST_SOURCES)
+    now = datetime.fromisoformat(today)
+    quiet = []
+    for name in names:
+        h = health.setdefault(name, {"last_found": today, "last_used": today})
+        d = DIAG.get(name, {})
+        # "raw" counts listings read before filtering, so a board that works
+        # but has nothing for him this week isn't called broken
+        if d.get("raw") or d.get("found") or d.get("kept"):
+            h["last_found"] = today
+        if d.get("final"):
+            h["last_used"] = today
+        dark = (now - datetime.fromisoformat(h["last_found"])).days
+        if dark >= 7:
+            quiet.append(f"{name} ({dark} days)")
+    for gone in set(health) - set(names):
+        del health[gone]
+    feeds = DIAG.get("Employer feeds", {}).get("note", "")
+    if "failed:" in feeds and now.weekday() == 0:
+        ALERTS.append("Company feeds that didn't load (the company may have changed "
+                      "hiring systems): " + feeds.split("failed: ")[1] + ".")
+    if quiet and now.weekday() == 0:
+        ALERTS.append("These sources have found nothing lately and may be broken: "
+                      + ", ".join(quiet) + ".")
 
 
 def main():
-    print(f"\nJob collection starting — {datetime.now():%Y-%m-%d %H:%M}\n")
+    now = datetime.now(timezone.utc)
+    today = now.astimezone(EASTERN).date().isoformat()
+    digest = digest_date_for(now)
+    print(f"\nJob collection starting, {now:%Y-%m-%d %H:%M} UTC, for the {digest} digest\n")
     preflight()
 
-    seen, seen_fp, seen_emails = set(), set(), set()
-    if os.path.exists(SEEN_FILE):
-        with open(SEEN_FILE) as f:
-            raw = json.load(f)
-        if isinstance(raw, list):          # the original format: a list of links
-            seen = set(raw)
-        else:
-            seen        = set(raw.get("links", []))
-            seen_fp     = set(raw.get("fingerprints", []))
-            seen_emails = set(raw.get("emails", []))
-    print(f"{len(seen)} jobs and {len(seen_fp)} titles already sent in previous runs\n")
+    state = load_seen(today)
+    print(f"{len(state['links'])} jobs on record, {len(state['queue'])} waiting in the queue\n")
+
+    # Jobs from recent runs stay in the file, so a second run on the same day
+    # adds to the digest and never wipes it
+    kept_jobs, kept_news = [], []
+    if os.path.exists(OUTPUT_FILE):
+        try:
+            with open(OUTPUT_FILE) as f:
+                old = json.load(f)
+            keep_from = (datetime.fromisoformat(digest) - timedelta(days=1)).date().isoformat()
+            kept_jobs = [j for j in old.get("jobs", []) if j.get("digest_date", "") >= keep_from]
+            kept_news = [n for n in old.get("newsletters", []) if n.get("digest_date", "") >= keep_from]
+        except ValueError:
+            pass
 
     print("Collecting:")
-    jobs, news_digests = [], []
-    for name, url in HTML_BOARDS:
-        jobs += scrape_board(name, url)
+    jobs = []
+    for name, urls in HTML_BOARDS:
+        jobs += scrape_board(name, urls)
         time.sleep(0.3)
+    jobs += scrape_employer_feeds()
     jobs += scrape_adzuna()
-    jobs += scrape_muse()
     jobs += scrape_usajobs()
-
-    news_jobs, news_digests, read_emails = scrape_newsletters(seen_emails)
+    news_jobs, news, read_emails = scrape_newsletters(state["emails"])
     jobs += news_jobs
-
+    found = tally(jobs)
     print(f"\nRaw matches: {len(jobs)}")
 
+    if not jobs and not news:
+        raise SystemExit("FATAL: every source came back empty. Keeping the last good file.")
+
+    # Leftovers from earlier runs compete with today's finds
+    limit = (datetime.fromisoformat(today) - timedelta(days=QUEUE_DAYS)).date().isoformat()
+    jobs += [j for j in state["queue"] if j.get("queued", "") >= limit]
+
+    unique, keys = [], set()
     for j in jobs:
         j["link"] = normalize_link(j["link"])
-    collected = tally(jobs)
-
-    # Same posting twice in one run (one LinkedIn job sits in several alert
-    # emails, and boards repeat featured listings)
-    unique, links_this_run = [], set()
-    for j in jobs:
-        if j["link"] in links_this_run:
+        key = job_key(j["link"])
+        if key in keys or key in state["links"] or not is_relevant(j["title"], j.get("location", "")):
             continue
-        links_this_run.add(j["link"])
+        keys.add(key)
         unique.append(j)
-    jobs = fuzzy_dedupe(unique)
+    fresh = [j for j in fuzzy_dedupe(unique) if not seen_before(j, state["fingerprints"])]
+    new = tally(fresh)
+    print(f"Not sent before: {len(fresh)}")
 
-    before = len(jobs)
-    jobs = [j for j in jobs if j["link"] not in seen]
-    by_link = before - len(jobs)
+    already = [j for j in kept_jobs if j["digest_date"] == digest]
+    dropped = {}
+    picked, gone, left = choose(fresh, already, dropped)
 
-    kept = [j for j in jobs if not seen_before(j, seen_fp)]
-    by_title = len(jobs) - len(kept)
-    jobs = kept
+    for j in picked:
+        j["digest_date"] = digest
+        for k in ("queued", "trusted", "from_email"):
+            j.pop(k, None)
+    for n in news:
+        n["digest_date"] = digest
 
-    print(f"New since last run: {len(jobs)}  "
-          f"({by_link} seen by link, {by_title} seen by title and employer)")
-    new = tally(jobs)
+    # Only jobs that were shown, or are gone for good, count as seen. The rest
+    # wait their turn. Before this, anything over the cap in a LinkedIn email
+    # was lost, because the email itself is only read once.
+    for j in picked + gone:
+        state["links"][job_key(j["link"])] = today
+        if fingerprint(j):
+            state["fingerprints"][fingerprint(j)] = today
+    for j in left:
+        j.setdefault("queued", today)
+        j["description"] = (j.get("description") or "")[:500]
+    state["queue"] = left[:80]
+    for e in read_emails:
+        state["emails"][e] = today
 
-    if not jobs:
-        record_funnel(collected, new, {}, {})
-        with open(OUTPUT_FILE, "w") as f:
-            json.dump({"generated": datetime.now().isoformat(),
-                       "count": 0,
-                       "dead_links_dropped": 0,
-                       "off_target_dropped": 0,
-                       "source_counts": {},
-                       "diagnostics": DIAG,
-                       "newsletters": news_digests,
-                       "jobs": []}, f, indent=2)
-        seen_emails.update(read_emails)
-        with open(SEEN_FILE, "w") as f:
-            json.dump({"links": sorted(seen), "fingerprints": sorted(seen_fp),
-                       "emails": sorted(seen_emails)}, f, indent=2)
-        print("\nNothing new today. Wrote empty job_results.json")
-        return
+    final = tally(picked)
+    record_funnel(found, new, final, dropped)
+    check_health(state["health"], today)
 
-    jobs = balance_sources(jobs)
-    checked = tally(jobs)
-
-    print(f"\nChecking links (this is the slow part)...")
-    finalists, dead, off_target = [], 0, 0
-    for job in jobs:
-        if len(finalists) >= MAX_FINALISTS:
-            break
-        # Links out of an alert email came straight from the source that
-        # posted them, so they are fresh by definition. They also point at
-        # pages that reject datacenter traffic: LinkedIn serves a login wall
-        # to anything without a browser session, which the checker would read
-        # as a dead link and drop. Trust these and move on.
-        if job.get("from_email"):
-            job["description"] = ""
-            job.setdefault("location", "")
-            finalists.append(job)
-            continue
-
-        ok, result = link_is_good(job["link"])
-        if not ok:
-            dead += 1
-            time.sleep(0.3)
-            continue
-
-        job["description"] = result
-
-        # Boards often leave location out of the listing card, and a blank
-        # location passes the filter by default. That is how jobs in Fort Myers
-        # and Albuquerque reached the digest. Now that the posting page has been
-        # fetched, check it properly.
-        if not job.get("location"):
-            head = result[:900].lower()
-            hit = next((loc for loc in LOCATIONS if loc in head), None)
-            if hit:
-                job["location"] = hit.strip(" ,()").title()
-            else:
-                off_target += 1
-                time.sleep(0.3)
-                continue
-
-        finalists.append(job)
-        time.sleep(0.3)
-
-    counts = tally(finalists)
-    record_funnel(collected, new, checked, counts)
-
-    print(f"  {len(finalists)} live postings, {dead} dead links dropped, "
-          f"{off_target} dropped for being outside target areas")
-    print(f"  Final spread: {counts}")
-
+    everything = kept_jobs + picked
+    n_today = sum(1 for j in everything if j["digest_date"] == digest)
     with open(OUTPUT_FILE, "w") as f:
-        json.dump({"generated": datetime.now().isoformat(),
-                   "count": len(finalists),
-                   "dead_links_dropped": dead,
-                   "off_target_dropped": off_target,
-                   "source_counts": counts,
+        json.dump({"generated": now.isoformat(timespec="seconds"),
+                   "digest_date": digest,
+                   "count": n_today,
+                   "alerts": ALERTS,
+                   "waiting_in_queue": len(state["queue"]),
                    "diagnostics": DIAG,
-                   "newsletters": news_digests,
-                   "jobs": finalists}, f, indent=2)
+                   "newsletters": kept_news + news,
+                   "jobs": everything}, f, indent=1)
+    save_seen(state, today)
 
-    # Mark everything checked as seen, including the dead ones
-    seen.update(j["link"] for j in jobs)
-    seen_fp.update(fp for fp in (fingerprint(j) for j in jobs) if fp)
-    seen_emails.update(read_emails)
-    with open(SEEN_FILE, "w") as f:
-        json.dump({"links": sorted(seen),
-                   "fingerprints": sorted(seen_fp),
-                   "emails": sorted(seen_emails)}, f, indent=2)
-
-    print(f"\nDone. Wrote {len(finalists)} jobs to {OUTPUT_FILE}")
+    for a in ALERTS:
+        print(f"\nALERT: {a}")
+    print(f"\nDone. Added {len(picked)}; the {digest} digest now has {n_today} jobs. "
+          f"{len(state['queue'])} waiting.")
 
 
 if __name__ == "__main__":
