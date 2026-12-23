@@ -16,7 +16,7 @@ Memory file:  seen_jobs.json  (do not delete unless you want repeats)
 import requests
 from bs4 import BeautifulSoup
 import html as html_lib
-import json, os, re, time, difflib, warnings
+import hashlib, json, os, re, time, difflib, warnings
 from concurrent.futures import ThreadPoolExecutor
 from bs4 import XMLParsedAsHTMLWarning
 warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
@@ -411,6 +411,11 @@ def job_key(url):
         if m:
             return f"{name}:{m.group(1)}"
     return url
+
+
+def job_id(url):
+    """The same ID, short enough to use as a record name on the Job list page."""
+    return hashlib.sha1(job_key(url).encode()).hexdigest()[:12]
 
 
 SEEN_FILE   = "seen_jobs.json"
@@ -2035,6 +2040,8 @@ def main():
     check_health(state["health"], today)
 
     everything = kept_jobs + picked
+    for j in everything:
+        j["id"] = job_id(j["link"])
     n_today = sum(1 for j in everything if j["digest_date"] == digest)
     with open(OUTPUT_FILE, "w") as f:
         json.dump({"generated": now.isoformat(timespec="seconds"),
