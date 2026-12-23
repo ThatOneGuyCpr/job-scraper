@@ -131,10 +131,23 @@ EMPLOYER_FEEDS = [
     ("lever",      "AfarMedia",          "AFAR"),
     ("ashby",      "stacker",            "Stacker"),
     ("ashby",      "substack",           "Substack"),
+    ("greenhouse", "thebaltimorebanner", "The Baltimore Banner"),
+    ("greenhouse", "tegnainc",           "TEGNA"),       # stations incl. DC, Tampa
+    ("greenhouse", "buzzfeed",           "BuzzFeed"),
+    ("greenhouse", "crookedmedia",       "Crooked Media"),
+    ("lever",      "Complex",            "Complex"),
     # sports
     ("lever",      "theathletic",        "The Athletic"),
     ("greenhouse", "nflcareers",         "NFL"),
     ("greenhouse", "excelsportsmanagement", "Excel Sports Management"),
+    ("greenhouse", "majorleaguesoccer",  "Major League Soccer"),
+    ("greenhouse", "barstoolsports",     "Barstool Sports"),
+    ("greenhouse", "fubotv",             "Fubo"),
+    ("greenhouse", "fanduel",            "FanDuel"),
+    ("greenhouse", "fanaticsfbg",        "Fanatics Betting & Gaming"),
+    ("greenhouse", "fanaticscollectibles", "Fanatics Collectibles"),
+    ("greenhouse", "boomentertainment",  "Boom Entertainment"),
+    ("ashby",      "novig",              "Novig"),
     # communications and public affairs
     ("greenhouse", "berlinrosen",        "BerlinRosen"),
     ("greenhouse", "orchestra",          "Orchestra"),
@@ -143,9 +156,20 @@ EMPLOYER_FEEDS = [
     ("greenhouse", "wecommunications",   "WE Communications"),
     ("greenhouse", "blueroseresearch",   "Blue Rose Research"),
     ("greenhouse", "partnershipforpublicservice", "Partnership for Public Service"),
-    # Miami
+    ("greenhouse", "inkhousehq",         "Inkhouse"),
+    ("greenhouse", "hillandknowlton",    "Hill & Knowlton"),
+    ("greenhouse", "ketchumuscareers",   "Ketchum"),
+    ("greenhouse", "prosek",             "Prosek Partners"),
+    ("greenhouse", "mbooth",             "M Booth"),
+    ("lever",      "launchsquad",        "LaunchSquad"),
+    # Miami and South Florida
     ("greenhouse", "dorsia",             "Dorsia"),
+    ("greenhouse", "m18",                "M18"),         # Miami PR firm
+    ("greenhouse", "thefloridapanthers", "Florida Panthers"),
+    ("greenhouse", "southernpovertylawcenter", "Southern Poverty Law Center"),
 ]
+# These share one owner and post the same opening under each name.
+SISTER_COMPANIES = {"orchestra", "berlinrosen", "m18", "inkhouse"}
 FEED_MAX_AGE_DAYS = 45      # older postings on a careers page are usually stale
 
 # TOPIC keywords. A title must match at least one of these to survive. Each one
@@ -191,7 +215,10 @@ SENIOR_RE = re.compile(
 NEVER_RE = re.compile(
     r"\b(intern|interns|internship|internships|co-op|professor|lecturer|"
     r"instructor|faculty|dean|telecommunications?|future opportunit(y|ies)|"
-    r"pitch form|talent (pool|community|network))\b", re.I)
+    r"pitch form|talent (pool|community|network)|"
+    # "communication" in the radio, hospital-imaging or 911 sense
+    r"communications? (operators?|systems?|security)|comsec|dispatcher|"
+    r"radiolog\w*|technologist|(epic|ehr) .*report writers?)\b", re.I)
 
 # The wrong field, unless the job is covering that field. A blanket ban on
 # "real estate" and "retail" was also throwing out Real Estate Reporter.
@@ -209,7 +236,8 @@ COVERS_IT_RE = re.compile(r"\b(reporter|editor|writer|journalist|correspondent)\
 # anywhere in the country.
 PLACE_NAMES = [
     ("Miami",      4, r"miami|coral gables|fort lauderdale|west palm|boca raton|"
-                      r"south florida|doral|hialeah|key biscayne|hollywood, fl"),
+                      r"south florida|doral|hialeah|key biscayne|hollywood, fl|"
+                      r"sunrise, fl|aventura|coral springs|miramar, fl"),
     ("New York",   3, r"new york city|new york, (?:ny|new york)|nyc\b|brooklyn|"
                       r"manhattan|queens\b|new york"),
     ("Washington, DC", 3, r"washington,? d\.?\s?c\b|district of columbia"),
@@ -495,6 +523,13 @@ def is_job_url(url):
     u = url.lower().rstrip("/")
     if any(h in u for h in CATEGORY_URL_HINTS):
         return False
+    # Media Job Board ends every posting in /apply, IRE in /job-detail. The ID
+    # is the part before that.
+    if re.search(r"/jobs/[A-Za-z0-9]{8}(/apply)?/?$", url.split("?")[0]) \
+            and re.search(r"[A-Z0-9]", url.split("?")[0].split("/jobs/")[-1].split("/")[0]):
+        return True
+    u = re.sub(r"/(apply|job-detail|details?|view)$", "", u.split("?")[0]) + \
+        ("?" + u.split("?", 1)[1] if "?" in u else "")
     tail = u.split("/")[-1].split("?")[0]
     query = u.split("?", 1)[1] if "?" in u else ""
     if not tail:
@@ -533,6 +568,8 @@ def locate(text, title="", employer=""):
         return f"{spot} (Remote)" if remote and spot else spot
 
     head = re.sub(r"Remote\s*/\s*Telecommute:?\s*(?:Hybrid|No)", " ", head)
+    if title:                # "Editor, Florida Phoenix" read as a town called Editor
+        head = re.sub(re.escape(title), " ", head, flags=re.I)
     first = ANY_STATE_RE.search(head[:900])
     if first:
         remote = REMOTE_RE.search(head[max(0, first.start() - 60):first.end() + 60])
@@ -568,7 +605,9 @@ def fuzzy_dedupe(jobs):
         dupe = False
         for kept in out:
             tb, eb = kept["title"].lower().strip(), kept.get("employer", "").lower().strip()
-            if ea and eb:
+            if ta == tb and ea in SISTER_COMPANIES and eb in SISTER_COMPANIES:
+                dupe = True
+            elif ea and eb:
                 dupe = (difflib.SequenceMatcher(None, ta, tb).ratio() >= 0.92 and
                         difflib.SequenceMatcher(None, ea, eb).ratio() > 0.8)
             else:
@@ -657,6 +696,23 @@ DEAD_PAGE_SIGNS = [
 GENERIC_ENDINGS = ("/jobs", "/jobs/", "/careers", "/careers/", "/search", "/search/")
 
 
+PAGE_FACTS = {}     # employer and location a posting's own page declares
+
+
+def employer_from_page(url, title, text):
+    """The employer, from the page's structured data or MediaBistro's heading."""
+    name = (PAGE_FACTS.get(url) or {}).get("employer", "")
+    if name:
+        return html_text(name)[:80]
+    if "mediabistro.com" in url:
+        # "Local News Reporter Job in Baltimore, MD USA at Hearst Television Local News Reporter"
+        m = re.match(re.escape(title) + r" Job in .{2,60}? at (.{2,80}?) " + re.escape(title), text, re.I)
+        return m.group(1).strip() if m else ""
+    if "statesnewsroom.com" in url:
+        return "States Newsroom"
+    return ""
+
+
 def link_is_good(url):
     """
     Returns (True, description_text) if the link loads a real, live posting.
@@ -677,6 +733,9 @@ def link_is_good(url):
         return False, "redirected to careers index"
 
     soup = BeautifulSoup(r.text, "html.parser")
+    facts = _from_jsonld(soup, url, need_link=False)
+    if facts:
+        PAGE_FACTS[url] = facts[0]
     for tag in soup(["nav", "header", "footer", "script", "style", "aside"]):
         tag.decompose()
     text = re.sub(r"\s+", " ", soup.get_text(" ", strip=True))
@@ -730,7 +789,7 @@ def _slug_title(url):
     return split_slug(url)[0]
 
 
-def _from_jsonld(soup, base):
+def _from_jsonld(soup, base, need_link=True):
     """
     schema.org JobPosting data. Job boards embed it so Google for Jobs can index
     their listings, and it is in the page even when the visible list is drawn
@@ -766,7 +825,7 @@ def _from_jsonld(soup, base):
             walk(json.loads(tag.string or tag.get_text() or "null"))
         except (ValueError, TypeError):
             continue
-    return [j for j in out if j["link"]]
+    return [j for j in out if j["link"] or not need_link]
 
 
 def _from_embedded_json(soup, base):
@@ -880,6 +939,31 @@ def _from_sitemap(base):
     return out[-400:]     # newest postings are usually listed last
 
 
+def row_place(row):
+    """A line in a listing that is nothing but a place: "Miami, FL", "United States"."""
+    lines = [l.strip() for l in row.get_text("\n", strip=True).split("\n")]
+    spot = next((l for l in lines if re.fullmatch(r"[A-Z][\w .'’-]{1,40}, [A-Z]{2}|United States", l)), "")
+    if "Remote" in lines:
+        return f"{spot} (Remote)" if spot else "Remote"
+    return spot
+
+
+def too_old(row):
+    """Media Job Board keeps listings up for a year or more. Skip the stale ones."""
+    t = row.find("time")
+    if not t:
+        return False
+    if t.get("datetime"):
+        return _age_days(t["datetime"]) > FEED_MAX_AGE_DAYS
+    m = re.search(r"([A-Z][a-z]{2}) (\d{1,2}), (\d{4})", t.get_text(" "))
+    if m:
+        try:
+            return _age_days(datetime.strptime(" ".join(m.groups()), "%b %d %Y").date().isoformat()) > FEED_MAX_AGE_DAYS
+        except ValueError:
+            return False
+    return bool(re.search(r"\b([2-9]|1\d) months? ago|years? ago", t.get_text(" ")))
+
+
 def _from_html(soup, url, base):
     """Listing markup first, then any link that looks like a single posting."""
     rows = (soup.select("article, .job, .job-listing, .job-result, .job-card, "
@@ -894,10 +978,14 @@ def _from_html(soup, url, base):
             l_tag = row.find(class_=lambda c: c and "location" in c.lower())
             e_tag = row.find(class_=lambda c: c and any(
                 k in c.lower() for k in ("company", "employer", "organization", "department")))
-            a_tag = row.find("a", href=True)
+            a_tag = t_tag.find("a", href=True) or row.find("a", href=True)
+            e_tag = row.find("a", href=re.compile("/company/")) or e_tag
+            place = l_tag.get_text(strip=True) if l_tag else row_place(row)
+            if too_old(row):
+                continue
             out.append({"title": t_tag.get_text(strip=True),
                         "employer": e_tag.get_text(strip=True) if e_tag else "",
-                        "location": l_tag.get_text(strip=True) if l_tag else "",
+                        "location": place,
                         "link": _abs(a_tag["href"] if a_tag else url, base)})
         # One stray <article> wrapping the whole page is not a listing. Only
         # trust the markup when it yields several distinct postings.
@@ -945,6 +1033,18 @@ def employer_from_link(link, title):
     return ""
 
 
+def widget_clues(soup, raw):
+    """
+    What a page loads its listings with, when they aren't in the page itself.
+    IRE's board looked empty for months because a widget draws it afterward.
+    """
+    want = re.compile(r"job|career|widget|membersuite|posting", re.I)
+    srcs = [t.get("src") or "" for t in soup.find_all(["script", "iframe"])]
+    urls = re.findall(r"https?:(?:\\?/){2}[^\s\"'<>]{6,140}", raw)
+    hits = [u for u in dict.fromkeys(srcs + [x.replace("\\/", "/") for x in urls]) if want.search(u)]
+    return "; loads from: " + ", ".join(h[:140] for h in hits[:14]) if hits else ""
+
+
 def scrape_board(name, urls):
     """
     Collect listings from a job board, trying several ways in until one works.
@@ -983,12 +1083,14 @@ def scrape_board(name, urls):
         if ld:
             method = "structured data" + ("+" + method if html_jobs else "")
         if not found:
-            found, method = _from_embedded_json(soup, base), "page data"
+            found = [j for j in _from_embedded_json(soup, base) if is_job_url(j["link"])]
+            method = "page data"
         if not found:
             found, method = _from_feed(soup, url, base), "rss feed"
         if not found:
             found, method = _from_sitemap(base), "sitemap"
         if not found:
+            sample += widget_clues(soup, r.text)
             continue
 
         methods.append(method)
@@ -1039,8 +1141,13 @@ HTML_BOARDS = [
     ("IRE",              "https://www.ire.org/jobs/"),
     ("MediaBistro",      ["https://www.mediabistro.com/jobs?category=Writing+%26+Editing",
                           "https://www.mediabistro.com/jobs?category=Marketing+%26+Communications"]),
-    ("Media Job Board",  ["https://jobs.mediajobboard.com/search?keyword=journalism&location=Remote",
-                          "https://jobs.mediajobboard.com/search?keyword=communications"]),
+    # Moved in 2026. The old jobs.mediajobboard.com address refused every request.
+    ("Media Job Board",  ["https://mediajobboard.com/search?q=" + q for q in (
+                          "communications&location=Miami%2C+FL", "editor&location=Miami%2C+FL",
+                          "writer&location=Miami%2C+FL",
+                          "communications&location=New+York%2C+NY", "editor&location=New+York%2C+NY",
+                          "communications&location=Washington%2C+DC", "editor&location=Washington%2C+DC",
+                          "communications&workplace=3", "editor&workplace=3")]),
     ("SPJ",              ["https://jobs.spj.org/q-reporter-jobs.html",
                           "https://jobs.spj.org/q-editor-jobs.html"]),
     ("PRSA",             ["https://jobs.prsa.org/jobs",
@@ -1266,12 +1373,22 @@ def open_mailbox():
     Log in to Gmail, retrying with a pause. Logins from GitHub's shared servers
     get turned away now and then and work again a minute later. Opened
     read-only, so this never marks his mail as read.
+
+    On December 23 Gmail answered "Failed to parse your command", meaning the
+    login line reached it malformed. Python sends the address exactly as it is
+    stored, so a stray space or line break breaks the line. Both values are now
+    trimmed and the address is quoted. The second try sends the login encoded,
+    which has no punctuation in it to misread.
     """
     import imaplib
-    for wait in (15, 45, None):
+    user, password = GMAIL_ADDRESS.strip(), re.sub(r"\s", "", GMAIL_APP_PASS)
+    for wait, encoded in ((15, False), (45, True), (None, False)):
         try:
             mail = imaplib.IMAP4_SSL("imap.gmail.com")
-            mail.login(GMAIL_ADDRESS, GMAIL_APP_PASS)
+            if encoded:
+                mail.authenticate("PLAIN", lambda _: f"\0{user}\0{password}".encode())
+            else:
+                mail.login(f'"{user}"', password)
             mail.select("inbox", readonly=True)
             return mail
         except Exception:
@@ -1432,9 +1549,9 @@ def scrape_newsletters(seen_emails=frozenset()):
 def scrape_adzuna():
     """
     Aggregates hundreds of sources. The free plan allows 25 calls a minute and
-    1,000 a week. This makes 28 per run, spaced out; two runs a day is 392 a week.
+    1,000 a week. This makes 33 per run, spaced out; two runs a day is 462 a week.
     """
-    jobs, errors = [], 0
+    jobs, errors, read, miami = [], 0, 0, 0
     if ADZUNA_APP_ID.startswith("your-"):
         diag("Adzuna", kept=0, note="SKIPPED: no API key set")
         print("  Adzuna: skipped (no key)")
@@ -1443,6 +1560,8 @@ def scrape_adzuna():
                "journalist", "social media"]
     searches = [(q, where) for q in queries
                 for where in ("miami", "new york", "washington dc", "maryland")]
+    searches += [(q, "miami") for q in ("public relations", "reporter", "producer",
+                                        "copywriter", "digital content")]
     searches += [(q + " remote", "") for q in ("editor", "writer", "communications", "reporter")]
 
     for what, where in searches:
@@ -1462,6 +1581,8 @@ def scrape_adzuna():
                 time.sleep(8)
                 continue
             for it in r.json().get("results", []):
+                read += 1
+                miami += where == "miami"
                 title = clean_title(html_text(it.get("title", "")))
                 desc  = html_text(it.get("description", ""))
                 loc   = (it.get("location") or {}).get("display_name", "")
@@ -1484,7 +1605,8 @@ def scrape_adzuna():
         except Exception:
             errors += 1
         time.sleep(2.6)
-    diag("Adzuna", kept=len(jobs))
+    diag("Adzuna", raw=read, kept=len(jobs), miami_read=miami,
+         miami_kept=sum("miami" in j["location"].lower() for j in jobs))
     if errors >= len(searches) // 2 or (errors and not jobs):
         diag("Adzuna", note=f"{errors} of its searches failed")
         ALERTS.append(f"Adzuna failed on {errors} searches, last status "
@@ -1507,7 +1629,7 @@ def usajobs_summary(p):
 
 def scrape_usajobs():
     """Federal roles, from the free official API."""
-    jobs = []
+    jobs, read = [], 0
     if USAJOBS_API_KEY.startswith("your-"):
         diag("USAJobs", kept=0,
              note="SKIPPED: USAJOBS_API_KEY secret not set in the repo")
@@ -1530,6 +1652,7 @@ def scrape_usajobs():
                     return jobs
                 for it in r.json().get("SearchResult", {}).get("SearchResultItems", []):
                     p = it.get("MatchedObjectDescriptor", {})
+                    read += 1
                     title = p.get("PositionTitle", "")
                     loc = p.get("PositionLocationDisplay", "")
                     if is_relevant(title, loc):
@@ -1543,7 +1666,7 @@ def scrape_usajobs():
                 time.sleep(0.6)
             except Exception:
                 pass
-    diag("USAJobs", kept=len(jobs))
+    diag("USAJobs", raw=read, kept=len(jobs))
     print(f"  USAJobs: {len(jobs)}")
     return jobs
 
@@ -1652,6 +1775,8 @@ def vet(job, dropped):
             return "ok"
         return drop(result, "later")
 
+    if not job.get("employer"):
+        job["employer"] = employer_from_page(job["link"], job["title"], result)
     if not job.get("location"):
         where = locate(result, job["title"], job.get("employer", ""))
         if not where or not location_ok(where):
@@ -1855,7 +1980,11 @@ def main():
     for j in left:
         j.setdefault("queued", today)
         j["description"] = (j.get("description") or "")[:500]
-    state["queue"] = left[:80]
+    # An alert email is read once, so its jobs can't be found again. Boards and
+    # company feeds list theirs again tomorrow. Email jobs get their places first.
+    mailed = [j for j in left if j.get("from_email")][:150]
+    others = [j for j in left if not j.get("from_email")]
+    state["queue"] = mailed + others[:max(20, 80 - len(mailed))]
     for e in read_emails:
         state["emails"][e] = today
 
