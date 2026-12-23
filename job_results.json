@@ -1,10 +1,8 @@
 {
- "generated": "2026-12-23T07:24:32+00:00",
+ "generated": "2026-12-23T07:43:02+00:00",
  "digest_date": "2026-12-23",
  "count": 25,
- "alerts": [
-  "Couldn't read Gmail, so no LinkedIn or Study Hall today. The emails will be picked up next time it works. Gmail said: LOGIN command error: BAD [b'Failed to parse your command d75a77b69052e-560880d9062mb1122971981cf']"
- ],
+ "alerts": [],
  "waiting_in_queue": 80,
  "diagnostics": {
   "JournalismJobs": {
@@ -13,14 +11,16 @@
    "method": "selectors",
    "kept": 6,
    "found": 6,
-   "new": 2,
-   "final": 2
+   "new": 0,
+   "final": 0
   },
   "IRE": {
    "http": "200",
-   "raw": 1,
-   "method": "page data",
-   "kept": 0
+   "raw": 0,
+   "kept": 0,
+   "method": "none",
+   "note": "page loaded but no listings found by any method",
+   "page": "272939 chars, 60 links, 'Jobs - Investigative Reporters and Editors'; loads from: https://growthzonecms.com/?dm=96e647faf2ad489aad98270ef5df97c5&action=load&blogid=2420&siteid=1&t=571458606&back=https%3A%2F%2Fwww.ire.org%2, https://console.membersuite.com/webwidgets/search.js, https://www.ire.org/jobs/, https://www.ire.org/jobs/#breadcrumb, https://www.ire.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.ire.org%2Fjobs%2F, https://www.ire.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.ire.org%2Fjobs%2F&#038;format=xml, https://ire.users.membersuite.com/events/, https://ire.users.membersuite.com/events/browse, https://ire.users.membersuite.com/auth/portal-login, https://ire.users.membersuite.com/community/career-center/job-posting, https://ire-assets.s3.us-west-1.amazonaws.com/widgets/ire-approved-job-postings.json"
   },
   "MediaBistro": {
    "http": "200",
@@ -28,11 +28,8 @@
    "method": "anchor-scan",
    "kept": 13,
    "found": 13,
-   "new": 10,
-   "final": 3,
-   "dropped": {
-    "outside target areas": 3
-   }
+   "new": 4,
+   "final": 0
   },
   "Media Job Board": {
    "http": "403",
@@ -46,25 +43,19 @@
    "http": "200",
    "raw": 54,
    "method": "selectors",
-   "kept": 30,
-   "found": 30,
-   "new": 27,
-   "final": 3,
-   "dropped": {
-    "outside target areas": 2
-   }
+   "kept": 10,
+   "found": 10,
+   "new": 10,
+   "final": 0
   },
   "PRSA": {
    "http": "200",
-   "raw": 50,
+   "raw": 52,
    "method": "selectors",
-   "kept": 1,
-   "found": 1,
-   "new": 1,
-   "final": 0,
-   "dropped": {
-    "outside target areas": 1
-   }
+   "kept": 2,
+   "found": 2,
+   "new": 0,
+   "final": 0
   },
   "States Newsroom": {
    "http": "200",
@@ -72,8 +63,8 @@
    "method": "selectors",
    "kept": 1,
    "found": 1,
-   "new": 1,
-   "final": 1
+   "new": 0,
+   "final": 0
   },
   "Idealist": {
    "http": "200",
@@ -81,52 +72,80 @@
    "method": "sitemap",
    "kept": 2,
    "found": 2,
-   "new": 1,
-   "final": 1
+   "new": 0,
+   "final": 0
   },
   "MD State Jobs": {
    "http": "200",
    "raw": 565,
    "method": "anchor-scan",
-   "kept": 2,
-   "found": 2,
-   "new": 1,
-   "final": 1
+   "kept": 1,
+   "found": 1,
+   "new": 0,
+   "final": 0
   },
   "ONA Career Center": {
-   "http": "403",
+   "http": "202",
    "raw": 0,
    "kept": 0,
    "method": "none",
-   "note": "blocked or rate limited",
+   "note": "http 202",
    "page": ""
   },
   "Employer feeds": {
-   "raw": 538,
-   "kept": 44,
-   "note": "29 of 29 company feeds read",
-   "found": 44,
-   "new": 38,
-   "final": 6
+   "raw": 1330,
+   "kept": 54,
+   "note": "51 of 51 company feeds read",
+   "found": 54,
+   "new": 39,
+   "final": 0
   },
   "Adzuna": {
+   "raw": 914,
    "kept": 84,
+   "miami_read": 229,
+   "miami_kept": 5,
    "found": 84,
-   "new": 44,
-   "final": 5
+   "new": 39,
+   "final": 0
   },
   "USAJobs": {
-   "kept": 4,
-   "found": 4,
-   "new": 3,
-   "final": 3
+   "raw": 171,
+   "kept": 3,
+   "found": 3,
+   "new": 0,
+   "final": 0
   },
-  "Newsletters": {
+  "Study Hall": {
    "kept": 0,
-   "note": "Gmail error: LOGIN command error: BAD [b'Failed to parse your command d75a77b69052e-560880d9062mb1122971981cf']"
+   "note": "2 new email(s), full text sent to Claude"
+  },
+  "LinkedIn": {
+   "kept": 36,
+   "note": "11 new email(s), 36 relevant job(s) out of 52 in the alerts",
+   "found": 36,
+   "new": 18,
+   "final": 0
   }
  },
- "newsletters": [],
+ "newsletters": [
+  {
+   "source": "Study Hall",
+   "subject": "Media Digest: 2026's Biggest Media Stories",
+   "id": "<sM9SpuexQnKipzJLzy0G5Q@geopod-ismtpd-91>",
+   "date": "Mon, 21 Dec 2026 19:30:29 +0000 (UTC)",
+   "body": "Media Digest: 2026's Biggest Media Stories\nAn interview with Natalie Korach\nDecember 21, 2026\nMedia Digest: 2026's Biggest Media Stories\nAn interview with Natalie Korach\nClassified Ads\nVideo is increasingly becoming the place to get as many eyeballs as possible for your reporting. But as a journalist, it can be difficult to manage editing, uploading, and monitoring your content.\nbeehiiv\nis making it easier than ever. With beehiiv\u2019s podcast video feature, you don\u2019t have to upload your content on separate platforms. Just upload it on beehiiv and your video will appear across Apple Podcasts, Spotify, and YouTube. If you also want an audio version of your podcast (media in 2026, am I right?), beehiiv takes care of that too by automatically posting the audio on all platforms. You can monitor all of your data all in one place.\nSign up for free\n, or use code STUDYHALL30 for 30% off free months.\nStudy Hall Wrapped!\nIt's that time of year again! We\u2019re compiling the annual roundup of our members' work. Please send us one article (or podcast, documentary, or book-length project), you're particularly proud of this year for Study Hall Wrapped.\nPlease send along 3 - 4 sentences about the work and any links you'd like for us to include. Email daniel@studyhall.xyz with the subject line \"Study Hall Wrapped Submission.\n\" We look forward to sharing your work!\nDeadline: End of day!\nBari Weiss, Billionaires, and Press Freedom: An Interview with Natalie Korach\nOn this podcast\nepisode\n, Natalie Korach, a media correspondent for\nStatus\n, discussed the year\u2019s biggest media stories. She talked about the implication of Bari Weiss\u2019 reign at\nCBS News\nand how outlets like\nThe Washington Post\nare trying to stage a comeback. Listen on\nApple Podcasts\nand watch on\nYouTube\n.\nBari Weiss & Billionaire Control of Media ft. Natalie Korach\nBonus Episode: Journalism and Mental Health\nOn the latest\nepisode\n, Bruce Shapiro, executive director of the Global Center for Journalism and Trauma, and Irene Caselli, a 2026 Nieman Fellow who leads the Center\u2019s Early Childhood Journalism Initiative, discussed how newsrooms and journalists can prioritize mental health.\nICYMI:\nJeet Heer on progressive media after the Blue Tsunami\nJasper Nathaniel on reporting in the occupied West Bank\nJohn Paul Brammer on advice columns and Substack essays\nEve Sneider on how Janet Malcolm foreshadowed\nYou Can See Everything\nRecommended Reading:\n\u201cThe Last Picture Show: Letterboxd at the End of Film Criticism,\u201d Sam Bodrojan,\nThe Drift\n\u201cBreaking the News,\u201d Tyler McBrien,\nThe Baffler\nSubscribe to our\nYouTube\n!",
+   "digest_date": "2026-12-23"
+  },
+  {
+   "source": "Study Hall",
+   "subject": "Opps of the Week: Semafor, Vox, Observer",
+   "id": "<zxaUkLQST0iS7Ejw7FH8_A@geopod-ismtpd-95>",
+   "date": "Tue, 22 Dec 2026 21:05:35 +0000 (UTC)",
+   "body": "Opps of the Week: Semafor, Vox, Observer\nWrite about Brooklyn for $300 - $600 a piece\nDecember 22, 2026\nOpps of the Week: Semafor, Vox, Observer\nWrite about Brooklyn for $300 - $600 a piece\nClassified Ads\nVideo is increasingly becoming the place to get as many eyeballs as possible for your reporting. But as a journalist, it can be difficult to manage editing, uploading, and monitoring your content.\nbeehiiv\nis making it easier than ever. With beehiiv\u2019s podcast video feature, you don\u2019t have to upload your content on separate platforms. Just upload it on beehiiv and your video will appear across Apple Podcasts, Spotify, and YouTube. If you also want an audio version of your podcast (media in 2026, am I right?), beehiiv takes care of that too by automatically posting the audio on all platforms. You can monitor all of your data all in one place.\nSign up for free\n, or use code STUDYHALL30 for 30% off free months.\nBari Weiss, Billionaires, and Press Freedom: An Interview with Natalie Korach\nOn this podcast\nepisode\n, Natalie Korach, a media correspondent for\nStatus\n, discussed the year\u2019s biggest media stories. She talked about the implication of Bari Weiss\u2019 reign at\nCBS News\nand how outlets like\nThe Washington Post\nare trying to stage a comeback. Listen on\nApple Podcasts\nand watch on\nYouTube\n.\nBari Weiss & Billionaire Control of Media ft. Natalie Korach\nNews Opps\nObserver\n$250 to $400 per article\nHiring a freelance reporter based in the US\nObserver is hiring a freelance reporter based in the US to cover social media and streaming companies. They will \u201cbe fascinated by not only the latest developments but also the executives, entrepreneurs and investors behind them.\u201d Candidates should have at least two years of experience in busine...\nDetails and pitch contact here\nSask Dispatch\n$100 for profiles, short essays, and reviews\nPitches of \"short essays, profiles, and reviews\" on \"grassroots activism, environmental ac...\nSask Dispatch is always calling for pitches of \u201cshort essays, profiles, and reviews\u201d on \u201cgrassroots activism, environmental activism, rural stories, Indigenous rights, arts and culture, economic justice, ecology, gender equity, harm reduction, and more.\u201d \u201cWe welcome pitches from unpublishe...\nDetails and pitch contact here\nThis is just a sample of this week's new opportunities. There are more News listings on the\nopps finder\n.\nArts and Culture Opps\nFansplaining\n$300/piece\nCalling for pitches of \"features, criticism, and personal essays on fandom and fan culture...\nFansplaining is calling for pitches of \u201cfeatures, criticism, and personal essays on fandom and fan culture.\u201d They are \u201cespecially interested in global perspectives and marginalized demographics, and want to encourage early career writers to reach out as well\u2014while our editorial standards are...\nDetails and pitch contact here\nThis is just a sample of this week's new opportunities. There are more Arts and culture listings on the\nopps finder\n.\nCreative Opps\nBrooklyn Eagle Magazine\n$300-$600/piece\nCalling for pitches and submissions for Issue 2 with an emphasis on original, timely work ...\nBrooklyn Eagle Magazine is calling for pitches and submissions for Issue 2, with an emphasis on original, timely work connected to Brooklyn. They welcome reported features, short reported pieces, opinion essays, cultural reporting and criticism, personal essays, humor, interviews, poetry, comics, il...\nDetails and pitch contact here\nThis is just a sample of this week's new opportunities. There are more Creative listings on the\nopps finder\n.\nDeadline Approaching\nNexstar Media Group\n$50.10/hour\nHiring a PT JIB and Handheld Camera Operator based in Los Angeles, CA\nNexstar Media Group is hiring a PT JIB and Handheld Camera Operator based in Los Angeles, CA to operate and maintain JIB and handheld cameras for live and taped programming. They will collaborate with news and engineering teams, follow directorial directions, and troubleshoot technical issues. Candi...\nDetails and pitch contact here\nTEGNA\n$36-$41/hour\nHiring a Multiskilled Journalist based in Denver, CO\nTEGNA is hiring a Multiskilled Journalist based in Denver, CO to pitch and produce daily content for broadcast and digital platforms. They will cover news, develop local sources, and shoot, write, and edit video. Candidates should have three to five years of local newsgathering experience and the ab...\nDetails and pitch contact here\nTelemundo\n$90,000-$100,000\nHiring a Reporter/Producer based in Los Angeles,CA for Al Rojo Vivo\nTelemundo is hiring a Reporter/Producer based in Los Angeles, CA for Al Rojo Vivo to generate story ideas, cultivate sources, and produce and present segments. They will pitch story ideas, research and verify information, and write and edit news and feature stories for broadcast and digital platform...\nDetails and pitch contact here\nSemafor\n$1,700/week\nHiring an Audience Booker based in NYC or DC on a contract basis\nSemafor is hiring an Audience Booker based in NYC or DC on a contract basis to lead audience curation and recruitment for invitation-only executive roundtables. They will develop targeted lists of senior executives, manage the booking process from outreach to confirmation, and track and analyze book...\nDetails and pitch contact here\nBusiness Insider\n$95,000-$100,000\nHiring a Programmer, Streaming & Video Operations based in NYC\nBusiness Insider is hiring a Programmer, Streaming & Video Operations based in NYC to lead editorial curation and performance optimization of the company\u2019s video content across FAST channels and O&O streaming apps. They will manage programming strategy, schedule optimization, and content d...\nDetails and pitch contact here\nKARE 11\n$40-$43/hour\nHiring a Reporter/MSJ based in Minneapolis, MN\nKARE 11 is hiring a Reporter/MSJ based in Minneapolis, MN to generate unique story ideas and report live from the field. They will cultivate sources, write and edit stories for on-air, and write daily for digital platforms. Candidates should have three years of experience as a multimedia journalist...\nDetails and pitch contact here\nWAVY-TV 10 / WVBT FOX 43\n$120,000-$130,000\nHiring an Evening News Anchor based in Virginia Beach, Norfolk, or Portsmouth, VA\nWAVY-TV 10 / WVBT FOX 43 is hiring an Evening News Anchor based in Virginia Beach, Norfolk, or Portsmouth, VA to anchor newscasts, break news stories, and produce long-form content. They will field anchor, report, and enterprising story ideas, with a strong emphasis on digital-first thinking and adl...\nDetails and pitch contact here\nVox Media\n$150,000-$250,000\nHiring a Head of Podcast Growth and Operations based in NYC\nVox Media is hiring a Head of Podcast Growth & Operations based in NYC to own the growth, business performance, and operations for three distinct groups of shows and talent in its portfolio: business, tech, and leadership; news, politics, and current affairs; and lifestyle, culture, and sports...\nDetails and pitch contact here\nDow Jones\n$100,000-$130,000\nHiring a Price Reporter based in Houston, TX\nDow Jones is hiring a Price Reporter based in Houston, TX to manage the benchmarked U.S. West Coast Refined Spot Markets team. They will develop daily price assessments, manage industry stakeholder relationships, and write market commentary. Candidates should have seven years of experience in energy...\nDetails and pitch contact here\nThomson Reuters\n$171,000\nHiring a Research Manager for its Frontier LLM\nThomson Reuters is hiring a Research Manager for its Frontier LLM in Eagan, MN to grow and lead the research team responsible for training and evaluation of the Thomson model. They will set the hiring bar, run performance and growth conversations, and own R&D of the Thomson model. Candidates sho...\nDetails and pitch contact here",
+   "digest_date": "2026-12-23"
+  }
+ ],
  "jobs": [
   {
    "title": "Health Justice Policy Analyst National Partnership For Women Families",
