@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T07:43:02+00:00",
+ "generated": "2026-12-23T07:48:00+00:00",
  "digest_date": "2026-12-23",
  "count": 25,
  "alerts": [],
@@ -16,11 +16,12 @@
   },
   "IRE": {
    "http": "200",
-   "raw": 0,
-   "kept": 0,
-   "method": "none",
-   "note": "page loaded but no listings found by any method",
-   "page": "272939 chars, 60 links, 'Jobs - Investigative Reporters and Editors'; loads from: https://growthzonecms.com/?dm=96e647faf2ad489aad98270ef5df97c5&action=load&blogid=2420&siteid=1&t=571458606&back=https%3A%2F%2Fwww.ire.org%2, https://console.membersuite.com/webwidgets/search.js, https://www.ire.org/jobs/, https://www.ire.org/jobs/#breadcrumb, https://www.ire.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.ire.org%2Fjobs%2F, https://www.ire.org/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.ire.org%2Fjobs%2F&#038;format=xml, https://ire.users.membersuite.com/events/, https://ire.users.membersuite.com/events/browse, https://ire.users.membersuite.com/auth/portal-login, https://ire.users.membersuite.com/community/career-center/job-posting, https://ire-assets.s3.us-west-1.amazonaws.com/widgets/ire-approved-job-postings.json"
+   "raw": 20,
+   "kept": 4,
+   "method": "data file",
+   "found": 4,
+   "new": 3,
+   "final": 0
   },
   "MediaBistro": {
    "http": "200",
@@ -36,7 +37,7 @@
    "raw": 0,
    "kept": 0,
    "method": "none",
-   "note": "blocked or rate limited",
+   "note": "the site refuses requests from GitHub's servers",
    "page": ""
   },
   "SPJ": {
@@ -45,7 +46,7 @@
    "method": "selectors",
    "kept": 10,
    "found": 10,
-   "new": 10,
+   "new": 4,
    "final": 0
   },
   "PRSA": {
@@ -85,11 +86,11 @@
    "final": 0
   },
   "ONA Career Center": {
-   "http": "202",
+   "http": "403",
    "raw": 0,
    "kept": 0,
    "method": "none",
-   "note": "http 202",
+   "note": "the site refuses requests from GitHub's servers",
    "page": ""
   },
   "Employer feeds": {
@@ -116,14 +117,17 @@
    "new": 0,
    "final": 0
   },
+  "Gmail": {
+   "note": "logged in on try 1"
+  },
   "Study Hall": {
    "kept": 0,
-   "note": "2 new email(s), full text sent to Claude"
+   "note": "no new email (4 already read in an earlier run)"
   },
   "LinkedIn": {
-   "kept": 36,
-   "note": "11 new email(s), 36 relevant job(s) out of 52 in the alerts",
-   "found": 36,
+   "kept": 0,
+   "note": "no new email (24 already read in an earlier run)",
+   "found": 0,
    "new": 18,
    "final": 0
   }
