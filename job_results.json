@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T00:28:52+00:00",
+ "generated": "2026-12-24T10:58:17+00:00",
  "digest_date": "2026-12-24",
  "count": 25,
  "alerts": [],
@@ -11,20 +11,17 @@
    "method": "selectors",
    "kept": 6,
    "found": 6,
-   "new": 2,
-   "final": 0,
-   "dropped": {
-    "outside target areas": 2
-   }
+   "new": 0,
+   "final": 0
   },
   "IRE": {
    "http": "200",
-   "raw": 20,
-   "kept": 4,
+   "raw": 17,
+   "kept": 3,
    "method": "data file",
-   "found": 4,
-   "new": 3,
-   "final": 3
+   "found": 3,
+   "new": 0,
+   "final": 0
   },
   "MediaBistro": {
    "http": "200",
@@ -32,8 +29,8 @@
    "method": "anchor-scan",
    "kept": 13,
    "found": 13,
-   "new": 5,
-   "final": 3
+   "new": 2,
+   "final": 0
   },
   "Media Job Board": {
    "http": "403",
@@ -47,17 +44,17 @@
    "http": "200",
    "raw": 54,
    "method": "selectors",
-   "kept": 10,
-   "found": 10,
+   "kept": 8,
+   "found": 8,
    "new": 5,
-   "final": 3
+   "final": 0
   },
   "PRSA": {
    "http": "200",
-   "raw": 52,
+   "raw": 51,
    "method": "selectors",
-   "kept": 2,
-   "found": 2,
+   "kept": 1,
+   "found": 1,
    "new": 0,
    "final": 0
   },
@@ -81,11 +78,11 @@
   },
   "MD State Jobs": {
    "http": "200",
-   "raw": 603,
+   "raw": 583,
    "method": "anchor-scan",
-   "kept": 1,
-   "found": 1,
-   "new": 0,
+   "kept": 2,
+   "found": 2,
+   "new": 1,
    "final": 0
   },
   "ONA Career Center": {
@@ -101,20 +98,21 @@
    "kept": 57,
    "note": "51 of 51 company feeds read",
    "found": 57,
-   "new": 42,
-   "final": 6
+   "new": 36,
+   "final": 0
   },
   "Adzuna": {
-   "raw": 867,
-   "kept": 83,
-   "miami_read": 212,
-   "miami_kept": 7,
-   "found": 83,
-   "new": 48,
-   "final": 5
+   "http": 503,
+   "raw": 650,
+   "kept": 67,
+   "miami_read": 151,
+   "miami_kept": 8,
+   "found": 67,
+   "new": 55,
+   "final": 0
   },
   "USAJobs": {
-   "raw": 172,
+   "raw": 171,
    "kept": 3,
    "found": 3,
    "new": 0,
@@ -128,11 +126,11 @@
    "note": "no new email (3 already read in an earlier run)"
   },
   "LinkedIn": {
-   "kept": 11,
-   "note": "3 new email(s), 11 relevant job(s) out of 18 in the alerts",
-   "found": 11,
-   "new": 24,
-   "final": 5
+   "kept": 0,
+   "note": "no new email (24 already read in an earlier run)",
+   "found": 0,
+   "new": 18,
+   "final": 0
   }
  },
  "newsletters": [
