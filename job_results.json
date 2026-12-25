@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T00:21:13+00:00",
+ "generated": "2026-12-25T11:09:25+00:00",
  "digest_date": "2026-12-25",
  "count": 22,
  "alerts": [],
@@ -16,7 +16,7 @@
   },
   "IRE": {
    "http": "200",
-   "raw": 17,
+   "raw": 16,
    "kept": 3,
    "method": "data file",
    "found": 3,
@@ -47,17 +47,17 @@
    "http": "200",
    "raw": 54,
    "method": "selectors",
-   "kept": 7,
-   "found": 7,
+   "kept": 9,
+   "found": 9,
    "new": 4,
-   "final": 3
+   "final": 0
   },
   "PRSA": {
    "http": "200",
-   "raw": 51,
+   "raw": 50,
    "method": "selectors",
-   "kept": 2,
-   "found": 2,
+   "kept": 1,
+   "found": 1,
    "new": 0,
    "final": 0
   },
@@ -81,15 +81,15 @@
   },
   "MD State Jobs": {
    "http": "200",
-   "raw": 583,
+   "raw": 565,
    "method": "anchor-scan",
    "kept": 2,
    "found": 2,
-   "new": 1,
-   "final": 1
+   "new": 0,
+   "final": 0
   },
   "ONA Career Center": {
-   "http": "202",
+   "http": "403",
    "raw": 0,
    "kept": 0,
    "method": "none",
@@ -101,22 +101,22 @@
    "kept": 57,
    "note": "51 of 51 company feeds read",
    "found": 57,
-   "new": 36,
-   "final": 8
+   "new": 28,
+   "final": 0
   },
   "Adzuna": {
-   "raw": 863,
-   "kept": 87,
-   "miami_read": 222,
-   "miami_kept": 6,
-   "found": 87,
-   "new": 63,
-   "final": 5
+   "raw": 894,
+   "kept": 86,
+   "miami_read": 230,
+   "miami_kept": 9,
+   "found": 86,
+   "new": 65,
+   "final": 0
   },
   "USAJobs": {
-   "raw": 171,
-   "kept": 3,
-   "found": 3,
+   "raw": 170,
+   "kept": 2,
+   "found": 2,
    "new": 0,
    "final": 0
   },
@@ -125,14 +125,14 @@
   },
   "Study Hall": {
    "kept": 0,
-   "note": "1 new email(s), full text sent to Claude"
+   "note": "no new email (4 already read in an earlier run)"
   },
   "LinkedIn": {
-   "kept": 11,
-   "note": "3 new email(s), 11 relevant job(s) out of 18 in the alerts",
-   "found": 11,
-   "new": 22,
-   "final": 5
+   "kept": 0,
+   "note": "no new email (24 already read in an earlier run)",
+   "found": 0,
+   "new": 17,
+   "final": 0
   }
  },
  "newsletters": [
