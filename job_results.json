@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-24T10:58:17+00:00",
- "digest_date": "2026-12-24",
- "count": 25,
+ "generated": "2026-12-25T00:21:13+00:00",
+ "digest_date": "2026-12-25",
+ "count": 22,
  "alerts": [],
  "waiting_in_queue": 80,
  "diagnostics": {
   "JournalismJobs": {
    "http": "200",
-   "raw": 33,
+   "raw": 36,
    "method": "selectors",
    "kept": 6,
    "found": 6,
@@ -29,8 +29,11 @@
    "method": "anchor-scan",
    "kept": 13,
    "found": 13,
-   "new": 2,
-   "final": 0
+   "new": 1,
+   "final": 0,
+   "dropped": {
+    "outside target areas": 1
+   }
   },
   "Media Job Board": {
    "http": "403",
@@ -44,17 +47,17 @@
    "http": "200",
    "raw": 54,
    "method": "selectors",
-   "kept": 8,
-   "found": 8,
-   "new": 5,
-   "final": 0
+   "kept": 7,
+   "found": 7,
+   "new": 4,
+   "final": 3
   },
   "PRSA": {
    "http": "200",
    "raw": 51,
    "method": "selectors",
-   "kept": 1,
-   "found": 1,
+   "kept": 2,
+   "found": 2,
    "new": 0,
    "final": 0
   },
@@ -69,7 +72,7 @@
   },
   "Idealist": {
    "http": "200",
-   "raw": 125,
+   "raw": 124,
    "method": "sitemap",
    "kept": 2,
    "found": 2,
@@ -83,10 +86,10 @@
    "kept": 2,
    "found": 2,
    "new": 1,
-   "final": 0
+   "final": 1
   },
   "ONA Career Center": {
-   "http": "403",
+   "http": "202",
    "raw": 0,
    "kept": 0,
    "method": "none",
@@ -94,22 +97,21 @@
    "page": ""
   },
   "Employer feeds": {
-   "raw": 1323,
+   "raw": 1322,
    "kept": 57,
    "note": "51 of 51 company feeds read",
    "found": 57,
    "new": 36,
-   "final": 0
+   "final": 8
   },
   "Adzuna": {
-   "http": 503,
-   "raw": 650,
-   "kept": 67,
-   "miami_read": 151,
-   "miami_kept": 8,
-   "found": 67,
-   "new": 55,
-   "final": 0
+   "raw": 863,
+   "kept": 87,
+   "miami_read": 222,
+   "miami_kept": 6,
+   "found": 87,
+   "new": 63,
+   "final": 5
   },
   "USAJobs": {
    "raw": 171,
@@ -123,310 +125,27 @@
   },
   "Study Hall": {
    "kept": 0,
-   "note": "no new email (3 already read in an earlier run)"
+   "note": "1 new email(s), full text sent to Claude"
   },
   "LinkedIn": {
-   "kept": 0,
-   "note": "no new email (24 already read in an earlier run)",
-   "found": 0,
-   "new": 18,
-   "final": 0
+   "kept": 11,
+   "note": "3 new email(s), 11 relevant job(s) out of 18 in the alerts",
+   "found": 11,
+   "new": 22,
+   "final": 5
   }
  },
  "newsletters": [
   {
    "source": "Study Hall",
-   "subject": "Media Digest: 2026's Biggest Media Stories",
-   "id": "<sM9SpuexQnKipzJLzy0G5Q@geopod-ismtpd-91>",
-   "date": "Mon, 21 Dec 2026 19:30:29 +0000 (UTC)",
-   "body": "Media Digest: 2026's Biggest Media Stories\nAn interview with Natalie Korach\nDecember 21, 2026\nMedia Digest: 2026's Biggest Media Stories\nAn interview with Natalie Korach\nClassified Ads\nVideo is increasingly becoming the place to get as many eyeballs as possible for your reporting. But as a journalist, it can be difficult to manage editing, uploading, and monitoring your content.\nbeehiiv\nis making it easier than ever. With beehiiv\u2019s podcast video feature, you don\u2019t have to upload your content on separate platforms. Just upload it on beehiiv and your video will appear across Apple Podcasts, Spotify, and YouTube. If you also want an audio version of your podcast (media in 2026, am I right?), beehiiv takes care of that too by automatically posting the audio on all platforms. You can monitor all of your data all in one place.\nSign up for free\n, or use code STUDYHALL30 for 30% off free months.\nStudy Hall Wrapped!\nIt's that time of year again! We\u2019re compiling the annual roundup of our members' work. Please send us one article (or podcast, documentary, or book-length project), you're particularly proud of this year for Study Hall Wrapped.\nPlease send along 3 - 4 sentences about the work and any links you'd like for us to include. Email daniel@studyhall.xyz with the subject line \"Study Hall Wrapped Submission.\n\" We look forward to sharing your work!\nDeadline: End of day!\nBari Weiss, Billionaires, and Press Freedom: An Interview with Natalie Korach\nOn this podcast\nepisode\n, Natalie Korach, a media correspondent for\nStatus\n, discussed the year\u2019s biggest media stories. She talked about the implication of Bari Weiss\u2019 reign at\nCBS News\nand how outlets like\nThe Washington Post\nare trying to stage a comeback. Listen on\nApple Podcasts\nand watch on\nYouTube\n.\nBari Weiss & Billionaire Control of Media ft. Natalie Korach\nBonus Episode: Journalism and Mental Health\nOn the latest\nepisode\n, Bruce Shapiro, executive director of the Global Center for Journalism and Trauma, and Irene Caselli, a 2026 Nieman Fellow who leads the Center\u2019s Early Childhood Journalism Initiative, discussed how newsrooms and journalists can prioritize mental health.\nICYMI:\nJeet Heer on progressive media after the Blue Tsunami\nJasper Nathaniel on reporting in the occupied West Bank\nJohn Paul Brammer on advice columns and Substack essays\nEve Sneider on how Janet Malcolm foreshadowed\nYou Can See Everything\nRecommended Reading:\n\u201cThe Last Picture Show: Letterboxd at the End of Film Criticism,\u201d Sam Bodrojan,\nThe Drift\n\u201cBreaking the News,\u201d Tyler McBrien,\nThe Baffler\nSubscribe to our\nYouTube\n!",
-   "digest_date": "2026-12-23"
-  },
-  {
-   "source": "Study Hall",
-   "subject": "Opps of the Week: Semafor, Vox, Observer",
-   "id": "<zxaUkLQST0iS7Ejw7FH8_A@geopod-ismtpd-95>",
-   "date": "Tue, 22 Dec 2026 21:05:35 +0000 (UTC)",
-   "body": "Opps of the Week: Semafor, Vox, Observer\nWrite about Brooklyn for $300 - $600 a piece\nDecember 22, 2026\nOpps of the Week: Semafor, Vox, Observer\nWrite about Brooklyn for $300 - $600 a piece\nClassified Ads\nVideo is increasingly becoming the place to get as many eyeballs as possible for your reporting. But as a journalist, it can be difficult to manage editing, uploading, and monitoring your content.\nbeehiiv\nis making it easier than ever. With beehiiv\u2019s podcast video feature, you don\u2019t have to upload your content on separate platforms. Just upload it on beehiiv and your video will appear across Apple Podcasts, Spotify, and YouTube. If you also want an audio version of your podcast (media in 2026, am I right?), beehiiv takes care of that too by automatically posting the audio on all platforms. You can monitor all of your data all in one place.\nSign up for free\n, or use code STUDYHALL30 for 30% off free months.\nBari Weiss, Billionaires, and Press Freedom: An Interview with Natalie Korach\nOn this podcast\nepisode\n, Natalie Korach, a media correspondent for\nStatus\n, discussed the year\u2019s biggest media stories. She talked about the implication of Bari Weiss\u2019 reign at\nCBS News\nand how outlets like\nThe Washington Post\nare trying to stage a comeback. Listen on\nApple Podcasts\nand watch on\nYouTube\n.\nBari Weiss & Billionaire Control of Media ft. Natalie Korach\nNews Opps\nObserver\n$250 to $400 per article\nHiring a freelance reporter based in the US\nObserver is hiring a freelance reporter based in the US to cover social media and streaming companies. They will \u201cbe fascinated by not only the latest developments but also the executives, entrepreneurs and investors behind them.\u201d Candidates should have at least two years of experience in busine...\nDetails and pitch contact here\nSask Dispatch\n$100 for profiles, short essays, and reviews\nPitches of \"short essays, profiles, and reviews\" on \"grassroots activism, environmental ac...\nSask Dispatch is always calling for pitches of \u201cshort essays, profiles, and reviews\u201d on \u201cgrassroots activism, environmental activism, rural stories, Indigenous rights, arts and culture, economic justice, ecology, gender equity, harm reduction, and more.\u201d \u201cWe welcome pitches from unpublishe...\nDetails and pitch contact here\nThis is just a sample of this week's new opportunities. There are more News listings on the\nopps finder\n.\nArts and Culture Opps\nFansplaining\n$300/piece\nCalling for pitches of \"features, criticism, and personal essays on fandom and fan culture...\nFansplaining is calling for pitches of \u201cfeatures, criticism, and personal essays on fandom and fan culture.\u201d They are \u201cespecially interested in global perspectives and marginalized demographics, and want to encourage early career writers to reach out as well\u2014while our editorial standards are...\nDetails and pitch contact here\nThis is just a sample of this week's new opportunities. There are more Arts and culture listings on the\nopps finder\n.\nCreative Opps\nBrooklyn Eagle Magazine\n$300-$600/piece\nCalling for pitches and submissions for Issue 2 with an emphasis on original, timely work ...\nBrooklyn Eagle Magazine is calling for pitches and submissions for Issue 2, with an emphasis on original, timely work connected to Brooklyn. They welcome reported features, short reported pieces, opinion essays, cultural reporting and criticism, personal essays, humor, interviews, poetry, comics, il...\nDetails and pitch contact here\nThis is just a sample of this week's new opportunities. There are more Creative listings on the\nopps finder\n.\nDeadline Approaching\nNexstar Media Group\n$50.10/hour\nHiring a PT JIB and Handheld Camera Operator based in Los Angeles, CA\nNexstar Media Group is hiring a PT JIB and Handheld Camera Operator based in Los Angeles, CA to operate and maintain JIB and handheld cameras for live and taped programming. They will collaborate with news and engineering teams, follow directorial directions, and troubleshoot technical issues. Candi...\nDetails and pitch contact here\nTEGNA\n$36-$41/hour\nHiring a Multiskilled Journalist based in Denver, CO\nTEGNA is hiring a Multiskilled Journalist based in Denver, CO to pitch and produce daily content for broadcast and digital platforms. They will cover news, develop local sources, and shoot, write, and edit video. Candidates should have three to five years of local newsgathering experience and the ab...\nDetails and pitch contact here\nTelemundo\n$90,000-$100,000\nHiring a Reporter/Producer based in Los Angeles,CA for Al Rojo Vivo\nTelemundo is hiring a Reporter/Producer based in Los Angeles, CA for Al Rojo Vivo to generate story ideas, cultivate sources, and produce and present segments. They will pitch story ideas, research and verify information, and write and edit news and feature stories for broadcast and digital platform...\nDetails and pitch contact here\nSemafor\n$1,700/week\nHiring an Audience Booker based in NYC or DC on a contract basis\nSemafor is hiring an Audience Booker based in NYC or DC on a contract basis to lead audience curation and recruitment for invitation-only executive roundtables. They will develop targeted lists of senior executives, manage the booking process from outreach to confirmation, and track and analyze book...\nDetails and pitch contact here\nBusiness Insider\n$95,000-$100,000\nHiring a Programmer, Streaming & Video Operations based in NYC\nBusiness Insider is hiring a Programmer, Streaming & Video Operations based in NYC to lead editorial curation and performance optimization of the company\u2019s video content across FAST channels and O&O streaming apps. They will manage programming strategy, schedule optimization, and content d...\nDetails and pitch contact here\nKARE 11\n$40-$43/hour\nHiring a Reporter/MSJ based in Minneapolis, MN\nKARE 11 is hiring a Reporter/MSJ based in Minneapolis, MN to generate unique story ideas and report live from the field. They will cultivate sources, write and edit stories for on-air, and write daily for digital platforms. Candidates should have three years of experience as a multimedia journalist...\nDetails and pitch contact here\nWAVY-TV 10 / WVBT FOX 43\n$120,000-$130,000\nHiring an Evening News Anchor based in Virginia Beach, Norfolk, or Portsmouth, VA\nWAVY-TV 10 / WVBT FOX 43 is hiring an Evening News Anchor based in Virginia Beach, Norfolk, or Portsmouth, VA to anchor newscasts, break news stories, and produce long-form content. They will field anchor, report, and enterprising story ideas, with a strong emphasis on digital-first thinking and adl...\nDetails and pitch contact here\nVox Media\n$150,000-$250,000\nHiring a Head of Podcast Growth and Operations based in NYC\nVox Media is hiring a Head of Podcast Growth & Operations based in NYC to own the growth, business performance, and operations for three distinct groups of shows and talent in its portfolio: business, tech, and leadership; news, politics, and current affairs; and lifestyle, culture, and sports...\nDetails and pitch contact here\nDow Jones\n$100,000-$130,000\nHiring a Price Reporter based in Houston, TX\nDow Jones is hiring a Price Reporter based in Houston, TX to manage the benchmarked U.S. West Coast Refined Spot Markets team. They will develop daily price assessments, manage industry stakeholder relationships, and write market commentary. Candidates should have seven years of experience in energy...\nDetails and pitch contact here\nThomson Reuters\n$171,000\nHiring a Research Manager for its Frontier LLM\nThomson Reuters is hiring a Research Manager for its Frontier LLM in Eagan, MN to grow and lead the research team responsible for training and evaluation of the Thomson model. They will set the hiring bar, run performance and growth conversations, and own R&D of the Thomson model. Candidates sho...\nDetails and pitch contact here",
-   "digest_date": "2026-12-23"
+   "subject": "Media Opps: Hypebeast, Prison Journalism Project, Transformer",
+   "id": "<BYhrm6HkQwe4MIobLnGZ0g@geopod-ismtpd-101>",
+   "date": "Thu, 24 Dec 2026 17:03:27 +0000 (UTC)",
+   "body": "Media Opps: Hypebeast, Prison Journalism Project, Transformer\nA reporter role with a salary range of $120,000 to $170,000\nDecember 24, 2026\nMedia Opps: Hypebeast, Prison Journalism Project, Transformer\nA reporter role with a salary range of $120,000 to $170,000\nThe listings are now posted throughout the week on our\nOpportunity Finder\n.\nIf you have any technical questions or want to submit an opportunity m, please email \u2018\nsupport AT studyhall DOT xyz\nwith \u201cOpps:\u201d in the subject line.\nPlease note:\nAnything marked as \u201c\nNEW\n\u201d is from the past seven days and is included alongside newly added opps (but more than one week old). Finally, old opps from previous issues with upcoming deadlines are listed at the end of the newsletter.\nOTHER RESOURCES\n\u25b6 Add to the Rate-Sharing Database\nThe\nFreelance Solidarity Project\nmaintains an ongoing\nRate Sharing Database\nto build a clearer picture of freelance pay\u2014and, ultimately, change how we are paid. Add your rates, and help build a more equitable future for freelancers in the industry.\nICYMI: AI and Journalism Panel\nAI and Journalism Webinar Panel ft. Taylor Lorenz, Brian Merchant, and Alexandra Marvar\nCALLS FOR PITCHES\nPlease note:\nWe are not endorsing every publication or company listed here. Engaging with a publication or company is entirely up to the reader. We currently sort each section from the most to least recently posted.\nFinal note:\nBefore pitching,\nalways\ncheck the links to confirm the opportunities are still available.\nTIME-SENSITIVE PITCH CALLS\nNEW:\n-Brooklyn Eagle Magazine is\ncalling for pitches\nand submissions for Issue 2, with an emphasis on original, timely work connected to Brooklyn. They welcome reported features, short reported pieces, opinion essays, cultural reporting and criticism, personal essays, humor, interviews, poetry, comics, illustrations, photography, and other creative work. Reported features should be 3,000\u20136,000 words; personal essays for the \u201cSacred\u201d theme should be 700\u20131,200 words. Rates are up to $600 for reported features, up to $300 for Sightlines, 300\u2013500 for cultural reporting and criticism, and up to $200 for humor. Email pitches or completed work to\nmag@brooklyneagle.com\nby December 27\nwith the subject line \u201c[First name/Last name] Issue 2 Submission,\u201d a two-to-three-sentence bio, and at least two writing samples. Reported features should be submitted as pitches rather than drafts. See our\nOpps Finder listing\nfor more info.\n(Dec 21)\n-Short Story, Long is\naccepting submissions\nof short stories 2k-8k words long (with the 3,000-5,500 range being preferred). Every published story will be paired with original art, and both writer and artist are each paid $150. Submit through their\nSubmittable page\nthrough the end of 2026. See our\nOpps Finder listing\nfor more info.\n(Dec 17)\n-Sask Dispatch is always\ncalling for pitches\nof \u201cshort essays, profiles, and reviews\u201d on \u201cgrassroots activism, environmental activism, rural stories, Indigenous rights, arts and culture, economic justice, ecology, gender equity, harm reduction, and more.\u201d \u201cWe welcome pitches from unpublished writers, seasoned freelancers, front-line activists, and anyone with a compelling story.\u201d The rate is $100 for profiles, short essays, and reviews (less than 1,000 words). Send pitches to\namielle@briarpatchmagazine.com\nby December 30. See our\nOpps Finder listing\nfor more info.\n(Dec 17)\n-Limit Break Comics is\ncalling for pitches\nof crime noir comics featuring Greek mythology for its upcoming anthology,\nReturn to Shadow\n. The book will feature 24 four-page comics, with each story incorporating an element of Greek myth and a crime noir twist. The editors are seeking 20th-century settings for retellings of Greek myths, and all stories must be completed in full color. The rate is \u20ac100 per page, payable via PayPal to one specified address. Submit pitches through the\npitch form\nby January 30\n. See our\nOpps Finder listing\nfor more info.\n(Dec 14)\n-Floodlight is\ncalling for pitches\nfor 1,000 to 2,000-word investigations into the plastics industry. Contributors will pursue clear accountability angles examining plastic pollution, public health effects, industry lobbying, disinformation, and greenwashing, with priority given to stories highlighting environmental injustices affecting vulnerable communities. The publication is seeking freelance journalists with relevant writing samples to deliver thoroughly fact-checked stories\nslated for January publication\n. Pay is $2 per word. See our\nOpps Finder listing\nfor more info.\n(Nov 25)\nEVERGREEN PITCH CALLS\n-Fansplaining is\ncalling for pitches\nof \u201cfeatures, criticism, and personal essays on fandom and fan culture.\u201d They are \u201cespecially interested in global perspectives and marginalized demographics, and want to encourage early career writers to reach out as well\u2014while our editorial standards are rigorous, we are excited to work with new voices.\u201d The rate is $300 per piece. Send pitches through their\npitch form\n. See our\nOpps Finder listing\nfor more info.\n(Dec 17)\n-Playboy is always\ncalling for pitches\nof \u201csharp voices and original ideas that push against convention.\u201d They publish \u201ca mix of fiction, non-fiction, and poetry, with a particular focus on work that challenges the status quo and pushes the boundaries of traditional storytelling.\u201d The rates range from $250 to $1,000. Send pitches through their\npitch form\n. See our\nOpps Finder listing\nfor more info.\n(Dec 14)\n-Mothership is always\nlooking for pitches\nof \u201carticles in a wide variety of story formats\u201d on the intersection of games and identity, specifically as it pertains to gender, sexuality, and the bodies we inhabit in reality and in games. They publish investigative reporting, coverage of game studios run by people who aren\u2019t cisgender men, and games criticism through a gender or queer lens. They also publish well-considered news analysis and opinion, and personal essays from people of marginalized genders, races, classes, and abilities. The rate is $250 per story, and they accept pitches from new voices. Send pitches to\nteam@mothership.blog\n. See our\nOpps Finder listing\nfor more info.\n(Dec 14)\n-Kotaku is always\ncalling for pitches\nof \"unique angles or access to provide our readers with exclusive insights, information, or high-quality writing about something they never knew they wanted to read about before.\" They are particularly interested in feature stories, opinion pieces, essays, reported scoops, sweeping investigations, and fascinating interviews. They are not interested in reviews or previews. The rate is $150 for short features (750-1,000 words) and $300 for more in-depth articles. Send pitches to\npitches@kotaku.com\n. See our\nOpps Finder listing\nfor more info.\n(Dec 14)\n-Jank is always\ncalling for pitches\nof \u201cfeatures, opinions, recommendations and things that introduce or explain PC games.\u201d They want to \u201cencourage pitches from new writers, and those with diverse backgrounds.\u201d The rate is \u00a3250 for a 1,000-1,750 word feature. Send pitches to\npitches@jank.cool\n. See our\nOpps Finder listing\nfor more info.\n(Dec 14)\nFELLOWSHIPS, INTERNSHIPS, AND RESIDENCIES\nNEW:\n-The News & Observer is\naccepting applications\nfor 10 week paid internships in Raleigh, NC covering breaking news, metro and politics, and service journalism. Interns will report daily and enterprise stories, cover breaking news in real time, produce vertical video, and use analytics and social media to reach audiences. Applicants should have sharp news judgment, digital and SEO skills, a commitment to accuracy and fairness, and the ability to meet deadlines and build relationships with diverse communities. College journalism experience is strongly recommended; previous professional newsroom or freelance experience is a plus. The rate is $18 per hour.\nApply with a r\u00e9sum\u00e9, cover letter, and three to five writing samples by January 31.\nSee our\nOpps Finder listing\nfor more info.\n(Dec 21)\n-New America is\naccepting applications\nfor its Class of 2028 New America Fellows program, which supports \u201cthinkers, creators, and storytellers whose work shapes public conversation on the defining issues of our time.\u201d The fellowship provides unrestricted funding, a supportive community, and increased visibility for narrative-driven nonfiction projects, including books, films, longform articles, and podcasts. Applicants should have substantial reporting on their project or significant experience in the field it covers. The stipend is $50,000, and the program is open to U.S. citizens and permanent residents.\nApply through the\napplication page\nby February 1.\nSee our\nOpps Finder listing\nfor more info.\n(Dec 17)\n-The Allbritton Journalism Institute is\naccepting applications\nfor its two-year journalism fellowship program, which is open to applicants authorized to work in the US for the full duration of the fellowship. Applicants must be able to work in the US without employment-based immigration sponsorship. Apply through the fellowship\napplication page\nby January 31, 2027\n. See our\nOpps Finder listing\nfor more info.\n(Dec 09)\n-UC Berkeley is\naccepting applications\nfor the Ferriss-UC Berkeley Psychedelic Journalism Fellowship, which supports journalists producing in-depth print and audio reporting on the science, policy, business, and culture of psychedelics. The program awards eight $10,000 reporting fellowships and two $15,000 investigative reporting fellowships annually. Applicants should have compelling, underreported story ideas grounded in political, economic, scientific, or cultural contexts. Journalists of all nationalities and backgrounds are eligible. Fellowships provide $10,000 or $15,000.\nApply through the\nfellowship page\nby January 31.\nSee our\nOpps Finder listing\nfor more info.\n(Dec 03)\nFULL-TIME JOURNALISM JOBS\nNEW YORK CITY\nNEW:\n-The Wall Street Journal is\nhiring\nan Obituaries Writer based in NYC to write deeply reported profiles of notable figures. They will identify subjects whose lives merit an obituary, move between character-rich and news-driven coverage, and uphold the publication\u2019s standards of accuracy. Candidates should have three to five years of reporting experience, a standout portfolio of profiles, and an eye for telling details. The salary range is $110,000 to $130,000 and this is a union position.\nApply by January 8.\nSee our\nOpps Finder listing\nfor more info.\n(Dec 23)\nNEW:\n-Hypebeast is\nhiring\na Music Editor for Hypetrak based in NYC to lead music coverage and cultural discovery, spotlighting emerging artists, sounds and scenes before they reach the mainstream. They will write daily music news, produce artist profiles and features, develop video and social formats, cover live events, coordinate interviews and premieres, and track content performance. Candidates should have two to four years of music journalism or digital publishing experience, strong reporting, interviewing and long-form writing skills, broad knowledge of music and its surrounding subcultures, and experience with CMS platforms, SEO and analytics. The salary range is $60,000 to $65,000. See our\nOpps Finder listing\nfor more info.\n(Dec 23)\nNEW:\n-Intelligencer is\nhiring\na Staff Editor based in NYC to drive political coverage and manage a roster of writers. They will edit original reporting, manage outside contributors, and work within the 24/7 news cycle. Candidates should have three or more years of newsroom experience, strong digital editing skills, and the ability to meet deadlines. The salary range is $86,263 to $94,500. See our\nOpps Finder listing\nfor more info.\n(Dec 23)\nNEW:\n-IEEE is\nhiring\nan Associate Editor for IEEE Spectrum based in NYC to lead coverage of artificial intelligence and cybersecurity across its magazine, website, and AI newsletter. They will report and write news and features, commission and edit long-form articles by freelancers and experts, cultivate sources, track technical developments, and collaborate with art and audience teams to illustrate and promote coverage. Candidates should have at least five years of journalism experience, excellent reporting, writing, and editing skills, experience working with freelancers or expert authors, and a degree in a relevant field such as engineering, science, journalism, or English. The salary range is $69,000 to $102,000. See our\nOpps Finder listing\nfor more info.\n(Dec 21)\nNEW:\n-The New York Times is\nhiring\na Media Editor based in NYC to oversee coverage of the media industry. They will manage a team of editors and reporters, generate ideas for news and enterprise, and assign and edit stories across various formats. Candidates should have 10 or more years of experience editing and managing reporters, subject matter expertise in the media industry, and demonstrated leadership and communication skills. The salary range is $175,000 to $195,000. See our\nOpps Finder listing\nfor more info.\n(Dec 19)\nWASHINGTON, DC\nNEW:\n-Transformer is\nhiring\na Staff Writer based in Washington, DC to produce fast, argued analysis for AI policymakers. They will write original analysis, report on AI policy, and contribute to the Transformer Weekly newsletter. Candidates should have a record of sharp, original writing about policy, politics, or technology, and be comfortable approaching sources and experts. The salary range is $120,000 to $170,000.\nApply by January 14.\nSee our\nOpps Finder listing\nfor more info.\n(Dec 22)\nNEW:\n-The Associated Press is\nhiring\na Reporter based in Washington, DC to cover the Department of Homeland Security with a focus on immigration enforcement. They will produce deeply reported and exclusive stories about the administration\u2019s mass deportation policies, develop sources at key agencies including ICE and Citizenship and Immigration Services, and collaborate with colleagues across formats. Candidates should have at least three years of experience at a daily newspaper, broadcast outlet, or digital news organization, a bachelor\u2019s degree, and a proven track record of developing sources and delivering agenda-setting reporting. The salary range is $70,000 to $110,000. Apply through the\njob page\nby January 15\n. See our\nOpps Finder listing\nfor more info.\n(Dec 21)\nNEW:\n-NPR is\nhiring\nan Editor I based in Washington, DC, to curate personalized listening experiences for the NPR app. They will curate daily news programming, create themed collections, and edit audio stories for the NPR One platform. Candidates should have three to five years of experience in a newsroom or content organization, experience editing for radio or podcasting, and familiarity with content management systems. The salary range is $102,500 to $109,999. See our\nOpps Finder listing\nfor more info.\n(Dec 21)\nNEW:\n-Gray Media's DC Bureau is\nhiring\na Weekend Multimedia Journalist based in Washington, DC to report on national and local news, politics, and investigations. They will deliver live shots, pitch and research stories, and shoot and edit video. Candidates should have at least three years of experience in a commercial newsroom, a bachelor\u2019s degree in journalism or communications, and the ability to shoot, write, and edit their own stories. The salary range is $95,000 to $100,000. See our\nOpps Finder listing\nfor more info.\n(Dec 19)\n-NPR is\nhiring\na Host II based in Washington, D.C. for NPR\u2019s All Things Considered to conduct agenda-setting interviews and lead deep-dive reporting projects. They will co-host the flagship afternoon program, anchor its evening podcast, and pitch exclusive features centered on major national and international events. Candidates should have 10 years of experience as an audio, broadcast, or multimedia journalist, three years of experience hosting live news broadcasts, and a track record of building audience engagement across digital platforms. The salary range is $300,000 to $325,000.\nApply by January 18.\nSee our\nOpps Finder listing\nfor more info.\n(Dec 16)\nCALIFORNIA\nNEW:\n-Fox40 is\nhiring\nan Audience and Platforms Director based in Sacramento, CA to lead audience development, digital operations, and multiplatform content strategy. They will partner with newsroom leadership on daily editorial planning, oversee digital editorial operations, and expand original digital storytelling. Candidates should have five years of experience in digital journalism or audience development, including three years of team leadership, strong editorial judgment, and experience with SEO and social media. The salary is $100,000. See our\nOpps Finder listing\nfor more info.\n(Dec 19)\n-POLITICO is\nhiring\na California Education Reporter based in Sacramento or the San Francisco Bay Area to cover higher education and K-12 policy and politics for California and national audiences. They will break news, produce enterprise reporting, track education legislation and budget debates, cultivate sources across state government and public education, and connect California policy decisions to national trends. Candidates should have experience breaking policy news, strong writing skills, knowledge of state politics and government, and the ability to produce spot news and enterprise on deadline. The salary range is $80,000 to $90,000. Apply with a r\u00e9sum\u00e9, cover letter, and three to five clips. See our\nOpps Finder listing\nfor more info.\n(Dec 14)\nOTHER LOCATIONS\nNEW:\n-The Toronto Star is\nhiring\na Team Editor, Opinion based in Toronto or Ottawa, Ontario to produce opinion journalism from conception to publication. They will generate ideas for opinion pieces, assign and edit columns and op-eds, and collaborate with digital producers and editors to ensure smooth production. Candidates should have advanced journalism skills, superb news judgment, and a track record of deft structural and copy editing. The salary range is $73,515.72 to $101,881.38.\nApply by January 13.\nSee our\nOpps Finder listing\nfor more info.\n(Dec 23)\nNEW:\n-The Associated Press is\nhiring\na Sportswriter based in Miami, FL to cover the Dolphins and women\u2019s sports while contributing to general assignment reporting. They will produce first-rate coverage of the Miami Dolphins, break news about women\u2019s sports, and jump into national sports stories. Candidates should have at least two years of experience covering professional and/or college sports, a strong record of covering women\u2019s sports, and proficiency in digital and video storytelling. The salary range is $55,349.32 to $88,197.20.\nApply by January 1.\nSee our\nOpps Finder listing\nfor more info.\n(Dec 22)\nNEW:\n-Transformer is\nhiring\na Junior Staff Writer based in London, UK to help cement the publication as the world\u2019s leading publication for AI decision-makers. They will write smart, concise analysis of AI policy, produce the flagship Transformer Weekly newsletter, and develop longer-form features. Candidates should have at least a year of experience producing journalistic output, a keen interest in AI policy, and the ability to write fast news analysis to tight deadlines. The salary range is \u00a340,000 to \u00a350,000.\nApply by January 14.\nSee our\nOpps Finder listing\nfor more info.\n(Dec 22)\nNEW:\n-Courier Newsroom is\nhiring\na Contract Reporter based in New Hampshire to produce original reporting for its New Hampshire newsroom, The Granite Post. They will produce two original story packages per week on New Hampshire politics and policy, connecting state and local decisions to the lives of residents. Candidates should have three or more years of reporting experience with a focus on politics or public affairs, strong reporting and writing skills, and deep familiarity with New Hampshire's political landscape. The rate is $560 per deliverable. See our\nOpps Finder listing\nfor more info.\n(Dec 21)\nNEW:\n-News 12 is\nhiring\na hybrid freelance Content Producer based in Bethpage, NY to create and optimize digital-first news content across its websites and social platforms. They will produce articles, videos, graphics, and social posts; manage social channels and breaking-news alerts; collaborate with reporters and editors; and use audience analytics and SEO to improve reach and engagement. The role requires weekly travel between newsrooms and authorization to work in the US without visa sponsorship. The salary range is $52,547 to $86,327 a year. See our\nOpps Finder listing\nfor more info.\n(Dec 21)\nNEW:\n-The Tribune is\nhiring\na Reporter based in Sheffield, England to expand its team and publish more video content. They will cover a range of topics including politics, the environment, and the arts, and will be expected to produce written and video reports, grow social media accounts, and pitch and develop scoops. Candidates should have at least one year of full-time journalism experience, a flair for both writing and video, and the ability to work independently. The salary range is \u00a328,000 to \u00a332,000, and the role requires four days in the office and one day remote.\nApply by emailing\nhiring@millmediaco.uk\nby January 24.\nSee our\nOpps Finder listing\nfor more info.\n(Dec 21)\nNEW:\n-Thomson Reuters is\nhiring\na Content Editorial Manager based in Eagan, MN to lead the creation of content strategies for the Audit business. They will develop quarterly content plans, guide editorial direction across audience-focused journeys, and oversee the ideation and execution of webinars. Candidates should have five years of content marketing experience, strong editorial judgment, and a background in tax, audit, and accounting. The salary is $100,100.\nApply by January 15.\nSee our\nOpps Finder listing\nfor more info.\n(Dec 19)\nREMOTE-FRIENDLY OR MULTIPLE LOCATIONS\nNEW:\n-Prison Journalism Project is\nhiring\na remote Managing Editor based in the US to lead its publication, oversee the editorial team and work with the Editor-in-Chief to shape coverage of incarceration and the criminal legal system. They will manage stories from assignment through publication, edit major features and reported pieces, develop special projects, supervise editors, maintain fact-checking and quality-control standards, and guide sensitive editorial decisions with attention to source safety and inf",
+   "digest_date": "2026-12-25"
   }
  ],
  "jobs": [
-  {
-   "title": "Health Justice Policy Analyst National Partnership For Women Families",
-   "employer": "",
-   "location": "Washington, DC",
-   "link": "https://www.idealist.org/en/job/7fdfb9e57e814b09bd0bb8cd7649299c-health-justice-policy-analyst-national-partnership-for-women-families-washington",
-   "source": "Idealist",
-   "description": "Health Justice Policy Analyst - Job - Idealist Get Involved Find a Job Find a Job Jobs Internships Organizations Nonprofit Salary Explorer Crowdsourced compensation data in the nonprofit sector. Insights for job seekers and employers. Career Advice Informative and practical resources to help guide you throughout your social-impact career. Volunteer Volunteer Find Volunteer Opportunities Search Organizations ... Mid-level Salary : | USD $73,765 - $90,459 / year Idealist encourages all organizations to include salary ranges when possible. | Yearly Salary Description The National Partnership for Women & Families is a nonprofit, nonpartisan 501(c)(3) organization that fights for equity for all women and families. | The Policy Analyst for Health Justice position is based in Washington, DC and reports to the Director for Health System Transformation.",
-   "link_checked": true,
-   "digest_date": "2026-12-23",
-   "id": "3df70e60d1f4"
-  },
-  {
-   "title": "Editor, Florida Phoenix",
-   "employer": "",
-   "location": "Editor, Florida",
-   "link": "https://statesnewsroom.com/staff-openings/editor-florida-phoenix/",
-   "source": "States Newsroom",
-   "description": "Editor, Florida Phoenix \u2022 States Newsroom Staff Openings Editor, Florida Phoenix Join States Newsroom as Editor-in-Chief of the Florida Phoenix, an award-winning site for news about Sunshine State government, policy and politics. States Newsroom, the nation\u2019s largest state-focused nonprofit news network, is looking for an experienced journalist to serve as editor-in-chief of the Florida Phoenix . Based in ... QUALIFICATIONS & COMPENSATION The ideal candidate will have at least 10 years of professional reporting and/or editing experience, a history of effectively developing and coaching reporters and a deep knowledge of Florid | The minimum salary for this position is $95,000.",
-   "link_checked": true,
-   "digest_date": "2026-12-23",
-   "id": "b215ff3e31ac"
-  },
-  {
-   "title": "EMERGENCY MEDICAL SERVICES COMMUNICATION OPERATOR I",
-   "employer": "",
-   "location": "Baltimore, MD",
-   "link": "https://www.jobapscloud.com/MD/sup/bulpreview.asp?b=&R1=26&R2=004421&R3=0001",
-   "source": "MD State Jobs",
-   "description": "Job Announcement: EMERGENCY MEDICAL SERVICES COMMUNICATION OPERATOR I - State of Maryland Skip to Main Content Menu Menu Maryland.gov Phone Directory State Agencies Online Services EMERGENCY MEDICAL SERVICES COMMUNICATION OPERATOR I Recruitment # 26-004421-0001 Job details and properties Department MD Institute for Emergency Medical Svcs Systems Date Opened 12/10/2026 5:00:00 PM Filing Deadline 12/24/2026 11:59:00 ... PM Salary $49,214.00 - $77,620.00/year Employment Type Full-Time Work Location Baltimore City Go Back Apply View Benefits GRADE 11 LOCATION OF POSITION 653 W.",
-   "link_checked": true,
-   "digest_date": "2026-12-23",
-   "id": "8e50e7e29741"
-  },
-  {
-   "title": "Reporter",
-   "employer": "Status Coup News",
-   "location": "Remote, United States (Remote)",
-   "link": "https://www.journalismjobs.com/1694521-reporter-status-coup-news",
-   "source": "JournalismJobs",
-   "description": "JournalismJobs.com - Job Listing - Reporter Reporter Status Coup News Remote, United States Save Share Facebook Twitter Linkedin Email Date Posted December 22, 2026 Industry Digital Media Specialty National/World News Required Education Bachelor's Degree Remote / Telecommute Telecommute Job Status Full-time Salary $65,000-70,000 w/ healthcare, paid vacation, potential bonuses Description: ***This is NOT your typical ... 2-4 years reporting experience (preferably w/ on-camera experience) .",
-   "link_checked": true,
-   "digest_date": "2026-12-23",
-   "id": "e4f6a89b6a0c"
-  },
-  {
-   "title": "Public Affairs Specialist (Civics Education Outreach Coordinator)",
-   "employer": "Administrative Office of the U.S. Courts",
-   "location": "Washington, District of Columbia",
-   "link": "https://www.usajobs.gov/job/893193500",
-   "description": "Grade 00/00. Pay $121785 to $197200. Application deadline 2027-01-11. The Public Affairs Specialist (Civics Education Outreach Coordinator) position is dedicated to managing the civics education program in the Office of Public Affairs (OPA). OPA provides communication services for judges, court staff, the AO, and is the liaison between the judiciary, news media, and the public. The OPA's core programs are media ... Applicants must have at least one full year (52 weeks) (preferably 6 years) of specialized experience which is in or directly related to the line of work of this position. | Specialized experience must demonstrate experience in ALL areas defined below: | Leadership experience in federal or state court or a government agency;",
-   "source": "USAJobs",
-   "link_checked": false,
-   "digest_date": "2026-12-23",
-   "id": "dc1366f5a744"
-  },
-  {
-   "title": "Local News Reporter",
-   "employer": "",
-   "location": "Baltimore, MD",
-   "link": "https://www.mediabistro.com/jobs/3544271017-local-news-reporter",
-   "source": "MediaBistro",
-   "description": "Local News Reporter Job in Baltimore, MD USA at Hearst Television Local News Reporter Hearst Television \u00b7 Baltimore, MD USA \u00b7 1 days ago National multimedia company reaching 24 million households Pay : $65,000-$68,000/yr Job type : Full Time Save Job Apply with MB WBAL-TV, the NBC affiliate in Baltimore, Maryland is looking for a Reporter who can create story ideas, conduct informed interviews, develop sources, and ... You will be a versatile, enterprising self-starter who is fast, efficient, works well under tight deadlines, can develop sources, and has excellent live reporting skills. | The salary range for this position is $65,000.00 - $68,000.00. | Have and exhibit unwavering journalistic integrity and ethical standards Requirements Professional reporting experience Experience with enterprise reporting and ability to uncover details Your demo reel is indicative of ",
-   "link_checked": true,
-   "digest_date": "2026-12-23",
-   "id": "53f999daed16"
-  },
-  {
-   "title": "Associate Editor, Spectrum",
-   "employer": "",
-   "location": "New York City, NY",
-   "link": "https://jobs.spj.org/job/associate-editor-spectrum-new-york-city-ny-da3fd9c57e24e124ec02ec3a938b300bb",
-   "source": "SPJ",
-   "description": "Associate Editor, Spectrum in New York City, NY | Society of Professional Journalists Job Summary IEEE Spectrum is seeking a journalist to take ownership of our AI and cybersecurity coverage. You\u2019ll investigate how emerging technologies work, test the claims made for them, and explain both the engineering advances and failures that matter. This is a chance to develop a distinctive beat, pursue ambitious stories, and ... Five or more years of experience in journalism. | IEEE employees enjoy a competitive salary commensurate with experience and a comprehensive benefits package, including medical, dental, 401(k) plan with company match, a tuition reimbursement program, flexible spending a",
-   "link_checked": true,
-   "digest_date": "2026-12-23",
-   "id": "a571e8a19176"
-  },
-  {
-   "title": "Temporary Assistant Deals Editor",
-   "employer": "Forbes",
-   "location": "United States",
-   "link": "https://job-boards.greenhouse.io/forbes/jobs/6268878004",
-   "source": "Employer feeds",
-   "description": "Forbes is an iconic global media brand that has symbolized success for over a century. Fueled by journalism that informs and inspires, Forbes spotlights the doers and doings shaping industries, achieving success and making an impact on the world. Forbes connects and convenes the most influential communities ranging from billionaires, business leaders and rising entrepreneurs to creators and innovators. The Forbes ... Has at least 3-4 years of experience writing and editing commerce content (deals and news coverage preferred) Has impeccable writing skills Thrives in a fast-paced, deadline-oriented environment Understands SEO best prac | #LI-RL1 #LI-REMOTE This role may evolve over time. | Some positions may require candidates to be based in a specific location for consideration while some roles may be fully remote (within the U.S.) if it aligns with the needs of the position.",
-   "link_checked": false,
-   "digest_date": "2026-12-23",
-   "id": "fbdbb8f8253f"
-  },
-  {
-   "title": "Regional Communications Specialist (Research and Development)",
-   "employer": "Perkins&Will",
-   "location": "Rosslyn, Arlington County",
-   "link": "https://www.adzuna.com/details/6017883477",
-   "description": "About the Role As a key member of our Research and Development team, you\u2019ll shape how our research, insights, and innovations are communicated and shared. This role combines strategic communications, editorial expertise, and creative storytelling to make complex research accessible and engaging. You\u2019ll collaborate with researchers, marketing leaders, and communications partners to develop compelling content, elevate thought leadership, and strengthen the visibility and impact of our research bo\u2026",
-   "source": "Adzuna",
-   "link_checked": false,
-   "digest_date": "2026-12-23",
-   "id": "7b02bfb3c149"
-  },
-  {
-   "title": "Congressional beat reporter",
-   "employer": "Stars And Stripes",
-   "location": "Washington, District of Columbia",
-   "link": "https://www.journalismjobs.com/1694515-congressional-beat-reporter-stars-and-stripes",
-   "source": "JournalismJobs",
-   "description": "JournalismJobs.com - Job Listing - Congressional beat reporter Congressional beat reporter Stars and Stripes Washington, District of Columbia See other jobs from this company Save Share Facebook Twitter Linkedin Email Apply Now Date Posted December 21, 2026 Industry Newspapers Specialty Not Specified Job Status Full-time Salary $62,000-$67,000 Description: Stars and Stripes, the editorially independent daily ... military worldwide, is seeking a congressional beat reporter based in Washington, D.C. | Proven experience in daily journalism Strong reporting, writing and interviewing skills under deadline pressure Familiarity with social media platforms and digital storytelling tools Knowledge of the military or defense ",
-   "link_checked": true,
-   "digest_date": "2026-12-23",
-   "id": "9b08af4866b2"
-  },
-  {
-   "title": "Media Relations Coordinator #88",
-   "employer": "Senate",
-   "location": "Washington, District of Columbia",
-   "link": "https://www.usajobs.gov/job/897774200",
-   "description": "Grade 00/00. Pay $74367 to $130143. Application deadline 2027-01-05. The Senate Sergeant at Arms is seeking a Media Relations Coordinator. The complete vacancy announcement and application can be found on the United States Senate Career Page at https://sen.gov/1VNZQ. This vacancy announcement closes at 11:59pm EST on the closing date. Late applications will not be accepted. Desired Qualifications Strong customer ... Experience in or understanding of media relations, including working with journalists and news organizations. | Required Work Experience At least two years of relevant experience.",
-   "source": "USAJobs",
-   "link_checked": false,
-   "digest_date": "2026-12-23",
-   "id": "fed5534af2f4"
-  },
-  {
-   "title": "Editorial Fellowship",
-   "employer": "",
-   "location": "New York City, NY",
-   "link": "https://www.mediabistro.com/jobs/3543217511-editorial-fellowship",
-   "source": "MediaBistro",
-   "description": "Editorial Fellowship Job in New York City, NY at Mansueto Ventures Editorial Fellowship Mansueto Ventures \u00b7 New York City, NY, USA \u00b7 6 days ago Publisher of Inc. and Fast Company, empowering innovators and entrepreneurs. Pay : $25-$25/hr Level : Entry Level Job type : Internship Save Job Apply on Company Site ABOUT THE ROLE The Mansueto Ventures Editorial Fellowship is a one-year internship designed to give recent ... This is a hybrid role and will require weekly in-office presence on Tuesday, Wednesday, and Thursday at our corporate office at 7 World Trade Center, New York, NY. | $25 + Paid Time Off (PTO) and benefits eligible.",
-   "link_checked": true,
-   "digest_date": "2026-12-23",
-   "id": "ba8da693d4bb"
-  },
-  {
-   "title": "Assistant Editor, Data Journalism",
-   "employer": "",
-   "location": "Watervliet, NY",
-   "link": "https://jobs.spj.org/job/assistant-editor-data-journalism-watervliet-ny-79dcdb7ffb910743d6e6460627a490ccb",
-   "source": "SPJ",
-   "description": "Assistant Editor, Data Journalism in Watervliet, NY | Society of Professional Journalists The mission of The New York Times is to seek the truth and help people understand the world. That means independent journalism is at the heart of all we do as a company. It\u2019s why we have a world-renowned newsroom that sends journalists to report on the ground from nearly 160 countries. It\u2019s why we focus deeply on how our ... You will report to the Data Editor, who is based in New York City. | 5+ years of data journalism experience Proficiency working with data in Python and/or R, spreadsheets and relational databases Preferred Qualifications: | 2+ years of leadership, editing and/or mentorship experience Experience leading a data journalism team Experience with, and a preference for, working collaboratively on multidisciplinary teams Experience data-editing in ",
-   "link_checked": true,
-   "digest_date": "2026-12-23",
-   "id": "5c096b782ad1"
-  },
-  {
-   "title": "Associate Account Executive, Public Affairs",
-   "employer": "BerlinRosen",
-   "location": "New York, N.Y. or Washington, D.C.",
-   "link": "https://job-boards.greenhouse.io/berlinrosen/jobs/8989155002",
-   "source": "Employer feeds",
-   "description": "ABOUT BERLINROSEN BerlinRosen is part of Orchestra, a strategic communications and marketing company built for today\u2019s complex and fragmented world. From decoding audiences to designing bold strategies, Orchestra integrates people, platforms, and stories that stick to help clients build lasting influence. The company offers programs that span from the highest level of strategic business counsel through to tactical ... The best-suited candidate will have excellent writing and organizational skills, plus internship or other relevant experience in strategic communications, journalism, political campaigns, and/or government. | This role is based in our New York, N.Y. | office on a hybrid basis. | $66,500 - $70,000 We're part of Orchestra, the first communications company built for today\u2019s media landscape.",
-   "link_checked": false,
-   "digest_date": "2026-12-23",
-   "id": "92f2e3c290e4"
-  },
-  {
-   "title": "Communications and Multimedia Specialist Role",
-   "employer": "OpenDataJobs",
-   "location": "Washington, Washington, D.C.",
-   "link": "https://www.adzuna.com/details/6016863138",
-   "description": "About OPEN Data Jobs OPEN Data Jobs (ODJ) connects communications, multimedia, and audiovisual specialists with meaningful work on federal programs. Our aim reaches beyond any single opening. We want to help you understand your strengths, find the right role, and grow throughout your career. ODJ is organized around Roles and Openings. A Role is a durable career type, such as Data Engineer or Communications and Multimedia Specialist: it describes the work, the skills that count, and where the pa\u2026",
-   "source": "Adzuna",
-   "link_checked": false,
-   "digest_date": "2026-12-23",
-   "id": "ce71f1e60c15"
-  },
-  {
-   "title": "Diagnostic Radiologic Technologist-Picture Archival Communication System (PACS)-Amended",
-   "employer": "Veterans Health Administration",
-   "location": "Orlando, Florida",
-   "link": "https://www.usajobs.gov/job/890027500",
-   "description": "Grade 11/11. Pay $87776 to $114114. Application deadline 2026-12-31. *****A recruitment/relocation incentive may be offered to highly qualified candidate(s).***** The PACS Technologist provides planning, guidance, instruction, maintenance, and troubleshooting for all aspects of the daily operations relating to the Picture Archiving and Communications Systems section. This position serves as a specialist providing ... Minimum of three (3) years experience as a PACS administrator at a large Healthcare facility and able to provide remote access support as necessary.",
-   "source": "USAJobs",
-   "link_checked": false,
-   "digest_date": "2026-12-23",
-   "id": "aa8483e503bb"
-  },
-  {
-   "title": "Freelance Media Relations Consultant (16 - 24 hours per week)",
-   "employer": "",
-   "location": "New York",
-   "link": "https://www.mediabistro.com/jobs/3543765742-freelance-media-relations-consultant-16-24-hours-per-week",
-   "source": "MediaBistro",
-   "description": "Freelance Media Relations Consultant (16 - 24 hours per week) Job in New York at SpareRoom Freelance Media Relations Consultant (16 - 24 hours per week) SpareRoom \u00b7 New York \u00b7 Remote \u00b7 26 days ago Level : Manager Job type : Freelance Save Job Apply on Company Site SpareRoom is looking for a freelance, ideally East Coast-based, media relations expert to secure press coverage in our key US markets. The ideal person ... The right person will act as an extension of the existing marcomms team based in the UK (which is why we have a preference for East-Coast), focusing on generating quality consumer media coverage for SpareRoom, using data",
-   "link_checked": true,
-   "digest_date": "2026-12-23",
-   "id": "1124cb3fda2c"
-  },
-  {
-   "title": "MLex M&A Reporter",
-   "employer": "",
-   "location": "Washington, DC",
-   "link": "https://jobs.spj.org/job/mlex-m-a-reporter-washington-dc-a23f93a5cddda12ffb86dbdc0d05b9acb",
-   "source": "SPJ",
-   "description": "MLex M&A Reporter in Washington, DC | Society of Professional Journalists Law360, a LexisNexis company, is an online newswire for business lawyers that covers major litigation, transactions, and regulatory issues. Founded in 2004 and acquired by LexisNexis in 2012, Law360 is a cutting-edge organization and one of the fastest-growing subscription news services in the U.S. Our subscribers include the largest law firms ... $72,500/annually We know your well-being and happiness are key to a long and successful career.",
-   "link_checked": true,
-   "digest_date": "2026-12-23",
-   "id": "804ba7e778b9"
-  },
-  {
-   "title": "Associate Account Executive, Public Affairs",
-   "employer": "Orchestra",
-   "location": "New York, N.Y. or Washington, D.C.",
-   "link": "https://job-boards.greenhouse.io/orchestra/jobs/8989401002",
-   "source": "Employer feeds",
-   "description": "ABOUT BERLINROSEN BerlinRosen is part of Orchestra, a strategic communications and marketing company built for today\u2019s complex and fragmented world. From decoding audiences to designing bold strategies, Orchestra integrates people, platforms, and stories that stick to help clients build lasting influence. The company offers programs that span from the highest level of strategic business counsel through to tactical ... The best-suited candidate will have excellent writing and organizational skills, plus internship or other relevant experience in strategic communications, journalism, political campaigns, and/or government. | This role is based in our New York, N.Y. | office on a hybrid basis. | $66,500 - $70,000 Orchestra is the first communications company built for today\u2019s media landscape.",
-   "link_checked": false,
-   "digest_date": "2026-12-23",
-   "id": "90f103a0a8a7"
-  },
-  {
-   "title": "Junior Motion Graphics Editor (Remote)",
-   "employer": "Workada",
-   "location": "Columbus, Franklin County (Remote)",
-   "link": "https://www.adzuna.com/details/6017273898",
-   "description": "Job Description Remote | Flexible Hours | Contract | Data Labeling \\n Pay Rate: $17/hr (USD) \\n At Workada, we're not just labeling data, we're helping improve the technology people use every day. Our work creates the examples and feedback that make advanced systems more accurate, consistent, and useful. \\n What You'll Do \\n Evaluate outputs from AI models, text, images, video, and documents against detailed criteria. Assess quality, spot errors and inconsistencies, and write clear, well-reason\u2026",
-   "source": "Adzuna",
-   "link_checked": false,
-   "digest_date": "2026-12-23",
-   "id": "25d854e72513"
-  },
-  {
-   "title": "Editor, Axios Local",
-   "employer": "Axios",
-   "location": "Remote",
-   "link": "https://job-boards.greenhouse.io/axios/jobs/8458737",
-   "source": "Employer feeds",
-   "description": "The big picture: Axios is a growth-stage company dedicated to providing trustworthy, essential news in a format that respects readers' time. We publish daily newsletters in 43 cities across America \u2014 and counting. We're hiring editors to work with our teams across the country. Why it matters: You'll work with reporters in multiple cities, helping them get their local readers smarter, faster on the news, events and ... You're comfortable guiding expert reporters in a remote-first environment. | Experience in a fast-paced newsroom. | Starting salary for this role is in the range of $95,000 - $120,000 and is dependent on numerous factors, including but not limited to location, work experience, and skills. | What Axios brings to the table besides salary:",
-   "link_checked": false,
-   "digest_date": "2026-12-23",
-   "id": "ae1db0af5050"
-  },
-  {
-   "title": "Junior User Guide Writer (Remote)",
-   "employer": "Workada",
-   "location": "Indianapolis, Marion County (Remote)",
-   "link": "https://www.adzuna.com/details/6017273953",
-   "description": "Job Description Remote | Flexible Hours | Contract | Data Labeling \\n Pay Rate: $17/hr (USD) \\n At Workada, we're not just labeling data, we're helping improve the technology people use every day. Our work creates the examples and feedback that make advanced systems more accurate, consistent, and useful. \\n What You'll Do \\n Evaluate outputs from AI models, text, images, video, and documents against detailed criteria. Assess quality, spot errors and inconsistencies, and write clear, well-reason\u2026",
-   "source": "Adzuna",
-   "link_checked": false,
-   "digest_date": "2026-12-23",
-   "id": "3c1faaaef89d"
-  },
-  {
-   "title": "Business Editor",
-   "employer": "Semafor",
-   "location": "New York, NY",
-   "link": "https://job-boards.greenhouse.io/semafor/jobs/4760096005",
-   "source": "Employer feeds",
-   "description": "Who we are Semafor is a global news platform for an increasingly complex world in which consumers are overwhelmed by too many news sources and unsure what to trust. We are building Semafor to enable world-class journalists to deliver reporting and insights with rigor in journalistic forms that ensure a new level of transparency. Our editors and reporters distill the most important stories from all over in formats ... Ideal candidates bring a strong track record of coaching reporters, elevating coverage, and delivering fast and sparkling copy, as well as experience in the pace and platforms of online breaking news and daily newsletter | This senior editor position will be based in Semafor's New York office. | The base salary range for this role is $150,000 - $200,000 annually based on individual candidate experience.",
-   "link_checked": false,
-   "digest_date": "2026-12-23",
-   "id": "72a943e71f05"
-  },
-  {
-   "title": "Copy Editor, FOX & Friends",
-   "employer": "Fox",
-   "location": "New York City, New York",
-   "link": "https://www.adzuna.com/details/6017861957",
-   "description": "OVERVIEW OF THE COMPANY Fox News Media FOX News Media operates the FOX News Channel (FNC), FOX Business Network (FBN), FOX News Digital, FOX News Audio, FOX News Books, the direct-to-consumer digital streaming services FOX Nation and FOX News International and the newly announced platform FOX Weather. Currently the number one network in all of cable, FNC has also been the most watched television news channel for 20 consecutive years, while FBN currently ranks among the top business channels on \u2026",
-   "source": "Adzuna",
-   "link_checked": false,
-   "digest_date": "2026-12-23",
-   "id": "0e583b2cff00"
-  },
-  {
-   "title": "Deputy Editor of Live Journalism",
-   "employer": "Semafor",
-   "location": "Washington DC or New York",
-   "link": "https://job-boards.greenhouse.io/semafor/jobs/4763099005",
-   "source": "Employer feeds",
-   "description": "Who we are Semafor is a global news platform for an increasingly complex world in which consumers are overwhelmed by too many news sources and unsure what to trust. We are building Semafor to enable world-class journalists to deliver reporting and insights with rigor in journalistic forms that ensure a new level of transparency. Our editors and reporters distill the most important stories from all over in formats ... 12-15 years of experience in business journalism, with a deep understanding of how US and global business leaders and their teams operate A strong existing network globally across the C-suite, finance, policy, and the pr | Salary Range: | $150,000 -$180,000 Additional job details Semafor offers a Flexible Paid Time Off (PTO) policy to our full-time, salaried employees who may take paid time off as-needed without a prescribed limit or defined balance.",
-   "link_checked": false,
-   "digest_date": "2026-12-23",
-   "id": "727d0f44ee8c"
-  },
   {
    "title": "Editorial Fellows",
    "employer": "Defector Media",
@@ -701,6 +420,248 @@
    "link_checked": false,
    "digest_date": "2026-12-24",
    "id": "57d972dadf6a"
+  },
+  {
+   "title": "HEALTH POLICY ANALYST ADVANCED, SPECIAL ASSISTANT (HEALTH POLICY ANALYST ADVANCED)",
+   "employer": "State of Maryland - MDH Med Care Prgms - Office of Eligibility Svcs",
+   "location": "Baltimore, MD",
+   "link": "https://www.jobapscloud.com/MD/sup/bulpreview.asp?b=&R1=26&R2=002420&R3=0006",
+   "source": "MD State Jobs",
+   "description": "Job Announcement: HEALTH POLICY ANALYST ADVANCED, SPECIAL ASSISTANT - State of Maryland Skip to Main Content Menu Menu Maryland.gov Phone Directory State Agencies Online Services HEALTH POLICY ANALYST ADVANCED, SPECIAL ASSISTANT HEALTH POLICY ANALYST ADVANCED Recruitment # 26-002420-0006 Job details and properties Department MDH Med Care Prgms - Office of Eligibility Svcs Date Opened 12/23/2026 11:59:00 PM Filing ... Deadline 1/6/2027 11:59:00 PM Salary $81,750.00 - $105,759.00/year, with potential growth to $128,924.00/year Employment Type Full-Time HR Analyst Quiana Tarleton Work Location Baltimore City Telework Eligible Yes Go Bac | Three years of experience evaluating, analyzing, researching and developing health care services, policies and programs.",
+   "link_checked": true,
+   "digest_date": "2026-12-25",
+   "id": "b8d0811d1a78"
+  },
+  {
+   "title": "Reporter, Risk.net",
+   "employer": "Infopro Digital",
+   "location": "New York City, NY",
+   "link": "https://jobs.spj.org/job/reporter-risk-net-new-york-city-ny-7d45c6982b42850e74882ad6e634bb90b",
+   "source": "SPJ",
+   "description": "Reporter, Risk.net in New York City, NY | Society of Professional Journalists Infopro Digital, the B2B group specialising in information and technology, is currently looking for a Reporter on a permanent contract to strengthen the Risk.net team in New York. About Infopro Digital The best of both worlds. That is what a position with Infopro Digital offers you. Infopro Digital is a global B2B company with 4,000 ... Risk.net is seeking an energetic and insightful journalist to join its Markets desk, based in New York with hybrid working. | In addition to a competitive salary we offer the following benefits: | Infopro Digital is Proud to Announce its 2024 Great Place To Work Certification\u2122 Infopro Digital USA is proud to be Certified\u2122 by Great Place To Work\u00ae in 2024 year.",
+   "link_checked": true,
+   "digest_date": "2026-12-25",
+   "id": "1fa47ee2bb9f"
+  },
+  {
+   "title": "Content Syndication Specialist",
+   "employer": "Launch Potato",
+   "location": "Miami-Fort Lauderdale Area (Remote)",
+   "link": "https://www.linkedin.com/jobs/view/4505619598/",
+   "source": "LinkedIn",
+   "description": "",
+   "link_checked": false,
+   "digest_date": "2026-12-25",
+   "id": "41aa32df2aac"
+  },
+  {
+   "title": "Junior Researcher, Audience Strategy",
+   "employer": "The New York Times",
+   "location": "New York, NY",
+   "link": "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4759164005",
+   "source": "Employer feeds",
+   "description": "The mission of The New York Times is to seek the truth and help people understand the world. That means independent journalism is at the heart of all we do as a company. It\u2019s why we have a world-renowned newsroom that sends journalists to report on the ground from nearly 160 countries. It\u2019s why we focus deeply on how our readers will experience our journalism, from print to audio to a world-class digital and app ... This is a hybrid role based in our New York headquarters, reporting to the Associate Director, Culture and Insights. | 3+ years of experience in market research or audience insights role Experience collecting and interpreting complex data sets, identifying trends and drawing relevant conclusions. | Experience with data visualization platforms (e.g., Tableau, Looker). | $75,000 \u2014 $85,000 USD Candidate Use of GenAI Tools:",
+   "link_checked": false,
+   "digest_date": "2026-12-25",
+   "id": "95e850ba664a"
+  },
+  {
+   "title": "Editor",
+   "employer": "We Are Social",
+   "location": "Miami, Miami-Dade County",
+   "link": "https://www.adzuna.com/details/6018739942",
+   "description": "THE ROLE We Are Social is looking for an Editor to join our growing team! You are responsible for connecting the gap between the creative vision and final output. You are tasked with delivering high-quality design and motion solutions that meet client objectives and our agency standards. You have a strong sense of social media craft and a desire to get your hands dirty. You love staying on top of trends and making work people will love. WE ARE A creative agency powered by social connections. Th\u2026",
+   "source": "Adzuna",
+   "link_checked": false,
+   "digest_date": "2026-12-25",
+   "id": "e9cb2c58518a"
+  },
+  {
+   "title": "News Reporter - New York City",
+   "employer": "NU USA Northeastern University",
+   "location": "New York City, NY",
+   "link": "https://jobs.spj.org/job/news-reporter-new-york-city-new-york-city-ny-ef923e52cb8fa9e55ea413dfbd5f7701b",
+   "source": "SPJ",
+   "description": "News Reporter - New York City in New York City, NY | Society of Professional Journalists About the Opportunity About Northeastern Global News (NGN) Northeastern Global News (NGN), Northeastern University's award-winning, fast-paced, daily news organization, showcases news about innovation across Northeastern's academic and research enterprise, including but not limited to stories about discoveries, innovations ... The NYC News Reporter must have several years of experience working for daily commercial news organizations, including covering breaking news and reporting on a variety of topics with varying complexity and under tight d | Remote or hybrid options are not available. | Salary ranges are reviewed regularly and are subject to change.",
+   "link_checked": true,
+   "digest_date": "2026-12-25",
+   "id": "5f83dc60e7b5"
+  },
+  {
+   "title": "Editorial Writer",
+   "employer": "SalaryGuide",
+   "location": "United States (Remote)",
+   "link": "https://www.linkedin.com/jobs/view/4505933209/",
+   "source": "LinkedIn",
+   "description": "",
+   "link_checked": false,
+   "digest_date": "2026-12-25",
+   "id": "e9fb8c8c9b63"
+  },
+  {
+   "title": "Media Editor, Business",
+   "employer": "The New York Times",
+   "location": "New York, NY",
+   "link": "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4764401005",
+   "source": "Employer feeds",
+   "description": "The mission of The New York Times is to seek the truth and help people understand the world. That means independent journalism is at the heart of all we do as a company. It\u2019s why we have a world-renowned newsroom that sends journalists to report on the ground from nearly 160 countries. It\u2019s why we focus deeply on how our readers will experience our journalism, from print to audio to a world-class digital and app ... This is a hybrid position, based in New York and includes regular attendance in the office four days each week. | There may be some flexibility to work remotely per your departmental guidance. | 10+ years' experience of editing and managing reporters, including during intense news cycles. | $175,000 \u2014 $195,000 USD Candidate Use of GenAI Tools:",
+   "link_checked": false,
+   "digest_date": "2026-12-25",
+   "id": "a3616fcd5351"
+  },
+  {
+   "title": "Staff Editor",
+   "employer": "M. Shanken Communications",
+   "location": "New York City, New York",
+   "link": "https://www.adzuna.com/land/ad/6020076431?se=wMVhMPn_8RGbQYHOdEKT6g&v=1E24F4BD6CCD5AD1EF23B98A03A186896FC51535",
+   "description": "Job Description Job Description Whisky Advocate magazine is seeking a writer and editor, title to be determined based on experience. Here are the qualifications needed: 1, Strong lifestyle writer (food, drink, travel) print and/or digital. 2. Fundamental knowledge of whisky\u2014ideally from a background in the industry, but personal interest (beyond \"I like to drink it\" i.e. participationin clubs, tastings, etc.) or experience as a bartender, liquor store associate, etc. 3. Motivated/enthusiastic -\u2026",
+   "source": "Adzuna",
+   "link_checked": false,
+   "digest_date": "2026-12-25",
+   "id": "89ef4ce6c338"
+  },
+  {
+   "title": "Sports Journalist (On Air)",
+   "employer": "tegnainc",
+   "location": "Washington, DC",
+   "link": "https://jobs.spj.org/job/sports-journalist-on-air-washington-dc-e6f4f10355e0065e91a93560ca88a62eb",
+   "source": "SPJ",
+   "description": "Sports Journalist (On Air) in Washington, DC | Society of Professional Journalists About TEGNA TEGNA Inc. helps people thrive in their local communities by providing the trusted local news and services that matter most. With 64 television stations in 51 U.S. markets, TEGNA reaches more than 100 million people monthly across the web, mobile apps, streaming, and linear television. Together, we are building a ... 3\u20135 years of professional on-air reporting experience in a television newsroom, with demonstrated experience covering sports. | Demonstrated ability to independently shoot, write, edit and produce compelling video journalism under tight deadlines. | Pay Range $45 \u2014 $50 USD Benefits:",
+   "link_checked": true,
+   "digest_date": "2026-12-25",
+   "id": "744c218dc3b3"
+  },
+  {
+   "title": "Weekend Editor, The Verge",
+   "employer": "The Verge",
+   "location": "New York, NY (Remote)",
+   "link": "https://www.linkedin.com/jobs/view/4505943920/",
+   "source": "LinkedIn",
+   "description": "",
+   "link_checked": false,
+   "digest_date": "2026-12-25",
+   "id": "76ea5791e274"
+  },
+  {
+   "title": "Reporter, Accolades",
+   "employer": "Forbes",
+   "location": "United States",
+   "link": "https://job-boards.greenhouse.io/forbes/jobs/6278980004",
+   "source": "Employer feeds",
+   "description": "Forbes is an iconic global media brand that has symbolized success for over a century. Fueled by journalism that informs and inspires, Forbes spotlights the doers and doings shaping industries, achieving success and making an impact on the world. Forbes connects and convenes the most influential communities ranging from billionaires, business leaders and rising entrepreneurs to creators and innovators. The Forbes ... The Ideal Candidate At least 1-2 years of experience in working with datasets, writing, and reporting preferably within a media, publishing or data-driven organization. | Exceptional organizational and time-management skills, with a proven ability to manage multiple complex projects, competing priorities and tight deadlines. | Experience with project management platforms such as Asana and a demonstrated ability to build and improve workflows.",
+   "link_checked": false,
+   "digest_date": "2026-12-25",
+   "id": "efcfb50d82e1"
+  },
+  {
+   "title": "Local Editor",
+   "employer": "Patch",
+   "location": "New York City, New York",
+   "link": "https://www.adzuna.com/details/6019969528",
+   "description": "About You Covering community news isn\u2019t just a job for you, it\u2019s a calling. From city hall decisions to neighborhood businesses, school board votes to breaking news, you know local journalism plays a critical role in daily life. You believe informing people about what\u2019s happening locally is the most important job in journalism. You follow smart routines, know how to prioritize, and bring curiosity, drive, and a sense of humor to the job. If you\u2019re comfortable working independently, managing mul\u2026",
+   "source": "Adzuna",
+   "link_checked": false,
+   "digest_date": "2026-12-25",
+   "id": "6f648ba0b806"
+  },
+  {
+   "title": "City Cast, Copy Editor, Brand Extensions",
+   "employer": "City Cast",
+   "location": "United States (Remote)",
+   "link": "https://www.linkedin.com/jobs/view/4505492659/",
+   "source": "LinkedIn",
+   "description": "",
+   "link_checked": false,
+   "digest_date": "2026-12-25",
+   "id": "cefdc1104d0f"
+  },
+  {
+   "title": "Reporter, Lists",
+   "employer": "Forbes",
+   "location": "United States",
+   "link": "https://job-boards.greenhouse.io/forbes/jobs/6278982004",
+   "source": "Employer feeds",
+   "description": "Forbes is an iconic global media brand that has symbolized success for over a century. Fueled by journalism that informs and inspires, Forbes spotlights the doers and doings shaping industries, achieving success and making an impact on the world. Forbes connects and convenes the most influential communities ranging from billionaires, business leaders and rising entrepreneurs to creators and innovators. The Forbes ... Ensure deadlines are met. | At least 3-5 years of experience reporting and writing, preferably within a media or publishing organization. | Exceptional organizational and time-management skills, with a proven ability to manage multiple projects, competing priorities and tight deadlines. | The annual base salary for this role is $70,000 Forbes has estimated the compensation range set forth above in good faith. | #LI-PM1 #LI-Remote This role may evolve over time.",
+   "link_checked": false,
+   "digest_date": "2026-12-25",
+   "id": "e2bf2633e5b6"
+  },
+  {
+   "title": "Column Reporter, Page Six",
+   "employer": "New York Post",
+   "location": "New York City, New York",
+   "link": "https://www.adzuna.com/details/6018034032",
+   "description": "Job Description: Page Six New York is the beating heart of the ever-growing Page Six brand, the must-read tip sheet for all New Yorkers in the know. It features celebrity gossip, restaurant and nightlife news, high society dish, and human stories from the city\u2019s corridors of influence in finance, politics, media, society and real estate. We are looking for a resourceful, well-connected New York-based Column Reporter who understands the city\u2019s cultural and power landscape and knows how to turn a\u2026",
+   "source": "Adzuna",
+   "link_checked": false,
+   "digest_date": "2026-12-25",
+   "id": "8fad87f1d2f4"
+  },
+  {
+   "title": "News Editor",
+   "employer": "The Defense Log",
+   "location": "United States (Remote)",
+   "link": "https://www.linkedin.com/jobs/view/4504438081/",
+   "source": "LinkedIn",
+   "description": "",
+   "link_checked": false,
+   "digest_date": "2026-12-25",
+   "id": "6e93d7fc255b"
+  },
+  {
+   "title": "Reporter, Healthcare Brew",
+   "employer": "Morning Brew",
+   "location": "New York, NY",
+   "link": "https://jobs.lever.co/morningbrew/e28d0566-7309-41f3-897c-90351276bfd4",
+   "source": "Employer feeds",
+   "description": "At Morning Brew Inc., we mix what you need to know with our unique brand of wit to attract, and build real relationships with, the next generation of business leaders. We speak to them like people, ensuring they get the context and insight needed to make decisions every day. Loyalty and trust are our most valuable currencies. Whether scrolling, reading, watching, or listening, our audience trusts us for credible, ... Morning Brew is based in New York City but this role is remote-friendly for all US-based candidates. | WHAT YOU\u2019LL BRING At least 3 years of journalism experience, ideally covering the business of healthcare Interest and expertise in business writing and reporting Ability to write in the Morning Brew style (engaging, info",
+   "link_checked": false,
+   "digest_date": "2026-12-25",
+   "id": "7fd5a7e2b443"
+  },
+  {
+   "title": "Editorial Writer - New York",
+   "employer": "Haus",
+   "location": "New York City, New York",
+   "link": "https://www.adzuna.com/details/6017706517",
+   "description": "Haus is looking for an Editorial Writer to join our team. This writer will be part of a team responsible for researching and writing practical longform pieces, thoughtfully written for the reader. Writers will partner with strategists and a lead editor to craft and refine their pieces. Subject matter will blend technology with mobility and delivery services. The ideal candidate has experience working with SEO and similar optimization approaches, is capable of juggling multiple pieces at once, a\u2026",
+   "source": "Adzuna",
+   "link_checked": false,
+   "digest_date": "2026-12-25",
+   "id": "d2d91e4cdb08"
+  },
+  {
+   "title": "Local Government Reporter, Montgomery County",
+   "employer": "The Baltimore Banner",
+   "location": "Rockville, MD",
+   "link": "https://job-boards.greenhouse.io/thebaltimorebanner/jobs/6298232004",
+   "source": "Employer feeds",
+   "description": "Join one of Baltimore's Best Places to Work! About the role: The Banner is looking for an ambitious journalist to cover local government in Montgomery County, Maryland. In this role, you\u2019ll focus primarily on the Montgomery County Council, County Executive office, and the county\u2019s incorporated cities \u2014 Gaithersburg, Rockville and Takoma Park \u2014 while jumping in to help cover breaking news and other assignments as ... A minimum 2 years of experience within a newsroom or journalistic setting. | Comfort with working in a fast-paced, deadline-driven environment while maintaining accuracy. | This role is based in Montgomery County, Maryland. | Salary Range : | $65,000 - $80,000 Individual pay may vary from the target range and is determined by several factors including experience, internal pay equity, and other relevant business considerations.",
+   "link_checked": false,
+   "digest_date": "2026-12-25",
+   "id": "2d622ed11fee"
+  },
+  {
+   "title": "Media Coordinator, Post Production (Freelancer)",
+   "employer": "Complex",
+   "location": "New York",
+   "link": "https://jobs.lever.co/Complex/f04dc9cb-3c29-4d28-945e-4976169a4b08",
+   "source": "Employer feeds",
+   "description": "Company And Culture Complex is the definitive platform for global youth culture and music lifestyle, seamlessly integrating cutting-edge content, commerce and live experiences with unparalleled scale. Through innovative content, Complex tells stories of music, streetwear and style, sports, art and beyond. Its content engages in a dynamic conversation with the audience, reflecting and shaping the zeitgeist of ... Experience with production tracking tools such as Airtable. | Experience with media asset management platforms such as iconik and cloud storage systems such as AWS S3 is strongly preferred.",
+   "link_checked": false,
+   "digest_date": "2026-12-25",
+   "id": "1833181fd0ed"
+  },
+  {
+   "title": "Staff Editor, Daily Desk (Remote)",
+   "employer": "The Athletic",
+   "location": "United States (Remote)",
+   "link": "https://jobs.lever.co/theathletic/b0fe4653-5b34-4499-bd6f-2ac9d97cd80b",
+   "source": "Employer feeds",
+   "description": "About Us Powered by one of the largest global newsrooms in sports media, The Athletic brings sports fans the most comprehensive stories about the teams, sports and athletes they love. The Athletic\u2019s newsroom of 500+ full-time staff delivers in-depth coverage of hundreds of professional and college teams across more than 47 North American markets and all 20 football clubs in the English Premier League, as well as ... This role is 100% remote for candidates located in either the United States or Canada. | 2+ years covering breaking news.",
+   "link_checked": false,
+   "digest_date": "2026-12-25",
+   "id": "24ae0bf1a56c"
   }
  ]
 }
