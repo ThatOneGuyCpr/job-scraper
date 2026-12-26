@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-25T11:09:25+00:00",
- "digest_date": "2026-12-25",
- "count": 22,
+ "generated": "2026-12-26T00:11:07+00:00",
+ "digest_date": "2026-12-26",
+ "count": 23,
  "alerts": [],
  "waiting_in_queue": 80,
  "diagnostics": {
   "JournalismJobs": {
    "http": "200",
-   "raw": 36,
+   "raw": 33,
    "method": "selectors",
-   "kept": 6,
-   "found": 6,
+   "kept": 5,
+   "found": 5,
    "new": 0,
    "final": 0
   },
@@ -27,13 +27,10 @@
    "http": "200",
    "raw": 38,
    "method": "anchor-scan",
-   "kept": 13,
-   "found": 13,
-   "new": 1,
-   "final": 0,
-   "dropped": {
-    "outside target areas": 1
-   }
+   "kept": 12,
+   "found": 12,
+   "new": 2,
+   "final": 2
   },
   "Media Job Board": {
    "http": "403",
@@ -50,14 +47,14 @@
    "kept": 9,
    "found": 9,
    "new": 4,
-   "final": 0
+   "final": 3
   },
   "PRSA": {
    "http": "200",
-   "raw": 50,
+   "raw": 52,
    "method": "selectors",
-   "kept": 1,
-   "found": 1,
+   "kept": 2,
+   "found": 2,
    "new": 0,
    "final": 0
   },
@@ -72,7 +69,7 @@
   },
   "Idealist": {
    "http": "200",
-   "raw": 124,
+   "raw": 121,
    "method": "sitemap",
    "kept": 2,
    "found": 2,
@@ -81,7 +78,7 @@
   },
   "MD State Jobs": {
    "http": "200",
-   "raw": 565,
+   "raw": 563,
    "method": "anchor-scan",
    "kept": 2,
    "found": 2,
@@ -102,16 +99,16 @@
    "note": "51 of 51 company feeds read",
    "found": 57,
    "new": 28,
-   "final": 0
+   "final": 8
   },
   "Adzuna": {
-   "raw": 894,
+   "raw": 847,
    "kept": 86,
-   "miami_read": 230,
-   "miami_kept": 9,
+   "miami_read": 211,
+   "miami_kept": 10,
    "found": 86,
-   "new": 65,
-   "final": 0
+   "new": 70,
+   "final": 5
   },
   "USAJobs": {
    "raw": 170,
@@ -128,11 +125,11 @@
    "note": "no new email (4 already read in an earlier run)"
   },
   "LinkedIn": {
-   "kept": 0,
-   "note": "no new email (24 already read in an earlier run)",
-   "found": 0,
-   "new": 17,
-   "final": 0
+   "kept": 11,
+   "note": "3 new email(s), 11 relevant job(s) out of 13 in the alerts",
+   "found": 11,
+   "new": 22,
+   "final": 5
   }
  },
  "newsletters": [
@@ -146,281 +143,6 @@
   }
  ],
  "jobs": [
-  {
-   "title": "Editorial Fellows",
-   "employer": "Defector Media",
-   "location": "Remote",
-   "link": "https://ire.users.membersuite.com/community/career-center/job-details/bba604a0-00d3-c24b-892f-0b4a78ba8471/job-detail",
-   "source": "IRE",
-   "description": "Listing expires 2027-01-10.",
-   "link_checked": false,
-   "digest_date": "2026-12-24",
-   "id": "00247337e932"
-  },
-  {
-   "title": "Food and Restaurant Multimedia Reporter",
-   "employer": "Gannett",
-   "location": "Daytona Beach, FL",
-   "link": "https://jobs.spj.org/job/food-and-restaurant-multimedia-reporter-daytona-beach-fl-034aa0dd66a348026a315798869ecdf3b",
-   "source": "SPJ",
-   "description": "Food and Restaurant Multimedia Reporter in Daytona Beach, FL | Society of Professional Journalists |Current USA TODAY Co. Employees- Please ensure you are using our abbreviated process on the internal Careers site by logging into Dayforce through MyApps| USA TODAY Co., Inc. is a diversified media company with expansive reach at the national and local level dedicated to empowering and enriching communities. We seek ... Minimum 1-3 years of reporting experience, preferably covering food and dining.",
-   "link_checked": true,
-   "digest_date": "2026-12-24",
-   "id": "45f8d6ae98e4"
-  },
-  {
-   "title": "Editor",
-   "employer": "Hearst Television",
-   "location": "Winter Park, FL",
-   "link": "https://www.mediabistro.com/jobs/3544304951-editor",
-   "source": "MediaBistro",
-   "description": "Editor Job in Winter Park, FL at Hearst Television Editor Hearst Television \u00b7 Winter Park, FL, USA \u00b7 5 hours ago National multimedia company reaching 24 million households Job type : Part Time Save Job Apply on Company Site WESH 2/CW18 , the Hearst-owned NBC affiliate in the Orlando market, has an opening for a highly motivated and creative Part-Time News Editor to work in a very competitive news market. This ... Responsibilities Edit stories, videos and newscasts on tight deadlines for newscasts and digital platforms. | Ability to handle and prioritize multiple editing assignments under strict deadlines.",
-   "link_checked": true,
-   "digest_date": "2026-12-24",
-   "id": "f8e119aa17e8"
-  },
-  {
-   "title": "Assistant Editor, Foreign Affairs",
-   "employer": "Council on Foreign Relations",
-   "location": "New York, NY (Hybrid)",
-   "link": "https://www.linkedin.com/jobs/view/4503124186/",
-   "source": "LinkedIn",
-   "description": "",
-   "link_checked": false,
-   "digest_date": "2026-12-24",
-   "id": "5d96973f64ad"
-  },
-  {
-   "title": "Reporter, Tech Policy",
-   "employer": "Axios",
-   "location": "Washington, D.C. - Remote",
-   "link": "https://job-boards.greenhouse.io/axios/jobs/8511717",
-   "source": "Employer feeds",
-   "description": "The big picture: Axios is a media company dedicated to providing trustworthy, award-winning news content in an audience-first format. We\u2019re hiring a Tech Policy Reporter to cover the politics and policy of artificial intelligence. Why it matters: You\u2019ll be part of the Axios AI+ team, writing for readers who want to know what changed, who\u2019s driving it and why it matters. You\u2019ll break news on how Washington regulates, ... Sharp news judgment, rigorous verification and clear writing under deadline. | Starting salary for this role is in the range of $100,000 - $140,000 and is dependent on numerous factors, including but not limited to location, work experience, and skills. | Because this is a remote-optional job posting, this salary range takes into account all possible locations within the United States, but candidates will only be eligible for the salary range for their location.",
-   "link_checked": false,
-   "digest_date": "2026-12-24",
-   "id": "b3712f4e1287"
-  },
-  {
-   "title": "NOA2701 Science Writer/Social Media Specialist",
-   "employer": "IM Systems Group",
-   "location": "North Bethesda, Montgomery County",
-   "link": "https://www.adzuna.com/details/6018312456",
-   "description": "Job Description I.M. Systems Group, Inc. (IMSG) , a science and technical services company supporting the U.S. Federal Government, is seeking a Science Writer/Social Media Specialist to support NOAA\u2019s National Environmental Satellite, Data, and Information Service (NESDIS) in Silver Spring, Maryland. This position is embedded within the NOAA Environmental Visualization Laboratory (VizLab), a multidisciplinary team with expertise spanning science communications, data visualization, graphic desig\u2026",
-   "source": "Adzuna",
-   "link_checked": false,
-   "digest_date": "2026-12-24",
-   "id": "e88451715b5a"
-  },
-  {
-   "title": "Investigative Reporter: Homelessness and Public Accountability",
-   "employer": "InvestigateWest",
-   "location": "WA (Remote)",
-   "link": "https://ire.users.membersuite.com/community/career-center/job-details/bba604a0-00d3-c732-2869-0b4a7f7c1d3d/job-detail",
-   "source": "IRE",
-   "description": "Listing expires 2027-01-17.",
-   "link_checked": false,
-   "digest_date": "2026-12-24",
-   "id": "97bb0d7d0d67"
-  },
-  {
-   "title": "Breaking News and Trending Topics Reporter",
-   "employer": "Gannett",
-   "location": "Tallahassee, FL",
-   "link": "https://jobs.spj.org/job/breaking-news-and-trending-topics-reporter-tallahassee-fl-878f24d34f43fc59aaddbb1d4892a56bb",
-   "source": "SPJ",
-   "description": "Breaking News and Trending Topics Reporter in Tallahassee, FL | Society of Professional Journalists |Current USA TODAY Co. Employees- Please ensure you are using our abbreviated process on the internal Careers site by logging into Dayforce through MyApps| USA TODAY Co., Inc. is a diversified media company with expansive reach at the national and local level dedicated to empowering and enriching communities. We seek to inspire, inform, and connect audiences as a sustainable, growth focused media and digital marketing solutions company. Through our trusted brands, including the USA TODAY NETWORK, comprised of the national publication, USA TODAY , and local media organizations, including our network of local properties, in the United States, and Newsquest , a wholly-owned subsidiary operating in the United Kingdom, we provide essential journalism, local content, and digital experiences to a",
-   "link_checked": true,
-   "digest_date": "2026-12-24",
-   "id": "bff4c711c9c6"
-  },
-  {
-   "title": "Social Media Community Coordinator",
-   "employer": "Colgate University",
-   "location": "Hamilton, NY",
-   "link": "https://www.mediabistro.com/jobs/3543878742-social-media-community-coordinator",
-   "source": "MediaBistro",
-   "description": "Social Media Community Coordinator Job in Hamilton, NY at Colgate University Social Media Community Coordinator Colgate University \u00b7 Hamilton, NY, USA \u00b7 23 days ago Pay : $62,355-$67,500/yr Job type : Full Time Save Job Apply on Company Site Colgate University Social Media Community Coordinator Requisition Number: 2026S082Posting Full Time/Part Time: Full Time Division: Office of University Communications ... Office of University Communications Wage/Salary Range: | $62,355-$67,500 Department Statement: | Professional Experience/Qualifications At least 3 years of experience managing and engaging an online community At least 3 years of experience enforcing brand standards and maintaining account directories Demonstrated ab",
-   "link_checked": true,
-   "digest_date": "2026-12-24",
-   "id": "7c22287847d9"
-  },
-  {
-   "title": "Communications Coordinator",
-   "employer": "League One Volleyball (LOVB)",
-   "location": "United States (Remote)",
-   "link": "https://www.linkedin.com/jobs/view/4503995112/",
-   "source": "LinkedIn",
-   "description": "",
-   "link_checked": false,
-   "digest_date": "2026-12-24",
-   "id": "39084afafa00"
-  },
-  {
-   "title": "Tech Editor",
-   "employer": "Semafor",
-   "location": "United States",
-   "link": "https://job-boards.greenhouse.io/semafor/jobs/4760226005",
-   "source": "Employer feeds",
-   "description": "Who we are Semafor is a global news platform for an increasingly complex world in which consumers are overwhelmed by too many news sources and unsure what to trust. We are building Semafor to enable world-class journalists to deliver reporting and insights with rigor in journalistic forms that ensure a new level of transparency. Our editors and reporters distill the most important stories from all over in formats ... Ideal candidates bring a strong track record of coaching reporters, elevating coverage, and enlivening prose, as well as experience in the pace and platforms of online breaking news and daily newsletter briefings. | This position is based in San Francisco. | The base salary range for this role is $130,000 - $200,000 annually based on individual candidate experience.",
-   "link_checked": false,
-   "digest_date": "2026-12-24",
-   "id": "d3786605ae56"
-  },
-  {
-   "title": "Associate Instructional Designer and Technical Writer (Remote)",
-   "employer": "Teaching Strategies, LLC",
-   "location": "Denton, Denton County (Remote)",
-   "link": "https://www.adzuna.com/land/ad/6018567012?se=UsEsUDH_8RGSUKKgmEJx7Q&v=9EC36F148EF394C011436C64C6F4CBBE223C2335",
-   "description": "Job Description Job Description Description Be a Part of our Team! Teaching Strategies is an innovative EdTech organization focused on connecting teachers, children, and families. As front runners in the early childhood education market, we build dynamic, top-quality digital products that integrate all of the essential elements of a high-quality solution: curriculum, assessment, professional development, and family engagement. Our team is made up of mission-driven, results-oriented individuals \u2026",
-   "source": "Adzuna",
-   "link_checked": false,
-   "digest_date": "2026-12-24",
-   "id": "0d3379666df2"
-  },
-  {
-   "title": "Fact-Checker/Researcher",
-   "employer": "The SLAPP Back Initiative",
-   "location": "New York, NY",
-   "link": "https://ire.users.membersuite.com/community/career-center/job-details/bba604a0-00d3-c8ed-cb06-0b4a668dff95/job-detail",
-   "source": "IRE",
-   "description": "Listing expires 2026-12-23.",
-   "link_checked": false,
-   "digest_date": "2026-12-24",
-   "id": "1b36bb1e2798"
-  },
-  {
-   "title": "Nightside Traffic Anchor/Reporter",
-   "employer": "Page not found",
-   "location": "Winter Park, FL",
-   "link": "https://jobs.spj.org/job/nightside-traffic-anchor-reporter-winter-park-fl-becb375fcf3234b2903391bbd2f35191b",
-   "source": "SPJ",
-   "description": "Nightside Traffic Anchor/Reporter in Winter Park, FL | Society of Professional Journalists Nightside Traffic Anchor/Reporter WESH 2/CW18, the Hearst-owned NBC affiliate in the Orlando-Daytona Beach-Melbourne DMA, is looking for a dynamic Nightside Traffic Anchor/Reporter to join our Nightside team. We need a strong visual storyteller with an engaging on-air presence who can do more than recite traffic drive times. This person will deliver the critical information viewers need to navigate the afternoon and evening commute during our 4 PM, 5 PM and 6 PM newscasts, then report on day-of news for our 10 PM and 11 PM newscasts. You will report to the Nightside Executive Producer. Responsibilities Prepare afternoon and evening traffic report with graphics Provide clear and concise live traffic reports for our 4 PM, 5 PM and 6 PM newscasts Research, gather, and report up-to-the-minute traffic c",
-   "link_checked": true,
-   "digest_date": "2026-12-24",
-   "id": "b537121b0b37"
-  },
-  {
-   "title": "Washington Correspondent",
-   "employer": "70 Faces Media",
-   "location": "New York",
-   "link": "https://www.mediabistro.com/jobs/3540841772-washington-correspondent",
-   "source": "MediaBistro",
-   "description": "Washington Correspondent Job in Washington D.C at 70 Faces Media Washington Correspondent 70 Faces Media \u00b7 Washington D.C \u00b7 Remote \u00b7 8 days ago Pay : $85,000-$100,000/yr Level : Experienced Job type : Full Time Save Job Apply with MB JTA is seeking an experienced, enterprising Washington Reporter to cover the intersection of U.S. politics, foreign policy and Jewish communal life from the nation\u2019s capital. The ... Qualifications 3-5+ years of professional reporting experience, preferably covering politics, Congress, national security or public policy. | Ability to work quickly under deadline pressure while maintaining accuracy and excellence.",
-   "link_checked": true,
-   "digest_date": "2026-12-24",
-   "id": "865619bff463"
-  },
-  {
-   "title": "Associate Editor, Spectrum",
-   "employer": "IEEE",
-   "location": "New York, NY",
-   "link": "https://www.linkedin.com/jobs/view/4502034588/",
-   "source": "LinkedIn",
-   "description": "",
-   "link_checked": false,
-   "digest_date": "2026-12-24",
-   "id": "be1ea7fa6de7"
-  },
-  {
-   "title": "Washington Editor",
-   "employer": "Semafor",
-   "location": "Washington, DC",
-   "link": "https://job-boards.greenhouse.io/semafor/jobs/4760238005",
-   "source": "Employer feeds",
-   "description": "Who we are Semafor is a global news platform for an increasingly complex world in which consumers are overwhelmed by too many news sources and unsure what to trust. We are building Semafor to enable world-class journalists to deliver reporting and insights with rigor in journalistic forms that ensure a new level of transparency. Our editors and reporters distill the most important stories from all over in formats ... What Makes You Qualified 5 or more years of relevant experience in Washington journalism, including breaking news Ability to work on tight deadlines, with an ability to convey authority, insight, and nuance A fluidity in | Passion for, and experience with, moderation of live interviews Additional Job Details This position is based out of our Washington, D.C. | $140,000 to $180,000 base salary, depending on experience.",
-   "link_checked": false,
-   "digest_date": "2026-12-24",
-   "id": "0911ffb27719"
-  },
-  {
-   "title": "Reporter",
-   "employer": "The Real Deal",
-   "location": "Miami, Miami-Dade County",
-   "link": "https://www.adzuna.com/details/6018258625",
-   "description": "$65,000 - $75,000 a year This position requires a presence in South Florida About the Job: The Real Deal is looking for a reporter to join a rapidly growing media company focused on real estate journalism and headquartered in New York City. The reporter would be responsible for writing several original web stories per week and produce in-depth features for the website and our monthly magazine. The ideal candidate will have an interest in covering money, power and personalities and a keen desire\u2026",
-   "source": "Adzuna",
-   "link_checked": false,
-   "digest_date": "2026-12-24",
-   "id": "ffb101b7ec50"
-  },
-  {
-   "title": "Deputy Editor",
-   "employer": "State Affairs",
-   "location": "Miami, FL",
-   "link": "https://www.linkedin.com/jobs/view/4503122855/",
-   "source": "LinkedIn",
-   "description": "",
-   "link_checked": false,
-   "digest_date": "2026-12-24",
-   "id": "a92095540fb9"
-  },
-  {
-   "title": "Staff Editor, Intelligencer",
-   "employer": "Vox Media",
-   "location": "New York, NY",
-   "link": "http://boards.greenhouse.io/voxmedia/jobs/8501903?gh_jid=8501903",
-   "source": "Employer feeds",
-   "description": "WHO WE ARE Intelligencer is New York Magazine\u2019s home for news coverage and incisive analysis about politics, business and finance, technology, sports, and media. The site offers a smart, playful understanding of the moment\u2019s most interesting news and trends, along with the powerful people who shape them. New York Magazine is part of Vox Media, the leading modern media company. We guide our audience from discovery to ... 3+ years of experience in a newsroom. | Comfort working within the 24/7 news cycle, an ability to meet deadlines, and a willingness to work nights and weekends as demanded by the political news cycle. | PAY TRANSPARENCY The salary range listed below represents the minimum and maximum base pay for this position at the time of this posting.",
-   "link_checked": false,
-   "digest_date": "2026-12-24",
-   "id": "2a36c3136a06"
-  },
-  {
-   "title": "Deputy Editor, Business of Sports Initiative",
-   "employer": "Dow Jones & Company",
-   "location": "New York City, New York",
-   "link": "https://www.adzuna.com/details/6018297915",
-   "description": "Job Description: About the Role: We are seeking a Deputy Editor to help lead the new WSJ Business of Sports franchise, a high priority growth area for the business that combines original reporting, data-driven analysis, a flagship newsletter, and video series. The business of sports has evolved considerably over the last several years with continued growth expected. As private equity has entered the space in droves, valuations have skyrocketed, and sports have become the marquee asset for brand\u2026",
-   "source": "Adzuna",
-   "link_checked": false,
-   "digest_date": "2026-12-24",
-   "id": "4fec25372d95"
-  },
-  {
-   "title": "Editor, Homepage and Alerts - CBS Sports (Freelance)",
-   "employer": "CBS Sports",
-   "location": "New York, NY",
-   "link": "https://www.linkedin.com/jobs/view/4489148349/",
-   "source": "LinkedIn",
-   "description": "",
-   "link_checked": false,
-   "digest_date": "2026-12-24",
-   "id": "c84435540d88"
-  },
-  {
-   "title": "Executive Assistant, Newsroom - Masthead",
-   "employer": "The New York Times",
-   "location": "New York, NY",
-   "link": "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4765873005",
-   "source": "Employer feeds",
-   "description": "The mission of The New York Times is to seek the truth and help people understand the world. That means independent journalism is at the heart of all we do as a company. It\u2019s why we have a world-renowned newsroom that sends journalists to report on the ground from nearly 160 countries. It\u2019s why we focus deeply on how our readers will experience our journalism, from print to audio to a world-class digital and app ... 5+ years of administrative or executive support experience supporting leaders in complex, fast-paced organizations (or equivalent professional experience) Experience operating with a high degree of professionalism, discr | Experience in a complex news or media organization Bachelor's degree or equivalent years of professional experience Additional Compensation and Benefits: | $75,000 \u2014 $90,000 USD Candidate Use of GenAI Tools:",
-   "link_checked": false,
-   "digest_date": "2026-12-24",
-   "id": "951a2bdad5f0"
-  },
-  {
-   "title": "Technology Communications Analyst",
-   "employer": "Norwegian Cruise Line",
-   "location": "Miami, Miami-Dade County",
-   "link": "https://www.adzuna.com/details/6011104416",
-   "description": "GROW YOUR CAREER WITH US At Norwegian Cruise Line Holdings (NCLH), we know our future success depends on our ability to attract and retain the very best talent. Our brands deliver vacations of a lifetime with innovative product offerings, a high level of service and unique guest experiences aboard each vessel and we\u2019re continually seeking applicants who are passionate about hospitality and committed to being their personal best. As you learn more about our company, we think you will agree that \u2026",
-   "source": "Adzuna",
-   "link_checked": false,
-   "digest_date": "2026-12-24",
-   "id": "571bfa93f91b"
-  },
-  {
-   "title": "Graphics Editor, Opinion",
-   "employer": "The New York Times",
-   "location": "New York, NY",
-   "link": "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4758007005",
-   "source": "Employer feeds",
-   "description": "The mission of The New York Times is to seek the truth and help people understand the world. That means independent journalism is at the heart of all we do as a company. It\u2019s why we have a world-renowned newsroom that sends journalists to report on the ground from nearly 160 countries. It\u2019s why we focus deeply on how our readers will experience our journalism, from print to audio to a world-class digital and app ... This is an in-office position based in New York and includes regular attendance in the office four days each week. | There may be some flexibility to work remotely per your departmental guidance. | Meet deadlines and adapt quickly to breaking news priorities. | 2+ years of relevant experience. | Experience with web development, including JavaScript, HTML and CSS. | Experience with data analysis, using tools like R or Python.",
-   "link_checked": false,
-   "digest_date": "2026-12-24",
-   "id": "57d972dadf6a"
-  },
   {
    "title": "HEALTH POLICY ANALYST ADVANCED, SPECIAL ASSISTANT (HEALTH POLICY ANALYST ADVANCED)",
    "employer": "State of Maryland - MDH Med Care Prgms - Office of Eligibility Svcs",
@@ -662,6 +384,259 @@
    "link_checked": false,
    "digest_date": "2026-12-25",
    "id": "24ae0bf1a56c"
+  },
+  {
+   "title": "Associate Editor, Think Global Health",
+   "employer": "Council on Foreign Relations",
+   "location": "New York, NY",
+   "link": "https://www.mediabistro.com/jobs/3543898269-associate-editor-think-global-health",
+   "source": "MediaBistro",
+   "description": "Associate Editor, Think Global Health Job in New York, NY at Council on Foreign Relations Associate Editor, Think Global Health Council on Foreign Relations \u00b7 New York, NY, USA \u00b7 Remote \u00b7 24 days ago Pay : $70,000-$77,000/yr Job type : Full Time Save Job Apply on Company Site Associate Editor, Think Global Health Position Summary Think Global Health (TGH) is a CFR-sponsored online magazine that examines the ways ... In its first five years of operation, the site published than 1,500 articles from nearly 1,400 authors, representing 115 countries on six continents, and has attracted 10 million page views. | This full-time position is based in CFR's Washington D.C office on a hybrid basis. | CFRs remote working schedule is subject to change. | At least 3 years of related work experience Strong writing, editing, research, and communication skills.",
+   "link_checked": true,
+   "digest_date": "2026-12-26",
+   "id": "ad4e5e7ecf8c"
+  },
+  {
+   "title": "Videographer/ Video Editor",
+   "employer": "O'Keefe Media Group",
+   "location": "West Palm Beach, FL",
+   "link": "https://jobs.spj.org/job/videographer-video-editor-west-palm-beach-fl-9bc35b2f9aa069a18c3b767f93eaa20eb",
+   "source": "SPJ",
+   "description": "Videographer/ Video Editor in West Palm Beach, FL | Society of Professional Journalists Job Title: Video Editor and Videographer Location: West Palm Beach, FL Reports To: Producer Employment Type: Full-Time, On-Site Expected Travel: 80% About O\u2019Keefe Media Group O\u2019Keefe Media Group is an independent media organization founded by investigative journalist James O\u2019Keefe. OMG produces investigative reporting, undercover ... This position owns the video process from field capture through final delivery, producing compelling long-form investigation stories and short-form digital content under demanding deadlines. | Qualifications Five or more years of professional video editing experience. | Excellent organization, communication, and deadline management skills.",
+   "link_checked": true,
+   "digest_date": "2026-12-26",
+   "id": "db6e0965078f"
+  },
+  {
+   "title": "News Reporter",
+   "employer": "The Real Deal",
+   "location": "Miami, FL (Remote)",
+   "link": "https://www.linkedin.com/jobs/view/4504206987/",
+   "source": "LinkedIn",
+   "description": "",
+   "link_checked": false,
+   "digest_date": "2026-12-26",
+   "id": "9d62a3b5970f"
+  },
+  {
+   "title": "Media Associate",
+   "employer": "FanDuel",
+   "location": "New York Office",
+   "link": "https://www.fanduel.careers/open-positions?gh_jid=8386162",
+   "source": "Employer feeds",
+   "description": "THE POSITION Our roster has an opening with your name on it We are currently looking for a Media Associate to support our Programmatic and Digital Partnerships function, within the digital media practice for our full FanDuel product portfolio. The role will be responsible for managing key channels & relationships for the business across direct buying channels delivering key results against the businesses\u2019 core KPIs. ... The ideal candidate will have experience in digital media, ideally within in-house media functions in high-paced, dynamic environments for industry leading brands. | At least 2 years of experience in digital media buying with hands-on experience working within a DSP. | Experience with brand safety and verification tools such as IAS and DoubleVerify as well as tag management platforms is a plus.",
+   "link_checked": false,
+   "digest_date": "2026-12-26",
+   "id": "da9218c9dde1"
+  },
+  {
+   "title": "Editorial Assistant, Atria Books",
+   "employer": "Simon & Schuster",
+   "location": "Grand Central, Manhattan",
+   "link": "https://www.adzuna.com/details/6020808041",
+   "description": "Simon & Schuster was named to Forbes magazine list of America's Best Mid-Size Employers 2022. Simon & Schuster is a global leader in general interest publishing, dedicated to providing the best in fiction and nonfiction for readers of all ages, and in all printed, digital and audio formats. Its distinguished roster of authors includes many of the world's most popular and widely recognized writers, and winners of the most prestigious literary honors and awards. It is home to numerous well-known \u2026",
+   "source": "Adzuna",
+   "link_checked": false,
+   "digest_date": "2026-12-26",
+   "id": "cd67a648691e"
+  },
+  {
+   "title": "Traffic Anchor/Reporter",
+   "employer": "Hearst Television",
+   "location": "Miami",
+   "link": "https://www.mediabistro.com/jobs/3543898280-traffic-anchor-reporter",
+   "source": "MediaBistro",
+   "description": "Traffic Anchor/Reporter Job in west palm bch, FL at Hearst Television Traffic Anchor/Reporter Hearst Television \u00b7 west palm bch, FL, USA \u00b7 21 days ago National multimedia company reaching 24 million households Job type : Full Time Save Job Apply with MB WPBF 25, the Hearst-owned ABC affiliate serving the West Palm Beach market, is seeking a dynamic Traffic Anchor/Reporter . We're looking for a strong visual ... We're looking for a versatile, enterprising self-starter who works quickly and efficiently under tight deadlines, brings strong live reporting skills and is eager to find compelling ways to tell local stories for both on | Work on different stories and projects while meeting deadlines under pressure. | Must work quickly and efficiently under tight deadlines.",
+   "link_checked": true,
+   "digest_date": "2026-12-26",
+   "id": "06f05fffc682"
+  },
+  {
+   "title": "Digital Producer",
+   "employer": "New York Public Radio",
+   "location": "New York City, NY",
+   "link": "https://jobs.spj.org/job/digital-producer-new-york-city-ny-1e02df1fbe93bef09f851e7469e4c980b",
+   "source": "SPJ",
+   "description": "Digital Producer in New York City, NY | Society of Professional Journalists Digital Producer WNYC & Gothamist newsroom New York Public Radio\u2019s Digital News and Audience team is looking for an organized, creative, and collaborative digital producer. This role is a key part of our newsroom's ambitions to grow our audiences on and off-platform and evolve how we engage with communities we cover. The ideal candidate is a ... This role is based in New York City (or the immediate metro area) and operates in a hybrid capacity.",
+   "link_checked": true,
+   "digest_date": "2026-12-26",
+   "id": "b96cfbf19a67"
+  },
+  {
+   "title": "Business Reporter",
+   "employer": "More Perfect Union",
+   "location": "United States (Remote)",
+   "link": "https://www.linkedin.com/jobs/view/4506179152/",
+   "source": "LinkedIn",
+   "description": "",
+   "link_checked": false,
+   "digest_date": "2026-12-26",
+   "id": "e304db891724"
+  },
+  {
+   "title": "Media Coordinator",
+   "employer": "FanDuel",
+   "location": "New York City",
+   "link": "https://www.fanduel.careers/open-positions?gh_jid=8372490",
+   "source": "Employer feeds",
+   "description": "THE POSITION Our roster has an opening with your name on it We are currently looking for a Media Coordinator to support above-the-line (ATL) media operations for our Sports Marketing team. This role will contribute to campaign strategy, execution, optimization, and reporting across Linear TV, OTT/CTV, OOH, Direct Mail and select direct partnerships. If you have a passion for sports, are interested in media / ... The company is based in New York with US offices in Los Angeles, Atlanta, and Jersey City, as well as global offices in Canada and Scotland. | We have an array of health plans to choose from (some as low as $0 per paycheck) that include programs for fertility and family planning, mental health support, and fitness benefits.",
+   "link_checked": false,
+   "digest_date": "2026-12-26",
+   "id": "20b42e20dd8d"
+  },
+  {
+   "title": "Coordinator, Corporate Communications",
+   "employer": "Fox",
+   "location": "New York City, New York",
+   "link": "https://www.adzuna.com/details/6020897001",
+   "description": "OVERVIEW OF THE COMPANY Fox Corporation Under the FOX banner, we produce and distribute content through some of the world\u2019s leading and most valued brands, including: FOX News Media, FOX Sports, FOX Entertainment, FOX Television Stations and Tubi Media Group. We empower a diverse range of creators to imagine and develop culturally significant content, while building an organization that thrives on creative ideas, operational expertise and strategic thinking. JOB DESCRIPTION We are seeking a Coo\u2026",
+   "source": "Adzuna",
+   "link_checked": false,
+   "digest_date": "2026-12-26",
+   "id": "2ed91a4911ca"
+  },
+  {
+   "title": "Market Curation Editor (Culture)",
+   "employer": "Meridial",
+   "location": "Remote",
+   "link": "https://jobs.spj.org/job/market-curation-editor-culture--e9727b817428bfb0485a248620c66ea0b",
+   "source": "SPJ",
+   "description": "Market Curation Editor (Culture) in US | Society of Professional Journalists About Meridial Meridial places skilled, remote-first professionals into high-trust, high-precision operational roles for leading technology companies. Our teams work as an embedded extension of our clients' own product and operations organizations, holding the same quality bar and the same deadlines. The Opportunity As a Market Curation ... ** Will be removed prior to posting What You'll Do Review a daily queue of system-generated culture markets against a fixed completion deadline. | What We're Looking For 3+ years in entertainment journalism, editorial, social or community management, or a comparable role requiring current subject-matter expertise. | Exceptional written precision under deadline \u2014 able to write unambiguous rules that hold up after the outcome is known.",
+   "link_checked": true,
+   "digest_date": "2026-12-26",
+   "id": "e54417d00af8"
+  },
+  {
+   "title": "Duopoly Reporter, NBC & Telemundo New York",
+   "employer": "NBCUniversal",
+   "location": "New York, NY (Hybrid)",
+   "link": "https://www.linkedin.com/jobs/view/4489948872/",
+   "source": "LinkedIn",
+   "description": "",
+   "link_checked": false,
+   "digest_date": "2026-12-26",
+   "id": "a1f7fec95196"
+  },
+  {
+   "title": "Communications Fellowship - Technology (Spring 2027)",
+   "employer": "Orchestra",
+   "location": "New York, N.Y. or Waltham, MA",
+   "link": "https://job-boards.greenhouse.io/orchestra/jobs/8969797002",
+   "source": "Employer feeds",
+   "description": "ABOUT ORCHESTRA Orchestra is a strategic communications and marketing company built for today\u2019s complex and fragmented world. From decoding audiences to designing bold strategies, Orchestra integrates people, platforms, and stories that stick to help clients build lasting influence. The company offers programs that span from the highest level strategic business counsel through to tactical execution. Orchestra brings ... Hybrid based in New York, NY or Waltham, MA Minimum 3 days per week in-office. | $24/hour This program offers the potential for permanent, full-time employment. | Important Eligibility Requirement To be considered, applicants must have already graduated (or be graduating before the start date) and have prior internship or relevant work experience in their selected practice area.",
+   "link_checked": false,
+   "digest_date": "2026-12-26",
+   "id": "b04ec9204a1d"
+  },
+  {
+   "title": "Community Outreach & Graphics Communications Specialist",
+   "employer": "HNTB",
+   "location": "Grand Central, Manhattan",
+   "link": "https://www.adzuna.com/details/6020843073",
+   "description": "What We're Looking For At HNTB, you can create a career that is meaningful to you while building communities that matter to all of us. For more than a century, we have been delivering solutions for some of the largest, most complex infrastructure projects across the country. With our historic growth, it is an exciting time to join our team of employee-owners. HNTB is seeking an experienced community engagement specialist to join our growing Public Outreach and Communications team within our New\u2026",
+   "source": "Adzuna",
+   "link_checked": false,
+   "digest_date": "2026-12-26",
+   "id": "50ef46f91c8c"
+  },
+  {
+   "title": "Private Credit Reporter",
+   "employer": "Bloomberg",
+   "location": "New York, NY (On-site)",
+   "link": "https://www.linkedin.com/jobs/view/4489658727/",
+   "source": "LinkedIn",
+   "description": "",
+   "link_checked": false,
+   "digest_date": "2026-12-26",
+   "id": "35a2bdd522ce"
+  },
+  {
+   "title": "Public Relations Coordinator (2027 Graduates Apply Here)",
+   "employer": "LaunchSquad",
+   "location": "Remote, or Hybrid SF, NYC, BOS or CHI",
+   "link": "https://jobs.lever.co/launchsquad/252e373c-17c3-4636-91e5-4bbe5fa4218f",
+   "source": "Employer feeds",
+   "description": "LaunchSquad is known for building brands from scratch. Together we create public relations programs for innovative startup and mid-stage technology, consumer lifestyle and media companies like Waabi, Prelude Ventures and On Running. We are looking for a storyteller to join our team. LaunchSquad is working in a flexible, hybrid environment. We are open to remote work candidates for this opportunity. LaunchSquad ... Interest in building a career in public relations and strategic communications Ability to stay organized and achieve goals across competing projects and deadlines Proficient writer and editor Demonstrably strong customer | Account Coordinators are salary, non-exempt and are eligible for overtime pay. | The salary range is $46,000 - $52,000.",
+   "link_checked": false,
+   "digest_date": "2026-12-26",
+   "id": "354278ee0dfe"
+  },
+  {
+   "title": "Community Outreach & Graphics Communications Specialist",
+   "employer": "HNTB Corporation",
+   "location": "New York City, New York",
+   "link": "https://www.adzuna.com/details/6020622474",
+   "description": "What We're Looking For At HNTB, you can create a career that is meaningful to you while building communities that matter to all of us. For more than a century, we have been delivering solutions for some of the largest, most complex infrastructure projects across the country. With our historic growth, it is an exciting time to join our team of employee-owners. HNTB is seeking an experienced community engagement specialist to join our growing Public Outreach and Communications team within our New\u2026",
+   "source": "Adzuna",
+   "link_checked": false,
+   "digest_date": "2026-12-26",
+   "id": "6df713df170c"
+  },
+  {
+   "title": "Newsletter Writer / Content Developer",
+   "employer": "SoTalent",
+   "location": "United States (Remote)",
+   "link": "https://www.linkedin.com/jobs/view/4503851318/",
+   "source": "LinkedIn",
+   "description": "",
+   "link_checked": false,
+   "digest_date": "2026-12-26",
+   "id": "f3be9e96023e"
+  },
+  {
+   "title": "Social Content Editor",
+   "employer": "Dorsia",
+   "location": "New York City, NY",
+   "link": "https://job-boards.greenhouse.io/dorsia/jobs/5326038007",
+   "source": "Employer feeds",
+   "description": "About Us Dorsia is an AI-native hospitality-tech company redefining access to the world's most coveted tables, events, and cultural moments. We give our members exclusive access and our operators unmatched control, visibility, and revenue. We don't just provide access, we create it. Dorsia owns its luxury experiential events end-to-end, from the guest list to production and the technology behind every entrance. ... Backed by $54M from Index Ventures, Invus, Red Sea Ventures, Major Food Group, and MoonPay, we're scaling into our most consequential phase of growth. | 2-5 years of experience writing for social media, publications, or brands, with a portfolio of social copy or published work. | The speed and judgment to manage overlapping deadlines across teams without letting the writing slip.",
+   "link_checked": false,
+   "digest_date": "2026-12-26",
+   "id": "3f67cd94c46a"
+  },
+  {
+   "title": "Paid Media Specialist",
+   "employer": "Clients Blackbox, Inc.",
+   "location": "Miami, Miami-Dade County",
+   "link": "https://www.adzuna.com/details/6020431017",
+   "description": "About Clients Blackbox Clients Blackbox is a performance marketing agency specializing in Meta advertising for Registered Investment Advisors. We help financial advisors grow their practices by generating qualified appointments with high-net-worth prospects. Our proven video sales letter methodology has generated more than $45 billion in AUM pipeline for financial advisors across the country. We operate with a performance-first mindset. Our clients hire us to deliver qualified appointments at a\u2026",
+   "source": "Adzuna",
+   "link_checked": false,
+   "digest_date": "2026-12-26",
+   "id": "0c97b4f74c66"
+  },
+  {
+   "title": "Reporter, Axios Albany",
+   "employer": "Axios",
+   "location": "Albany, NY - Remote",
+   "link": "https://job-boards.greenhouse.io/axios/jobs/8466233",
+   "source": "Employer feeds",
+   "description": "The big picture: Axios is a growth-stage company dedicated to providing trustworthy, essential news in a format that respects readers' time. We're hiring a reporter to cover Albany, NY as part of our growing local news initiative . Why it matters: This reporter will help Albany residents understand what's happening in their own backyards, getting readers smarter, faster on the news, events and local folkways that ... Because this is a remote-optional job posting, this salary range takes into account all possible locations within the United States, but candidates will only be eligible for the salary range for their location. | What Axios brings to the table besides salary:",
+   "link_checked": false,
+   "digest_date": "2026-12-26",
+   "id": "ff3afc8336b6"
+  },
+  {
+   "title": "Reporter, Axios Orlando",
+   "employer": "Axios",
+   "location": "Orlando, FL - Remote",
+   "link": "https://job-boards.greenhouse.io/axios/jobs/8465735",
+   "source": "Employer feeds",
+   "description": "The big picture: Axios is a growth-stage company dedicated to providing trustworthy, essential news in a format that respects readers' time. We're hiring a reporter to cover Orlando as part of our growing local news initiative . Why it matters: This reporter will help Orlando residents understand what's happening in their own backyards, getting readers smarter, faster on the news, events and local folkways that ... Because this is a remote-optional job posting, this salary range takes into account all possible locations within the United States, but candidates will only be eligible for the salary range for their location. | What Axios brings to the table besides salary:",
+   "link_checked": false,
+   "digest_date": "2026-12-26",
+   "id": "414dbf88b22a"
+  },
+  {
+   "title": "Booking Producer, Semafor Video",
+   "employer": "Semafor",
+   "location": "New York, NY",
+   "link": "https://job-boards.greenhouse.io/semafor/jobs/4762565005",
+   "source": "Employer feeds",
+   "description": "Who we are Semafor is a global news platform for an increasingly complex world in which consumers are overwhelmed by too many news sources and unsure what to trust. We are building Semafor to enable world-class journalists to deliver reporting and insights with rigor in journalistic forms that ensure a new level of transparency. Our editors and reporters distill the most important stories from all over in formats ... Run guest logistics for studio, remote, and on-location recordings, including scheduling, travel, tech checks, etc. | What you'll bring 3\u20135+ years booking guests for news, business, or interview-led programming, in video, TV, podcast, or live events. | Organization and follow-through across many bookings, shows, and shifting deadlines at once. | $90,000 - $115,000 annual depending on experience.",
+   "link_checked": false,
+   "digest_date": "2026-12-26",
+   "id": "5b3286b2e429"
   }
  ]
 }
