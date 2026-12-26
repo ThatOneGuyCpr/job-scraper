@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T00:11:07+00:00",
+ "generated": "2026-12-26T10:39:41+00:00",
  "digest_date": "2026-12-26",
  "count": 23,
  "alerts": [],
@@ -29,8 +29,8 @@
    "method": "anchor-scan",
    "kept": 12,
    "found": 12,
-   "new": 2,
-   "final": 2
+   "new": 0,
+   "final": 0
   },
   "Media Job Board": {
    "http": "403",
@@ -44,17 +44,17 @@
    "http": "200",
    "raw": 54,
    "method": "selectors",
-   "kept": 9,
-   "found": 9,
-   "new": 4,
-   "final": 3
+   "kept": 19,
+   "found": 19,
+   "new": 15,
+   "final": 0
   },
   "PRSA": {
    "http": "200",
-   "raw": 52,
+   "raw": 50,
    "method": "selectors",
-   "kept": 2,
-   "found": 2,
+   "kept": 1,
+   "found": 1,
    "new": 0,
    "final": 0
   },
@@ -69,7 +69,7 @@
   },
   "Idealist": {
    "http": "200",
-   "raw": 121,
+   "raw": 119,
    "method": "sitemap",
    "kept": 2,
    "found": 2,
@@ -78,7 +78,7 @@
   },
   "MD State Jobs": {
    "http": "200",
-   "raw": 563,
+   "raw": 557,
    "method": "anchor-scan",
    "kept": 2,
    "found": 2,
@@ -98,17 +98,17 @@
    "kept": 57,
    "note": "51 of 51 company feeds read",
    "found": 57,
-   "new": 28,
-   "final": 8
+   "new": 20,
+   "final": 0
   },
   "Adzuna": {
-   "raw": 847,
-   "kept": 86,
-   "miami_read": 211,
+   "raw": 846,
+   "kept": 93,
+   "miami_read": 212,
    "miami_kept": 10,
-   "found": 86,
-   "new": 70,
-   "final": 5
+   "found": 93,
+   "new": 68,
+   "final": 0
   },
   "USAJobs": {
    "raw": 170,
@@ -125,11 +125,11 @@
    "note": "no new email (4 already read in an earlier run)"
   },
   "LinkedIn": {
-   "kept": 11,
-   "note": "3 new email(s), 11 relevant job(s) out of 13 in the alerts",
-   "found": 11,
-   "new": 22,
-   "final": 5
+   "kept": 0,
+   "note": "no new email (24 already read in an earlier run)",
+   "found": 0,
+   "new": 17,
+   "final": 0
   }
  },
  "newsletters": [
