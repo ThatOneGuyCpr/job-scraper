@@ -267,6 +267,8 @@ def build():
             scored = merge(jobs, json.load(f), on_page())
     except (OSError, ValueError) as e:
         sys.exit(f"FIX scores.json: {e}")
+    if not on_page():
+        alerts.append("Today's list wasn't checked against earlier days, so some jobs may be repeats.")
     day, top = today(), best(scored)
     write_day(day, made, alerts, top)
     when = datetime.fromisoformat(day)

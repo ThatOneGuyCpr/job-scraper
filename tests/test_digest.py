@@ -43,6 +43,8 @@ scores(scores=sc,drop=['r2','r1']); c,o=run('build'); assert c==0,o
 scores(scores={**sc,'r2':{'score':8,'reason':'r','new':True}},extra=[dict(title='2027 Associate Editor, Spectrum',employer='IEEE',location='NYC',source='Study Hall',score=9,reason='q'),dict(title='Role 3',employer='Firm 3 Media',location='',source='Study Hall',score=9,reason='q')])
 c,o=run('build'); assert c==0 and o.count('Left out')==2,o
 d=json.load(open('day.json'))['jobs']; h=open(f'job_digest_{day}.html').read()
+assert not any('earlier days' in a for a in json.load(open('day.json'))['alerts'])
 assert len(d)==15 and h.count('class="job"')==15 and d[0]['id'] and [x['title'] for x in d].count('Role 3')==1
 c,o=run('show'); assert c==0 and 'WARNING: no page history' in o
+scores(scores=sc,drop=['r1','r2']); c,o=run('build'); assert c==0 and any('earlier days' in a for a in json.load(open('day.json'))['alerts']),o
 print('PASS')
