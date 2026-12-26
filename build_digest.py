@@ -3,7 +3,8 @@ DIGEST BUILDER: turns job_results.json plus Claude's scores into the morning's f
 
 The scheduled task downloads this next to job_results.json and runs:
 
-    python3 build_digest.py show        prints today's jobs to score
+    python3 build_digest.py show FILE   prints today's jobs to score. FILE holds the
+                                        page's recent days, so repeats can be skipped
     python3 build_digest.py build       reads scores.json, writes the two files below
     python3 build_digest.py problem "What went wrong"
 
@@ -17,7 +18,7 @@ import hashlib, html, json, re, sys
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
-TOP = 15
+TOP = 15            # the most jobs one day may add to the page and the attachment
 LABELS = [(9, "#1a7a1a", "#e8f4e8", "Excellent match"), (7, "#2a6099", "#e9eff7", "Strong match"),
           (5, "#8a6200", "#faf1de", "Worth a look"), (0, "#8b8794", "#f1f0f3", "Long shot")]
 FIXABLE = ("title", "employer", "location", "deadline")
@@ -33,6 +34,89 @@ def today():
 
 def short_id(text):
     return hashlib.sha1(text.encode()).hexdigest()[:12]
+
+
+# ---- repeats -------------------------------------------------------------
+# The same opening often arrives twice: from LinkedIn and a job board, or from
+# Study Hall and then the employer. The scraper can't catch those, because it
+# never sees newsletter listings or the employer names corrected during scoring.
+# The page holds both, so today's jobs are compared with what's already there.
+
+FILLER = set("the a an of and for in at to inc llc co company corp corporation group usa us".split())
+
+
+def words(text):
+    text = re.sub(r"\([^)]*\)|\b20\d\d\b", " ", (text or "").lower().replace("&", " and "))
+    return {w[:-1] if len(w) > 4 and w.endswith("s") and not w.endswith("ss") else w
+            for w in re.findall(r"[a-z0-9]+", text)} - FILLER
+
+
+VAGUE = words("remote united states hybrid on site new city location not given metropolitan area county office "
+              "florida maryland virginia california texas district columbia or anywhere")
+
+
+def places(text):
+    """The cities in a location. States are left out: Miami and Winter Park are both in Florida."""
+    text = re.sub(r"\bd\.c\.|\bdc\b", "washington", (text or "").lower())
+    text = re.sub(r"\bnyc\b|\bn\.y\.c\.|brooklyn|manhattan|queens", "york", text)
+    return {w for w in words(text) if len(w) > 2} - VAGUE
+
+
+def same_place(a, b):
+    """False only when both name a city and none of them match."""
+    a, b = places(a), places(b)
+    return not a or not b or bool(a & b)
+
+
+def compare(a, b):
+    """"same", "maybe" or "" for two listings."""
+    ta, tb, ea, eb = words(a["title"]), words(b["title"]), words(a["employer"]), words(b["employer"])
+    if not ta or not tb:
+        return ""
+    if ea and eb and ta == tb and (ea <= eb or eb <= ea):
+        return "same" if same_place(a["location"], b["location"]) else "maybe"
+    if not (ea and eb):                         # one of them has no employer listed
+        return "maybe" if ta == tb and len(ta) >= 3 else ""
+    xa, xb = ta | ea, tb | eb                   # "Staff Editor, Intelligencer" at Vox Media
+    small, big = sorted((xa, xb), key=len)      # and "Staff Editor" at Intelligencer
+    return "maybe" if len(small) >= 3 and small <= big and same_place(a["location"], b["location"]) else ""
+
+
+def find_repeat(job, others):
+    maybe = None
+    for o in others:
+        if o["id"] == job["id"]:
+            return "same", o
+        verdict = compare(job, o)
+        if verdict == "same":
+            return "same", o
+        if verdict and not maybe:
+            maybe = o
+    return ("maybe", maybe) if maybe else ("", None)
+
+
+def read_page(path):
+    """The page's earlier days, from the file the database tool saved."""
+    out = []
+    with open(path, encoding="utf-8") as f:
+        for line in f:
+            try:
+                row = json.JSONDecoder().raw_decode(line[line.index("{"):])[0]
+            except ValueError:
+                continue
+            day = row.get("data", row)
+            if day.get("date") and day["date"] != today():
+                out += [{**{k: j.get(k) or "" for k in ("id", "title", "employer", "location")},
+                         "date": day["date"]} for j in day.get("jobs", [])]
+    return sorted(out, key=lambda j: j["date"], reverse=True)
+
+
+def on_page():
+    try:
+        with open("page.json", encoding="utf-8") as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return []
 
 
 def load():
@@ -59,23 +143,40 @@ def load():
     return jobs, news, alerts, data["generated"]
 
 
-def show():
+def show(path=None):
     jobs, news, alerts, made = load()
+    try:
+        page = read_page(path) if path else []
+    except OSError:
+        page = []
+    with open("page.json", "w", encoding="utf-8") as f:
+        json.dump(page, f)
+    if not page:
+        print("WARNING: no page history was read, so repeats from earlier days can't be caught.")
     print(f"DATE {today()} | collected {made} | {len(jobs)} jobs | {len(news)} newsletters")
     for a in alerts:
         print("ALERT:", a)
     for j in jobs:
+        verdict, old = find_repeat({k: j.get(k) or "" for k in ("id", "title", "employer", "location")}, page)
+        if verdict == "same":
+            print(f"SKIPPED, already on the page {old['date']}: {j['title']} | {j.get('employer') or ''}")
+            continue
         print(f"\n[{j['id']}] {j['title']} | {j.get('employer') or 'employer unknown'} | "
               f"{j.get('location') or 'location unknown'} | {j['source']}\n  {j.get('description') or 'No description.'}")
+        if verdict:
+            print(f"  POSSIBLE REPEAT of {old['date']}: {old['title']} | {old['employer']} | {old['location']}")
     for n in news:
         print(f"\nNEWSLETTER {n['source']}: {n.get('subject', '')}\n{n.get('body', '')}")
 
 
-def merge(jobs, picks):
+def merge(jobs, picks, page=()):
     """Collected jobs plus Claude's scores. Refuses to guess when something is missing."""
+    everyone = {j["id"] for j in jobs}
+    jobs = [j for j in jobs if find_repeat({k: j.get(k) or "" for k in ("id", "title", "employer", "location")},
+                                           page)[0] != "same" or j["id"] in picks.get("scores", {})]
     scores, drop, out = picks.get("scores", {}), set(picks.get("drop", [])), []
     known = {j["id"] for j in jobs}
-    stray = (set(scores) | drop) - known
+    stray = (set(scores) | drop) - everyone
     if stray:
         sys.exit(f"FIX scores.json: these ids aren't in today's jobs: {', '.join(sorted(stray))}")
     missing = known - set(scores) - drop
@@ -100,8 +201,35 @@ def merge(jobs, picks):
         if row["deadline"] and not re.fullmatch(r"\d{4}-\d\d-\d\d", row["deadline"]):
             sys.exit(f"FIX scores.json: the deadline for {row['title']} must look like 2027-01-05")
         row.update(score=n, reason=s["reason"])
-    rows = list({r["id"]: r for r, _ in out}.values())
-    return sorted(rows, key=lambda r: -r["score"])
+    # Best first, and a copy with a link beats a newsletter's copy of the same job
+    kept, unsure = [], []
+    for row, s in sorted(out, key=lambda x: (-x[0]["score"], not x[0]["link"])):
+        for where in (page, kept):
+            verdict, old = find_repeat(row, where)
+            if verdict == "same" or (verdict and not s.get("new")):
+                break
+        if verdict == "same":
+            print(f"Left out, already listed: {row['title']} | {row['employer']}")
+        elif verdict and not s.get("new"):
+            unsure.append(f"{row['title']} at {row['employer']} looks like {old['title']} at {old['employer']}")
+        else:
+            kept.append(row)
+    if unsure:
+        sys.exit("FIX scores.json: possible repeats. Drop each one, or add \"new\": true if it's truly a "
+                 "different opening:\n  " + "\n  ".join(unsure))
+    return kept
+
+
+def best(rows, limit=TOP):
+    """The top jobs. When several tie for the last places, favor sources with fewer in."""
+    out, rest = [], sorted(rows, key=lambda r: -r["score"])
+    while rest and len(out) < limit:
+        tied = [r for r in rest if r["score"] == rest[0]["score"]]
+        have = lambda r: sum(o["source"] == r["source"] for o in out)
+        pick = min(tied, key=have)
+        out.append(pick)
+        rest.remove(pick)
+    return out
 
 
 def source_name(s):
@@ -136,12 +264,12 @@ def build():
     jobs, _, alerts, made = load()
     try:
         with open("scores.json", encoding="utf-8") as f:
-            rows = merge(jobs, json.load(f))
+            scored = merge(jobs, json.load(f), on_page())
     except (OSError, ValueError) as e:
         sys.exit(f"FIX scores.json: {e}")
-    day = today()
-    write_day(day, made, alerts, rows)
-    top, when = rows[:TOP], datetime.fromisoformat(day)
+    day, top = today(), best(scored)
+    write_day(day, made, alerts, top)
+    when = datetime.fromisoformat(day)
     page = TEMPLATE
     for k, v in (("{{DATE}}", f"{when:%A, %B} {when.day}, {when.year}"), ("{{COUNT}}", str(len(top))),
                  ("{{SOURCES}}", html.escape(", ".join(dict.fromkeys(source_name(j["source"]) for j in top)))),
@@ -149,7 +277,7 @@ def build():
         page = page.replace(k, v)
     with open(f"job_digest_{day}.html", "w", encoding="utf-8") as f:
         f.write(page)
-    print(f"Wrote day.json with {len(rows)} jobs and job_digest_{day}.html with the top {len(top)}.")
+    print(f"Wrote day.json and job_digest_{day}.html with the best {len(top)} of {len(scored)} new jobs.")
     for a in alerts:
         print("ALERT:", a)
 
@@ -203,7 +331,7 @@ Collected from job boards, company hiring pages and email alerts.</p>
 if __name__ == "__main__":
     what = sys.argv[1] if len(sys.argv) > 1 else ""
     if what == "show":
-        show()
+        show(sys.argv[2] if len(sys.argv) > 2 else None)
     elif what == "build":
         build()
     elif what == "problem" and len(sys.argv) > 2:
