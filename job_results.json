@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-26T23:45:14+00:00",
+ "generated": "2026-12-27T10:44:47+00:00",
  "digest_date": "2026-12-27",
- "count": 24,
+ "count": 25,
  "alerts": [],
  "waiting_in_queue": 80,
  "diagnostics": {
@@ -9,10 +9,13 @@
    "http": "200",
    "raw": 33,
    "method": "selectors",
-   "kept": 5,
-   "found": 5,
-   "new": 0,
-   "final": 0
+   "kept": 6,
+   "found": 6,
+   "new": 1,
+   "final": 0,
+   "dropped": {
+    "outside target areas": 1
+   }
   },
   "IRE": {
    "http": "200",
@@ -27,10 +30,10 @@
    "http": "200",
    "raw": 38,
    "method": "anchor-scan",
-   "kept": 11,
-   "found": 11,
-   "new": 0,
-   "final": 0
+   "kept": 10,
+   "found": 10,
+   "new": 1,
+   "final": 1
   },
   "Media Job Board": {
    "http": "403",
@@ -44,19 +47,19 @@
    "http": "200",
    "raw": 54,
    "method": "selectors",
-   "kept": 19,
-   "found": 19,
-   "new": 15,
-   "final": 3
+   "kept": 13,
+   "found": 13,
+   "new": 12,
+   "final": 0
   },
   "PRSA": {
    "http": "200",
    "raw": 53,
    "method": "selectors",
-   "kept": 10,
-   "found": 10,
-   "new": 7,
-   "final": 3
+   "kept": 11,
+   "found": 11,
+   "new": 6,
+   "final": 0
   },
   "States Newsroom": {
    "http": "200",
@@ -94,21 +97,21 @@
    "page": ""
   },
   "Employer feeds": {
-   "raw": 1321,
+   "raw": 1320,
    "kept": 56,
    "note": "51 of 51 company feeds read",
    "found": 56,
-   "new": 19,
-   "final": 8
+   "new": 11,
+   "final": 0
   },
   "Adzuna": {
-   "raw": 860,
-   "kept": 95,
-   "miami_read": 215,
+   "raw": 845,
+   "kept": 93,
+   "miami_read": 207,
    "miami_kept": 8,
-   "found": 95,
-   "new": 76,
-   "final": 5
+   "found": 93,
+   "new": 73,
+   "final": 0
   },
   "USAJobs": {
    "raw": 170,
@@ -122,14 +125,14 @@
   },
   "Study Hall": {
    "kept": 0,
-   "note": "no new email (4 already read in an earlier run)"
+   "note": "no new email (3 already read in an earlier run)"
   },
   "LinkedIn": {
-   "kept": 10,
-   "note": "3 new email(s), 10 relevant job(s) out of 13 in the alerts",
-   "found": 10,
-   "new": 20,
-   "final": 5
+   "kept": 0,
+   "note": "no new email (24 already read in an earlier run)",
+   "found": 0,
+   "new": 15,
+   "final": 0
   }
  },
  "newsletters": [],
@@ -650,6 +653,17 @@
    "link_checked": false,
    "digest_date": "2026-12-27",
    "id": "c126d183f719"
+  },
+  {
+   "title": "Features Editor @FastCompany",
+   "employer": "Mansueto Ventures",
+   "location": "New York",
+   "link": "https://www.mediabistro.com/jobs/3544138358-features-editor-fastcompany",
+   "source": "MediaBistro",
+   "description": "Features Editor @FastCompany Job in New York City Metropolitan Area at Mansueto Ventures Features Editor @FastCompany Mansueto Ventures \u00b7 New York City Metropolitan Area, USA \u00b7 10 days ago Publisher of Inc. and Fast Company, empowering innovators and entrepreneurs. Pay : $125,000-$170,000/yr Level : Experienced Job type : Full Time Save Job Apply on Company Site ABOUT THE ROLE Fast Company is looking for a Features ... This is a hybrid role and will require weekly in-office presence on Tuesday, Wednesday, and Thursday at our corporate office at 7 World Trade Center, New York, NY. | Salary range: | $125,000 - $170,000 + bonus eligible. | A minimum of 7 years of experience editing business journalism, ideally with an emphasis on tech.",
+   "link_checked": true,
+   "digest_date": "2026-12-27",
+   "id": "71cbe7183f5c"
   }
  ]
 }
