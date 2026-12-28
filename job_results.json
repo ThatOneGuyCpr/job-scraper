@@ -1,10 +1,8 @@
 {
- "generated": "2026-12-27T23:59:42+00:00",
- "digest_date": "2026-12-28",
- "count": 19,
- "alerts": [
-  "Adzuna failed on 4 searches, last status 503."
- ],
+ "generated": "2026-12-28T12:33:01+00:00",
+ "digest_date": "2026-12-29",
+ "count": 21,
+ "alerts": [],
  "waiting_in_queue": 80,
  "diagnostics": {
   "JournalismJobs": {
@@ -14,10 +12,7 @@
    "kept": 6,
    "found": 6,
    "new": 1,
-   "final": 0,
-   "dropped": {
-    "outside target areas": 1
-   }
+   "final": 1
   },
   "IRE": {
    "http": "200",
@@ -34,8 +29,8 @@
    "method": "anchor-scan",
    "kept": 10,
    "found": 10,
-   "new": 0,
-   "final": 0
+   "new": 1,
+   "final": 1
   },
   "Media Job Board": {
    "http": "403",
@@ -49,22 +44,19 @@
    "http": "200",
    "raw": 54,
    "method": "selectors",
-   "kept": 13,
-   "found": 13,
-   "new": 9,
+   "kept": 10,
+   "found": 10,
+   "new": 5,
    "final": 3
   },
   "PRSA": {
    "http": "200",
-   "raw": 54,
+   "raw": 52,
    "method": "selectors",
-   "kept": 11,
-   "found": 11,
-   "new": 6,
-   "final": 2,
-   "dropped": {
-    "outside target areas": 4
-   }
+   "kept": 7,
+   "found": 7,
+   "new": 5,
+   "final": 3
   },
   "States Newsroom": {
    "http": "200",
@@ -106,26 +98,24 @@
    "kept": 56,
    "note": "51 of 51 company feeds read",
    "found": 56,
-   "new": 11,
-   "final": 4
+   "new": 7,
+   "final": 2
   },
   "Adzuna": {
-   "http": 503,
-   "raw": 0,
-   "kept": 0,
-   "miami_read": 0,
-   "miami_kept": 0,
-   "note": "4 of its searches failed",
-   "found": 0,
-   "new": 63,
+   "raw": 814,
+   "kept": 74,
+   "miami_read": 201,
+   "miami_kept": 7,
+   "found": 74,
+   "new": 69,
    "final": 5
   },
   "USAJobs": {
    "raw": 170,
-   "kept": 2,
-   "found": 2,
-   "new": 0,
-   "final": 0
+   "kept": 3,
+   "found": 3,
+   "new": 1,
+   "final": 1
   },
   "Gmail": {
    "note": "logged in on try 1"
@@ -135,290 +125,15 @@
    "note": "no new email (3 already read in an earlier run)"
   },
   "LinkedIn": {
-   "kept": 8,
-   "note": "3 new email(s), 8 relevant job(s) out of 9 in the alerts",
-   "found": 8,
-   "new": 20,
+   "kept": 0,
+   "note": "no new email (24 already read in an earlier run)",
+   "found": 0,
+   "new": 15,
    "final": 5
   }
  },
  "newsletters": [],
  "jobs": [
-  {
-   "title": "Public Relations Assistant",
-   "employer": "",
-   "location": "Miami Beach, FL",
-   "link": "https://jobs.prsa.org/job/public-relations-assistant-miami-beach-fl-609c735f6c413471019b298883eec645b",
-   "source": "PRSA",
-   "description": "Public Relations Assistant in Miami Beach, FL | Public Relations Society of America Company Description Microsoft Corporation is an American multinational technology company with headquarters in Redmond, Washington. It develops, manufactures, licenses, supports and sells computer software, consumer electronics, personal computers, and services. Job Description We are looking to hire a Public Relations Assistant to ... Salary range: | $46000 - $56000 per year. | Close Find Jobs By Category Education Marketing Communications Strategic Communications Public Relations Remote jobs Powered by Web Scribble Solutions , Inc.",
-   "link_checked": true,
-   "digest_date": "2026-12-27",
-   "id": "5834189a45c6"
-  },
-  {
-   "title": "Private Bank - Digital Content Writer and Strategist - Marketing Insights Associate",
-   "employer": "Help One Billion",
-   "location": "New York, NY",
-   "link": "https://jobs.spj.org/job/private-bank-digital-content-writer-and-strategist-marketing-insights-associate-new-york-ny-baf9638d12af6ef398a3bea270757a74b",
-   "source": "SPJ",
-   "description": "Private Bank - Digital Content Writer and Strategist - Marketing Insights Associate in New York, NY | Society of Professional Journalists Job Summary Our industry-leading Insights content is designed to inform and support our clients; help our sales teams acquire, retain and deepen client relationships and serve our Private Bank objectives. You will work closely with our subject matter experts and specialists in ... At least 5 years of experience as a professional content writer/editor, digital copywriter or journalist Strong knowledge of digital content development, including SEO best practices, email marketing and web analytics Fi",
-   "link_checked": true,
-   "digest_date": "2026-12-27",
-   "id": "1d0a44bb6782"
-  },
-  {
-   "title": "Reporter, Axios Tallahassee",
-   "employer": "Axios",
-   "location": "Tallahassee, FL - Remote",
-   "link": "https://job-boards.greenhouse.io/axios/jobs/8465610",
-   "source": "Employer feeds",
-   "description": "The big picture: Axios is a growth-stage company dedicated to providing trustworthy, essential news in a format that respects readers' time. We're hiring a reporter to cover Tallahassee, Florida as part of our growing local news initiative . Why it matters: This reporter will help Tallahassee residents understand what's happening in their own backyards, getting readers smarter, faster on the news, events and local ... Because this is a remote-optional job posting, this salary range takes into account all possible locations within the United States, but candidates will only be eligible for the salary range for their location. | What Axios brings to the table besides salary:",
-   "link_checked": false,
-   "digest_date": "2026-12-27",
-   "id": "03c412423fb8"
-  },
-  {
-   "title": "Staff Writer - Vehicle Service Pros",
-   "employer": "EndeavorB2B",
-   "location": "United States (Remote)",
-   "link": "https://www.linkedin.com/jobs/view/4495745903/",
-   "source": "LinkedIn",
-   "description": "",
-   "link_checked": false,
-   "digest_date": "2026-12-27",
-   "id": "d88c39756a28"
-  },
-  {
-   "title": "Editorial Assistant, Atria Books",
-   "employer": "Simone Development",
-   "location": "New York City, New York",
-   "link": "https://www.adzuna.com/details/6020576744",
-   "description": "Simon and Schuster is looking for an Editorial Assistant for Atria Books. Reporting to two Executive Editors, the responsibilities include reviewing manuscripts; general administrative duties; communicating with authors and agents by phone and email; drafting sales copy; organizing schedules and meetings; sales and category research; and expense tracking. Must be: Reliable, organized, and flexible. Able to work independently, confidentially, and professionally in a fast-paced office environment\u2026",
-   "source": "Adzuna",
-   "link_checked": false,
-   "digest_date": "2026-12-27",
-   "id": "e642ebd86c2d"
-  },
-  {
-   "title": "Assistant Account Executive - Technology Public Relations",
-   "employer": "",
-   "location": "New York City, NY",
-   "link": "https://jobs.prsa.org/job/assistant-account-executive-technology-public-relations-new-york-city-ny-b1195814259949ac6b36a2d71894fea6b",
-   "source": "PRSA",
-   "description": "Assistant Account Executive - Technology Public Relations in New York City, NY | Public Relations Society of America Assistant Account Executive - Technology Public Relations LOCATION: Our East Coast Tech PR team is headquartered in New York, NY. We seek applicants for this AAE role who reside in the metropolitan NYC area . This role requires working in-office 3 days per week + 2 days per week working remotely from ... This is an opportunity to support media relations and implement communications campaigns for clients who are leaders in tech - including those focused on remote work, artificial intelligence, robotics, fintech, sustainab | Self-starter with excellent organizational skills and ability to meet deadlines. | Experience with measurement tools (e.g., Cision, Meltwater) is preferred but optional. | New York, NY #LI-KM1 Available Salary Range:",
-   "link_checked": true,
-   "digest_date": "2026-12-27",
-   "id": "71a416d1dfc0"
-  },
-  {
-   "title": "Writer and Editor - International Multimedia Journalist III",
-   "employer": "United States Agency for Global Media (USAGM)",
-   "location": "Miami, FL",
-   "link": "https://jobs.spj.org/job/writer-and-editor-international-multimedia-journalist-iii-miami-fl-4e6623682c9e10e8f8e7dc20d279470eb",
-   "source": "SPJ",
-   "description": "Writer and Editor - International Multimedia Journalist III in Miami, FL | Society of Professional Journalists Primary Responsibilities: \uf0b7 Writes and produces news and feature content and programming as assigned for use in broadcasts and web and social media \uf0b7 Conducts and writes up interviews for inclusion in his/her assigned stories \uf0b7 Adapts and/or translates content produced in English into native language, as assigned \uf0b7 Versions content produced in native language into English for distribution, as assigned \uf0b7 Participates in the creation and development of regularly scheduled or special radio and/or tv programs and/or web and social media sections, as assigned \uf0b7 Contributes to production elements of programs and content for broadcast and/or web and social media, including fine editing of taped material, as assigned \uf0b7 As assigned, edits and approves copy and content prepared or written",
-   "link_checked": true,
-   "digest_date": "2026-12-27",
-   "id": "f9bc910a3153"
-  },
-  {
-   "title": "Account Executive, Public Relations",
-   "employer": "Inkhouse",
-   "location": "Boston, MA; San Francisco, CA; New York, NY; Seattle, WA, or San Diego, CA",
-   "link": "https://job-boards.greenhouse.io/inkhousehq/jobs/8982379002",
-   "source": "Employer feeds",
-   "description": "ABOUT INKHOUSE Inkhouse is part of Orchestra, a strategic communications and marketing company built for today\u2019s complex and fragmented world. From decoding audiences to designing bold strategies, Orchestra integrates people, platforms, and stories that stick to help clients build lasting influence. The company offers programs that span from the highest level strategic business counsel through to tactical execution. ... This fast-paced, deadline-oriented role will be responsible for driving day-to-day media relations and working effectively as a member of key account teams. | This role is based in our Boston, MA; | Seattle, WA or San Diego, CA office and follows a hybrid work model. | $65,000-$80,000 (commensurate with skills and experience) #LI-KM1 #LI-Hybrid We're part of Orchestra, the first communications company built for today\u2019s media landscape.",
-   "link_checked": false,
-   "digest_date": "2026-12-27",
-   "id": "00d70fef4233"
-  },
-  {
-   "title": "Hockey News, Analysis, and NHL Draft Writers",
-   "employer": "Last Word On Sports",
-   "location": "United States (Remote)",
-   "link": "https://www.linkedin.com/jobs/view/4504462683/",
-   "source": "LinkedIn",
-   "description": "",
-   "link_checked": false,
-   "digest_date": "2026-12-27",
-   "id": "220300897e65"
-  },
-  {
-   "title": "Communications and Fisheries Assistant",
-   "employer": "Atlantic States Marine Fisheries Commission",
-   "location": "State Farm, Arlington County",
-   "link": "https://www.adzuna.com/details/6021604720",
-   "description": "Closing Date: January 18, 2027 Position Summary The Communications & Fisheries Assistant supports the Commission\u2019s communications, fisheries management, administrative, and science programs. This entry-level position focuses on communications, outreach, and stakeholder engagement to build public understanding of and trust in the Commission\u2019s work. Duties Research, draft, and proofread public-facing materials, including articles and educational and outreach materials. Manage social media content\u2026",
-   "source": "Adzuna",
-   "link_checked": false,
-   "digest_date": "2026-12-27",
-   "id": "01e5489afcbe"
-  },
-  {
-   "title": "Account Executive - Technology Public Relations",
-   "employer": "",
-   "location": "New York City, NY",
-   "link": "https://jobs.prsa.org/job/account-executive-technology-public-relations-new-york-city-ny-8a4af941d0c3411fc27881a80ef8343cb",
-   "source": "PRSA",
-   "description": "Account Executive - Technology Public Relations in New York City, NY | Public Relations Society of America Assistant Account Executive - Technology Public Relations LOCATION: New York, NY; Full-time, Direct hire; Hybrid weekly work schedule (2 days in our NYC office + 3 days from home). Qualified applicants must live in the NYC metropolitan area. Our East Coast Technology PR Practice has one opening for either a ... Qualified PR Account Executive applicants will have 2+ years of prior PR agency experience at Tech PR AAE level or above and currently be available for hire. | This role receives a competitive annual salary, discount perks, and our FINN Partners Employee Benefits Package (health, dental, and vision insurance options; | 2 years of prior PR agency experience at a Tech PR AAE or Tech PR AC level or above (working with B2B or B2C technology clients).",
-   "link_checked": true,
-   "digest_date": "2026-12-27",
-   "id": "5ebf34a08cad"
-  },
-  {
-   "title": "CS Editor and Video Journalist Level III",
-   "employer": "United States Agency for Global Media (USAGM)",
-   "location": "Miami, FL",
-   "link": "https://jobs.spj.org/job/cs-editor-and-video-journalist-level-iii-miami-fl-2edc854240ea778ceef6a113ea53a4b0b",
-   "source": "SPJ",
-   "description": "CS Editor and Video Journalist Level III in Miami, FL | Society of Professional Journalists International Multimedia Journalist \u2013 III Plan, shoot, edit, and deliver complex promotional and marketing content for broadcast, digital, and social media platforms. Lead creative development of station image campaigns, program promotions, special event marketing, and brand initiatives. Develop concepts, scripts, storyboards, and production plans that align with organizational goals and audience engagement strategies. Serve as lead videographer and editor for high-profile productions, special projects, and executive communications. Produce high-quality video, audio, motion graphics, and multimedia content using advanced production and editing techniques. Coordinate production schedules, locations, talent, and technical resources to ensure successful project completion. Collaborate with producers,",
-   "link_checked": true,
-   "digest_date": "2026-12-27",
-   "id": "4d6c3286c341"
-  },
-  {
-   "title": "Reporter, Axios Fort Worth",
-   "employer": "Axios",
-   "location": "Fort Worth, TX - Remote",
-   "link": "https://job-boards.greenhouse.io/axios/jobs/8460524",
-   "source": "Employer feeds",
-   "description": "The big picture: Axios is a growth-stage company dedicated to providing trustworthy, essential news in a format that respects readers' time. We're hiring a reporter to cover Fort Worth, Texas as part of our growing local news initiative . Why it matters: This reporter will help Fort Worth residents understand what's happening in their own backyards, getting readers smarter, faster on the news, events and local ... Because this is a remote-optional job posting, this salary range takes into account all possible locations within the United States, but candidates will only be eligible for the salary range for their location. | What Axios brings to the table besides salary:",
-   "link_checked": false,
-   "digest_date": "2026-12-27",
-   "id": "9223fdc93bd0"
-  },
-  {
-   "title": "Commerce Writer, GQ",
-   "employer": "Cond\u00e9 Nast",
-   "location": "New York, NY",
-   "link": "https://www.linkedin.com/jobs/view/4478435038/",
-   "source": "LinkedIn",
-   "description": "",
-   "link_checked": false,
-   "digest_date": "2026-12-27",
-   "id": "0b55d199da96"
-  },
-  {
-   "title": "Junior Web Editor (Remote)",
-   "employer": "Workada",
-   "location": "Jacksonville, Duval County (Remote)",
-   "link": "https://www.adzuna.com/land/ad/6021953578?se=VCwRsYYB8hG2b-p5ZLn6Ew&v=CF720D49C40D047AC72E06DEF40F8F267A10AFA0",
-   "description": "Job Description Remote | Flexible Hours | Contract | Data Labeling \\n Pay Rate: $17/hr (USD) \\n At Workada, we're not just labeling data, we're helping improve the technology people use every day. Our work creates the examples and feedback that make advanced systems more accurate, consistent, and useful. \\n What You'll Do \\n Evaluate outputs from AI models, text, images, video, and documents against detailed criteria. Assess quality, spot errors and inconsistencies, and write clear, well-reason\u2026",
-   "source": "Adzuna",
-   "link_checked": false,
-   "digest_date": "2026-12-27",
-   "id": "fc1d7419cd14"
-  },
-  {
-   "title": "Producer, Vox Video",
-   "employer": "Vox Media",
-   "location": "New York, NY",
-   "link": "http://boards.greenhouse.io/voxmedia/jobs/8396605?gh_jid=8396605",
-   "source": "Employer feeds",
-   "description": "WHO WE ARE Vox candidly shepherds audiences through politics and policy, business and pop culture, food, science, and everything else that matters. Vox is part of Vox Media, the leading modern media company. We guide our audience from discovery to obsession. We inspire essential conversations about what\u2019s now, what\u2019s next, and what\u2019s possible. As a community of journalists and storytellers, business professionals, ... The producer will be expected to pitch, develop and host original video explainers on deadline and produce best-in-class video storytelling that Vox has become known for. | Manage every aspect of video production from start to finish, delivering high-quality results efficiently and on deadline. | 3-5 years of experience in video journalism.",
-   "link_checked": false,
-   "digest_date": "2026-12-27",
-   "id": "742c3288d52e"
-  },
-  {
-   "title": "Commerce News and Deals Writer",
-   "employer": "Dotdash Meredith",
-   "location": "New York, NY",
-   "link": "https://www.linkedin.com/jobs/view/4502012312/",
-   "source": "LinkedIn",
-   "description": "",
-   "link_checked": false,
-   "digest_date": "2026-12-27",
-   "id": "45e9c3159c0d"
-  },
-  {
-   "title": "Proposal Writer (Architectural/ Engineering/ Construction Industry)",
-   "employer": "SOCOTEC",
-   "location": "Coral Gables, Miami-Dade County",
-   "link": "https://www.adzuna.com/details/6020491543",
-   "description": "Job Description The Proposal Writer will develop and coordinate proposals and estimates under the direction of the Proposal Manager. This position is ideal for a self-motivated individual who works well independently and can coordinate multiple proposals through day-to-day interaction with clients and technical team leaders. As a Proposal Writer you will be integral to SOCOTEC\u2019s success, providing a first point of interaction with our clients and defining the services they need. Responsibilitie\u2026",
-   "source": "Adzuna",
-   "link_checked": false,
-   "digest_date": "2026-12-27",
-   "id": "2007c95659fb"
-  },
-  {
-   "title": "Video Producer, America Actually",
-   "employer": "Vox Media",
-   "location": "New York, NY",
-   "link": "http://boards.greenhouse.io/voxmedia/jobs/8387010?gh_jid=8387010",
-   "source": "Employer feeds",
-   "description": "We're hiring a Video Producer to help with production of America, Actually, Vox\u2019s politics podcast hosted by Astead Herndon. This role will wear many hats, and assist with pre-production, video editing, and social video. You'll report to the show's Executive Producer and work daily with the show's producers, Vox's audience team, and our studio and production operations staff. This role is based in New York City and ... What We're Looking For 3+ years of experience in video production, preferably on a news or politics podcast Expert-level understanding of Adobe Suite, with a high-level of expertise in Premiere and knowledge of After Eff | Final salary offered to the candidate selected for the position will be based on factors including but not limited to the candidate's skills and experience.",
-   "link_checked": false,
-   "digest_date": "2026-12-27",
-   "id": "fb6cdf55d793"
-  },
-  {
-   "title": "Reporter - Breaking News (Night Shift)",
-   "employer": "The Epoch Times",
-   "location": "United States (Remote)",
-   "link": "https://www.linkedin.com/jobs/view/4495154503/",
-   "source": "LinkedIn",
-   "description": "",
-   "link_checked": false,
-   "digest_date": "2026-12-27",
-   "id": "1af70dbb444f"
-  },
-  {
-   "title": "Media Strategist, Communications",
-   "employer": "Vera Institute of Justice",
-   "location": "Brooklyn, New York City",
-   "link": "https://www.adzuna.com/details/6021813347",
-   "description": "About the role: The Media Strategist develops and executes communications, brand/reputation, and earned media strategies to raise the profile of the Vera Institute of Justice, Vera Action (an independent but aligned 501(c)(4) organization), and advance policy and advocacy objectives. Working closely with the media team and leadership teams, the Media Strategist identifies and develops compelling stories, conducts weekly proactive pitching, and supports rapid response communications. The Media S\u2026",
-   "source": "Adzuna",
-   "link_checked": false,
-   "digest_date": "2026-12-27",
-   "id": "40fd644ecfc2"
-  },
-  {
-   "title": "Video Journalist, Cinematography (Temporary)",
-   "employer": "The New York Times",
-   "location": "New York, NY",
-   "link": "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4761484005",
-   "source": "Employer feeds",
-   "description": "The mission of The New York Times is to seek the truth and help people understand the world. That means independent journalism is at the heart of all we do as a company. It\u2019s why we have a world-renowned newsroom that sends journalists to report on the ground from nearly 160 countries. It\u2019s why we focus deeply on how our readers will experience our journalism, from print to audio to a world-class digital and app ... You have proven experience crafting news video with high standards for visual aesthetics, extensive experience with studio shoots, lighting in studio and on location, as well as audio equipment. | 4+ years of cinematography experience, including work in a digital or broadcast newsroom. | $113,270.67 \u2014 $136,000 USD Candidate Use of GenAI Tools:",
-   "link_checked": false,
-   "digest_date": "2026-12-27",
-   "id": "9af45f4dfee6"
-  },
-  {
-   "title": "Video Journalist, Shows",
-   "employer": "The New York Times",
-   "location": "New York, NY",
-   "link": "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4759802005",
-   "source": "Employer feeds",
-   "description": "The mission of The New York Times is to seek the truth and help people understand the world. That means independent journalism is at the heart of all we do as a company. It\u2019s why we have a world-renowned newsroom that sends journalists to report on the ground from nearly 160 countries. It\u2019s why we focus deeply on how our readers will experience our journalism, from print to audio to a world-class digital and app ... You have experience in all aspects and stages of video production, bringing strong organizational and communication skills to the process. | Solid camera skills, including lighting techniques in multi-camera environments, remote settings, and video editing abilities are all assets. | This is an in-office position based in New York and includes regular attendance in the office four days each week. | $113,270.67 \u2014 $136,000 USD Candidate Use of GenAI Tools:",
-   "link_checked": false,
-   "digest_date": "2026-12-27",
-   "id": "066ba07499cd"
-  },
-  {
-   "title": "Morning Brew Daily, Producer",
-   "employer": "Morning Brew",
-   "location": "New York, NY",
-   "link": "https://jobs.lever.co/morningbrew/9cfedd2d-1496-4208-8252-aa9c9620ff79",
-   "source": "Employer feeds",
-   "description": "At Morning Brew Inc., we mix what you need to know with our unique brand of wit to attract, and build real relationships with, the next generation of business leaders. We speak to them like people, ensuring they get the context and insight needed to make decisions every day. Loyalty and trust are our most valuable currencies. Whether scrolling, reading, watching, or listening, our audience trusts us for credible, ... This position is based in our New York City HQ and will require you to be in-person Mon-Fri.Great candidates are comfortable working on deadlines in a fast-paced environment and it\u2019s perfect for an enthusiastic producer ",
-   "link_checked": false,
-   "digest_date": "2026-12-27",
-   "id": "c126d183f719"
-  },
-  {
-   "title": "Features Editor @FastCompany",
-   "employer": "Mansueto Ventures",
-   "location": "New York",
-   "link": "https://www.mediabistro.com/jobs/3544138358-features-editor-fastcompany",
-   "source": "MediaBistro",
-   "description": "Features Editor @FastCompany Job in New York City Metropolitan Area at Mansueto Ventures Features Editor @FastCompany Mansueto Ventures \u00b7 New York City Metropolitan Area, USA \u00b7 10 days ago Publisher of Inc. and Fast Company, empowering innovators and entrepreneurs. Pay : $125,000-$170,000/yr Level : Experienced Job type : Full Time Save Job Apply on Company Site ABOUT THE ROLE Fast Company is looking for a Features ... This is a hybrid role and will require weekly in-office presence on Tuesday, Wednesday, and Thursday at our corporate office at 7 World Trade Center, New York, NY. | Salary range: | $125,000 - $170,000 + bonus eligible. | A minimum of 7 years of experience editing business journalism, ideally with an emphasis on tech.",
-   "link_checked": true,
-   "digest_date": "2026-12-27",
-   "id": "71cbe7183f5c"
-  },
   {
    "title": "Account Executive, Health Public Relations",
    "employer": "Finn Partners",
@@ -627,6 +342,237 @@
    "link_checked": false,
    "digest_date": "2026-12-28",
    "id": "1a6040aa0d40"
+  },
+  {
+   "title": "Web Content Developer - RECENT GRADUATE",
+   "employer": "National Transportation Safety Board",
+   "location": "Washington, District of Columbia",
+   "link": "https://www.usajobs.gov/job/897424800",
+   "description": "Grade 11/11. Pay $85447 to $111087. Application deadline 2027-01-07. Applicant Count: This announcement will remain open until the closing date, or when the applicant count is reached, whichever is earlier. The applicant count is the point at which the first 100 applications are received. All applications submitted that day up to 11:59 p.m. Eastern Standard Time on the date the applicant count is reached will be ... communications, digital media, information design, user experience) OR 3 full years of progressively higher-level graduate education leading to such a degree in a related field OR LL.M., if related. | General Arts and Information Series 1001 Two-Grade Interval Positions Overstating your qualifications and/or experience in your application materials or application questionnaire may result in your removal from considera",
+   "source": "USAJobs",
+   "link_checked": false,
+   "digest_date": "2026-12-29",
+   "id": "fa745c6f470e"
+  },
+  {
+   "title": "Marketing / Communications Coordinator",
+   "employer": "Morning Star Fields",
+   "location": "Miami, Florida",
+   "link": "https://www.mediabistro.com/jobs/3543898287-marketing-communications-coordinator",
+   "source": "MediaBistro",
+   "description": "Marketing / Communications Coordinator Job in Miami, Florida, FL at Morning Star Fields Marketing / Communications Coordinator Morning Star Fields \u00b7 Miami, Florida, FL, USA \u00b7 20 days ago Pay : $50,000-$60,000/yr Level : Experienced Job type : Full Time Save Job Apply with MB Morning Star Fields is an innovative Florida-based, Certified Humane, cage-free egg farm committed to sustainable agriculture, animal welfare, ... 2+ years of marketing experience, preferably in consumer packaged goods (CPG), food and beverage, agriculture, or retail industries. | Hands-on experience with Meta Ads Manager and Google Ads, including campaign creation, audience targeting, optimization, and performance analysis. | Experience in website design, development, and content management systems such as WordPress or similar platforms.",
+   "link_checked": true,
+   "digest_date": "2026-12-29",
+   "id": "4cf7e67a3dad"
+  },
+  {
+   "title": "Freelance Writer",
+   "employer": "Switchboard Magazine",
+   "location": "New York, New York (Remote)",
+   "link": "https://www.journalismjobs.com/1694530-freelance-writer-switchboard-magazine",
+   "source": "JournalismJobs",
+   "description": "JournalismJobs.com - Job Listing - Freelance Writer Freelance Writer Switchboard Magazine New York, New York Save Share Facebook Twitter Linkedin Email Date Posted December 27, 2026 Industry Newspapers, Television, Magazines / Publishing, Academia Specialty Not Specified Remote / Telecommute Telecommute Job Status Not Specified Salary Not Specified Description: Switchboard Magazine , which was founded by Emmy ... Commissioned authors receive a $2000 payment to write the story, and the stories will then be actively positioned to film and television producers for potential adaptation opportunities. | A grounded disaster in a remote place ( Leave the World Behind ).",
+   "link_checked": true,
+   "digest_date": "2026-12-29",
+   "id": "6d09aa2959d9"
+  },
+  {
+   "title": "Multimedia Reporter, Space",
+   "employer": "The New York Times",
+   "location": "New York City, NY",
+   "link": "https://jobs.spj.org/job/multimedia-reporter-space-new-york-city-ny-d9a84959239b0558cb20eed3a6705749b",
+   "source": "SPJ",
+   "description": "Multimedia Reporter, Space in New York City, NY | Society of Professional Journalists The mission of The New York Times is to seek the truth and help people understand the world. That means independent journalism is at the heart of all we do as a company. It\u2019s why we have a world-renowned newsroom that sends journalists to report on the ground from nearly 160 countries. It\u2019s why we focus deeply on how our readers ... There may also be flexibility to work remotely per departmental guidance. | 5+ years of experience covering space or science-related topics Experience covering complex subjects with elegance, sensitivity and fairness A portfolio that demonstrates you are well-versed in a range of topics, and hav | $113,270.67 - $136,000 USD Candidate Use of GenAI Tools:",
+   "link_checked": true,
+   "digest_date": "2026-12-29",
+   "id": "4cb29b198fcc"
+  },
+  {
+   "title": "PUBLIC RELATIONS ACCOUNT ASSOCIATE",
+   "employer": "",
+   "location": "New York City, NY",
+   "link": "https://jobs.prsa.org/job/public-relations-account-associate-new-york-city-ny-4ec045d25b88d2257be8dc8bd9b69c74b",
+   "source": "PRSA",
+   "description": "PUBLIC RELATIONS ACCOUNT ASSOCIATE in New York City, NY | Public Relations Society of America Anat Gerstein, Inc. is a full-service communications firm that exclusively works with nonprofit and government organizations that support and enrich the lives of people and communities. We are seeking to fill a role at the account associate level (one to three years of experience). We are looking for a creative, ... high-energy, self-starter who has excellent oral and written communications skills and some experience with traditional and social media. | Strong multi-tasker who thrives on working under tight deadlines. | Experience with managing and building social media accounts. | SALARY $55,000-$70,000 per year, commensurate with experience. | Ability to work fully remote for up to 2 weeks annually; | all other weeks are on a hybrid basis.",
+   "link_checked": true,
+   "digest_date": "2026-12-29",
+   "id": "24e04dabca65"
+  },
+  {
+   "title": "Reporter, Axios Madison",
+   "employer": "Axios",
+   "location": "Madison, WI - Remote",
+   "link": "https://job-boards.greenhouse.io/axios/jobs/8466234",
+   "source": "Employer feeds",
+   "description": "The big picture: Axios is a growth-stage company dedicated to providing trustworthy, essential news in a format that respects readers' time. We're hiring a reporter to cover Madison, Wisconsin as part of our growing local news initiative . Why it matters: This reporter will help Madison residents understand what's happening in their own backyards, getting readers smarter, faster on the news, events and local ... Because this is a remote-optional job posting, this salary range takes into account all possible locations within the United States, but candidates will only be eligible for the salary range for their location. | What Axios brings to the table besides salary:",
+   "link_checked": false,
+   "digest_date": "2026-12-29",
+   "id": "219927f9d0ff"
+  },
+  {
+   "title": "AI Content Creator",
+   "employer": "TechnologyAdvice",
+   "location": "United States (Remote)",
+   "link": "https://www.linkedin.com/jobs/view/4502051176/",
+   "source": "LinkedIn",
+   "description": "",
+   "link_checked": false,
+   "digest_date": "2026-12-29",
+   "id": "a43cb592219d"
+  },
+  {
+   "title": "Media Relations Advisor (DC)",
+   "employer": "Exxon Mobil",
+   "location": "Rosslyn, Arlington County",
+   "link": "https://www.adzuna.com/details/6020192479",
+   "description": "About us For well over a century, ExxonMobil has been at the heart of creating and growing a modern world. We embrace the power and promise of technology, pushing the boundaries of what's possible. For billions around the world, lives are better and last longer because of the innovative problem solving and reliable energy we provide. And when it comes to developing industrial solutions to reduce carbon emissions, ExxonMobil is truly the leader. We don't stop at \"good enough.\" We are committed t\u2026",
+   "source": "Adzuna",
+   "link_checked": false,
+   "digest_date": "2026-12-29",
+   "id": "fa285d359eff"
+  },
+  {
+   "title": "Graphics/Multimedia Editor, News",
+   "employer": "The New York Times",
+   "location": "New York City, NY",
+   "link": "https://jobs.spj.org/job/graphics-multimedia-editor-news-new-york-city-ny-17716b5643efe0ec35d5ba11fc4bf96bb",
+   "source": "SPJ",
+   "description": "Graphics/Multimedia Editor, News in New York City, NY | Society of Professional Journalists The mission of The New York Times is to seek the truth and help people understand the world. That means independent journalism is at the heart of all we do as a company. It\u2019s why we have a world-renowned newsroom that sends journalists to report on the ground from nearly 160 countries. It\u2019s why we focus deeply on how our ... You will execute visual coverage on major breaking stories, producing maps, charts, diagrams and interactive graphics on deadline. | This is an in-office position based in New York City, and includes regular attendance in the office four days each week. | 5+ years of professional experience producing, reporting, or editing visual journalism or news graphics. | Demonstrated experience with data reporting, interface design, and information graphics design.",
+   "link_checked": true,
+   "digest_date": "2026-12-29",
+   "id": "892bff7b4391"
+  },
+  {
+   "title": "Public Relations Specialist",
+   "employer": "",
+   "location": "Bethesda, MD",
+   "link": "https://jobs.prsa.org/job/public-relations-specialist-bethesda-md-d04d8d89e492990ca3086fc8493b71efb",
+   "source": "PRSA",
+   "description": "Public Relations Specialist in Bethesda, MD | Public Relations Society of America About Us: We find strength in teamwork-a better you is a better us BLN24 is an award-winning Management Consulting Firm that supports the U.S. Federal Government in successfully achieving their mission and goals. Our service and solutions delivery start with understanding each client\u2019s end-state, and then seamlessly integrating within ... At least five years of public affairs, public relations, project management, or combined experience. | Experience with project-management and digital-communications tools. | Depending on projects, we allow remote working opportunities so you can always be in the game no matter where you call home. | Close Find Jobs By Category Education Marketing Communications Strategic Communications Public Relations Remote jobs Powered by Web Scribble Solutions , Inc.",
+   "link_checked": true,
+   "digest_date": "2026-12-29",
+   "id": "d6e6c7c59725"
+  },
+  {
+   "title": "Reporter, Axios Milwaukee",
+   "employer": "Axios",
+   "location": "Milwaukee, WI - Remote",
+   "link": "https://job-boards.greenhouse.io/axios/jobs/8465686",
+   "source": "Employer feeds",
+   "description": "The big picture: Axios is a growth-stage company dedicated to providing trustworthy, essential news in a format that respects readers' time. We're hiring a reporter to cover Milwaukee as part of our growing local news initiative . Why it matters: This reporter will help Milwaukee residents understand what's happening in their own backyards, getting readers smarter, faster on the news, events and local folkways that ... Because this is a remote-optional job posting, this salary range takes into account all possible locations within the United States, but candidates will only be eligible for the salary range for their location. | What Axios brings to the table besides salary:",
+   "link_checked": false,
+   "digest_date": "2026-12-29",
+   "id": "89e912f7b375"
+  },
+  {
+   "title": "AI Content Creator",
+   "employer": "SalaryGuide",
+   "location": "United States (Remote)",
+   "link": "https://www.linkedin.com/jobs/view/4503960619/",
+   "source": "LinkedIn",
+   "description": "",
+   "link_checked": false,
+   "digest_date": "2026-12-29",
+   "id": "d4f4dedf4a86"
+  },
+  {
+   "title": "Technical Editor",
+   "employer": "Bridge Defense",
+   "location": "Arlington, Arlington County",
+   "link": "https://www.adzuna.com/land/ad/6019423231?se=rpKv77oC8hG2w8ZCxICazQ&v=08228BE5F66B5ADA0688FFF3F501BB8C0089A276",
+   "description": "Summary: Bridge Defense is seeking a Technical Editor for a full-time salaried position supporting an Intelligence Community partner. With all the information available today, it takes a skilled professional to know how to find, interpret, refine, and communicate the right information to give clients clear and actionable answers. In environments where critical decisions are made every day, organizations need a technical editor and consulting support specialist who can improve the quality, clari\u2026",
+   "source": "Adzuna",
+   "link_checked": false,
+   "digest_date": "2026-12-29",
+   "id": "d9165a35a256"
+  },
+  {
+   "title": "Graphics Editor, Opinion",
+   "employer": "The New York Times",
+   "location": "New York City, NY",
+   "link": "https://jobs.spj.org/job/graphics-editor-opinion-new-york-city-ny-2789db1a6edc28d6c9337c47dd4b6a99b",
+   "source": "SPJ",
+   "description": "Graphics Editor, Opinion in New York City, NY | Society of Professional Journalists The mission of The New York Times is to seek the truth and help people understand the world. That means independent journalism is at the heart of all we do as a company. It\u2019s why we have a world-renowned newsroom that sends journalists to report on the ground from nearly 160 countries. It\u2019s why we focus deeply on how our readers will ... This is an in-office position based in New York and includes regular attendance in the office four days each week. | There may be some flexibility to work remotely per your departmental guidance. | Meet deadlines and adapt quickly to breaking news priorities. | 2+ years of relevant experience. | Experience with web development, including JavaScript, HTML and CSS. | Experience with data analysis, using tools like R or Python.",
+   "link_checked": true,
+   "digest_date": "2026-12-29",
+   "id": "1fe1bbd9180b"
+  },
+  {
+   "title": "Public Relations Coordinator (2027 Graduates Apply Here)",
+   "employer": "",
+   "location": "New York City, NY",
+   "link": "https://jobs.prsa.org/job/public-relations-coordinator-2027-graduates-apply-here-new-york-city-ny-710fd641affe4237b03ae835372803bab",
+   "source": "PRSA",
+   "description": "Public Relations Coordinator (2027 Graduates Apply Here) in New York City, NY | Public Relations Society of America LaunchSquad is known for building brands from scratch. Together we create public relations programs for innovative startup and mid-stage technology, consumer lifestyle and media companies like Waabi, Prelude Ventures and On Running. We are looking for a storyteller to join our team. LaunchSquad is ... working in a flexible, hybrid environment. | We are open to remote work candidates for this opportunity. | Related Jobs 311 Director - City of Richmond, Virginia Confidential Richmond, Virginia Posted December 23, 2026 Senior Director of Strategic Communications Tampa Bay Partnership Tampa, Florida (Hybrid) Posted December 22",
+   "link_checked": true,
+   "digest_date": "2026-12-29",
+   "id": "9bfa6cea3cb3"
+  },
+  {
+   "title": "Content Writer",
+   "employer": "Superworq",
+   "location": "United States (Remote)",
+   "link": "https://www.linkedin.com/jobs/view/4503627012/",
+   "source": "LinkedIn",
+   "description": "",
+   "link_checked": false,
+   "digest_date": "2026-12-29",
+   "id": "f0dca7658c6d"
+  },
+  {
+   "title": "Writer and Editor, Communications",
+   "employer": "U.S. Travel Association",
+   "location": "Washington, Washington, D.C.",
+   "link": "https://www.adzuna.com/land/ad/6018075276?se=rpKv77oC8hG2w8ZCxICazQ&v=91D061B9576BAF32F33C73A1215F533D5DB81609",
+   "description": "Summary: The Writer & Editor, Communications is responsible for originating, writing and editing substantive, issue-based content that advances the U.S. Travel strategic communications priorities. Under the direction of the Senior Director, Communications, this individual translates policy developments, research, economic data and industry issues into clear, compelling content that serves as the foundation for communications across the association\u2019s channels and audiences. This role is central \u2026",
+   "source": "Adzuna",
+   "link_checked": false,
+   "digest_date": "2026-12-29",
+   "id": "03e0bf889542"
+  },
+  {
+   "title": "Editor I, NPR One",
+   "employer": "NPR",
+   "location": "United States (Remote)",
+   "link": "https://www.linkedin.com/jobs/view/4504562323/",
+   "source": "LinkedIn",
+   "description": "",
+   "link_checked": false,
+   "digest_date": "2026-12-29",
+   "id": "f3e3cc4dd7c0"
+  },
+  {
+   "title": "Local Government Reporter, Montgomery County",
+   "employer": "The Banner",
+   "location": "Rockville, Montgomery County",
+   "link": "https://www.adzuna.com/details/6017864465",
+   "description": "Join one of Baltimore's Best Places to Work! About the role: The Banner is looking for an ambitious journalist to cover local government in Montgomery County, Maryland. In this role, you\u2019ll focus primarily on the Montgomery County Council, County Executive office, and the county\u2019s incorporated cities \u2014 Gaithersburg, Rockville and Takoma Park \u2014 while jumping in to help cover breaking news and other assignments as needed. You\u2019ll produce smart, accountability-focused journalism that helps readers \u2026",
+   "source": "Adzuna",
+   "link_checked": false,
+   "digest_date": "2026-12-29",
+   "id": "9cc91a112099"
+  },
+  {
+   "title": "Producer, CNN en Espa\u00f1ol",
+   "employer": "CNN",
+   "location": "Miami, FL",
+   "link": "https://www.linkedin.com/jobs/view/4409098000/",
+   "source": "LinkedIn",
+   "description": "",
+   "link_checked": false,
+   "digest_date": "2026-12-29",
+   "id": "d4aa5f2245cf"
+  },
+  {
+   "title": "Exhibit Content Writer",
+   "employer": "The Exhibit Practice",
+   "location": "Washington, D.C., US",
+   "link": "https://www.adzuna.com/details/6022780847",
+   "description": "The label next to a museum's oldest object has only a few lines, and the curator still has to approve every word. Our Exhibit Content Writer drafts labels like that and takes them through review. You join our planning team at The Exhibit Practice in Huntsville, Alabama, full-time and remote from anywhere in the United States. In the workroom Draft object labels, section texts and introduction panels from the curator's notes Edit texts for length and reading level Track each label through review\u2026",
+   "source": "Adzuna",
+   "link_checked": false,
+   "digest_date": "2026-12-29",
+   "id": "d5b503bde722"
   }
  ]
 }
