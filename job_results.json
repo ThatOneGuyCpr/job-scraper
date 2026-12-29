@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-28T12:33:01+00:00",
+ "generated": "2026-12-29T03:02:02+00:00",
  "digest_date": "2026-12-29",
- "count": 21,
+ "count": 25,
  "alerts": [],
  "waiting_in_queue": 80,
  "diagnostics": {
   "JournalismJobs": {
    "http": "200",
-   "raw": 27,
+   "raw": 33,
    "method": "selectors",
-   "kept": 6,
-   "found": 6,
-   "new": 1,
+   "kept": 7,
+   "found": 7,
+   "new": 3,
    "final": 1
   },
   "IRE": {
@@ -27,9 +27,9 @@
    "http": "200",
    "raw": 38,
    "method": "anchor-scan",
-   "kept": 10,
-   "found": 10,
-   "new": 1,
+   "kept": 11,
+   "found": 11,
+   "new": 4,
    "final": 1
   },
   "Media Job Board": {
@@ -44,19 +44,19 @@
    "http": "200",
    "raw": 54,
    "method": "selectors",
-   "kept": 10,
-   "found": 10,
-   "new": 5,
-   "final": 3
+   "kept": 12,
+   "found": 12,
+   "new": 4,
+   "final": 0
   },
   "PRSA": {
    "http": "200",
    "raw": 52,
    "method": "selectors",
-   "kept": 7,
-   "found": 7,
-   "new": 5,
-   "final": 3
+   "kept": 1,
+   "found": 1,
+   "new": 0,
+   "final": 0
   },
   "States Newsroom": {
    "http": "200",
@@ -69,7 +69,7 @@
   },
   "Idealist": {
    "http": "200",
-   "raw": 119,
+   "raw": 121,
    "method": "sitemap",
    "kept": 2,
    "found": 2,
@@ -78,12 +78,12 @@
   },
   "MD State Jobs": {
    "http": "200",
-   "raw": 557,
+   "raw": 573,
    "method": "anchor-scan",
-   "kept": 2,
-   "found": 2,
-   "new": 0,
-   "final": 0
+   "kept": 3,
+   "found": 3,
+   "new": 1,
+   "final": 1
   },
   "ONA Career Center": {
    "http": "403",
@@ -94,28 +94,29 @@
    "page": ""
   },
   "Employer feeds": {
-   "raw": 1321,
-   "kept": 56,
+   "raw": 1319,
+   "kept": 58,
    "note": "51 of 51 company feeds read",
-   "found": 56,
+   "found": 58,
    "new": 7,
-   "final": 2
+   "final": 1
   },
   "Adzuna": {
-   "raw": 814,
-   "kept": 74,
-   "miami_read": 201,
-   "miami_kept": 7,
-   "found": 74,
-   "new": 69,
-   "final": 5
+   "http": 503,
+   "raw": 703,
+   "kept": 49,
+   "miami_read": 183,
+   "miami_kept": 2,
+   "found": 49,
+   "new": 64,
+   "final": 0
   },
   "USAJobs": {
    "raw": 170,
    "kept": 3,
    "found": 3,
-   "new": 1,
-   "final": 1
+   "new": 0,
+   "final": 0
   },
   "Gmail": {
    "note": "logged in on try 1"
@@ -125,11 +126,11 @@
    "note": "no new email (3 already read in an earlier run)"
   },
   "LinkedIn": {
-   "kept": 0,
-   "note": "no new email (24 already read in an earlier run)",
-   "found": 0,
-   "new": 15,
-   "final": 5
+   "kept": 4,
+   "note": "1 new email(s), 4 relevant job(s) out of 6 in the alerts",
+   "found": 4,
+   "new": 14,
+   "final": 0
   }
  },
  "newsletters": [],
@@ -573,6 +574,50 @@
    "link_checked": false,
    "digest_date": "2026-12-29",
    "id": "d5b503bde722"
+  },
+  {
+   "title": "ADMINISTRATOR II (Administrator for Policy and Program Integration)",
+   "employer": "State of Maryland - MDE - Water and Science Administration (WSA)",
+   "location": "Maryland",
+   "link": "https://www.jobapscloud.com/MD/sup/bulpreview.asp?b=&R1=26&R2=002587&R3=0065",
+   "source": "MD State Jobs",
+   "description": "Job Announcement: ADMINISTRATOR II - State of Maryland Skip to Main Content Menu Menu Maryland.gov Phone Directory State Agencies Online Services ADMINISTRATOR II Administrator for Policy and Program Integration Recruitment # 26-002587-0065 Job details and properties Department MDE - Water and Science Administration (WSA) Date Opened 12/28/2026 11:15:00 AM Filing Deadline 1/11/2027 5:00:00 PM Salary $71,805.00 - ... $113,243.00/year Employment Type Full-Time HR Analyst Shantasia Baker Work Location Baltimore City Go Back Apply View Benefits Introduction The Water and Science Administration (WSA) is the regulatory agency responsible  | Five years of administrative staff or professional work. | Candidates may substitute 30 credit hours from an accredited college or university for each year up to four years of the required experience.",
+   "link_checked": true,
+   "digest_date": "2026-12-29",
+   "id": "3ed0d724e57e"
+  },
+  {
+   "title": "Editor/Reporter",
+   "employer": "Sound Publishing",
+   "location": "Snoqualmie, Washington (Remote)",
+   "link": "https://www.journalismjobs.com/1694540-editorreporter-sound-publishing",
+   "source": "JournalismJobs",
+   "description": "JournalismJobs.com - Job Listing - Editor/Reporter Editor/Reporter Sound Publishing Snoqualmie, Washington Save Share Facebook Twitter Linkedin Email Date Posted December 28, 2026 Industry Newspapers Specialty Not Specified Required Education Bachelor's Degree Remote / Telecommute Telecommute Job Status Full-time Salary $50,000 to $55,000 Description: The Snoqualmie Valley Record is looking for an editor/writer who wants to be the go-to source for what\u2019s happening in Snoqualmie and the surrounding communities, publishing online daily and in print every week. This is a hands-on role. You\u2019ll report, write, edit and plan the paper, with support from colleagues at Sound Publishing\u2019s other King County newsrooms. You\u2019ll work from home and spend plenty of time out in the community. What you\u2019ll do Report and write local news and feature stories, including city government, schools, public safety,",
+   "link_checked": true,
+   "digest_date": "2026-12-29",
+   "id": "592c7700413f"
+  },
+  {
+   "title": "Radio News Anchor/Reporter (Part Time)",
+   "employer": "Hearst Television",
+   "location": "Baltimore, MD",
+   "link": "https://www.mediabistro.com/jobs/3544391091-radio-news-anchor-reporter-part-time",
+   "source": "MediaBistro",
+   "description": "Radio News Anchor/Reporter (Part Time) Job in Baltimore, MD USA at Hearst Television Radio News Anchor/Reporter (Part Time) Hearst Television \u00b7 Baltimore, MD USA \u00b7 10 hours ago National multimedia company reaching 24 million households Pay : $23.07-$24.23/hr Job type : Part Time Save Job Apply on Company Site Hearst-owned WBAL NewsRadio 1090 and FM 101.5 is seeking a versatile journalist to join our award-winning ... The salary range for this position is $23.07 to $24.23 per hour.",
+   "link_checked": true,
+   "digest_date": "2026-12-29",
+   "id": "cb95f939ad91"
+  },
+  {
+   "title": "Editorial & Office Coordinator",
+   "employer": "The Real Deal",
+   "location": "New York City",
+   "link": "https://jobs.lever.co/therealdeal/bdc3c561-1d9a-4aa4-bfee-348fd6cdff64",
+   "source": "Employer feeds",
+   "description": "The Real Deal is seeking a highly organized, proactive, and resourceful Part-Time (3 days a week) Editorial & Office Coordinator to support our editorial operations and oversee the day-to-day administrative needs of our New York City office. The ideal candidate is tech-savvy, detail-oriented, comfortable with hands-on responsibilities, and capable of managing competing priorities in a fast-paced media organization. ... 1\u20133 years of experience in administrative support, office coordination, editorial operations, or a related role.",
+   "link_checked": false,
+   "digest_date": "2026-12-29",
+   "id": "53e045c1cfbc"
   }
  ]
 }
