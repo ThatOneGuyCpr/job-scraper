@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T03:02:02+00:00",
+ "generated": "2026-12-29T11:44:28+00:00",
  "digest_date": "2026-12-29",
  "count": 25,
  "alerts": [],
@@ -7,16 +7,16 @@
  "diagnostics": {
   "JournalismJobs": {
    "http": "200",
-   "raw": 33,
+   "raw": 36,
    "method": "selectors",
-   "kept": 7,
-   "found": 7,
+   "kept": 6,
+   "found": 6,
    "new": 3,
-   "final": 1
+   "final": 0
   },
   "IRE": {
    "http": "200",
-   "raw": 16,
+   "raw": 18,
    "kept": 3,
    "method": "data file",
    "found": 3,
@@ -30,7 +30,7 @@
    "kept": 11,
    "found": 11,
    "new": 4,
-   "final": 1
+   "final": 0
   },
   "Media Job Board": {
    "http": "403",
@@ -44,8 +44,8 @@
    "http": "200",
    "raw": 54,
    "method": "selectors",
-   "kept": 12,
-   "found": 12,
+   "kept": 10,
+   "found": 10,
    "new": 4,
    "final": 0
   },
@@ -78,15 +78,15 @@
   },
   "MD State Jobs": {
    "http": "200",
-   "raw": 573,
+   "raw": 515,
    "method": "anchor-scan",
-   "kept": 3,
-   "found": 3,
-   "new": 1,
-   "final": 1
+   "kept": 2,
+   "found": 2,
+   "new": 0,
+   "final": 0
   },
   "ONA Career Center": {
-   "http": "403",
+   "http": "202",
    "raw": 0,
    "kept": 0,
    "method": "none",
@@ -94,28 +94,27 @@
    "page": ""
   },
   "Employer feeds": {
-   "raw": 1319,
+   "raw": 1321,
    "kept": 58,
    "note": "51 of 51 company feeds read",
    "found": 58,
-   "new": 7,
-   "final": 1
+   "new": 6,
+   "final": 0
   },
   "Adzuna": {
-   "http": 503,
-   "raw": 703,
-   "kept": 49,
-   "miami_read": 183,
-   "miami_kept": 2,
-   "found": 49,
-   "new": 64,
+   "raw": 783,
+   "kept": 60,
+   "miami_read": 189,
+   "miami_kept": 1,
+   "found": 60,
+   "new": 56,
    "final": 0
   },
   "USAJobs": {
-   "raw": 170,
-   "kept": 3,
-   "found": 3,
-   "new": 0,
+   "raw": 164,
+   "kept": 4,
+   "found": 4,
+   "new": 1,
    "final": 0
   },
   "Gmail": {
@@ -126,10 +125,10 @@
    "note": "no new email (3 already read in an earlier run)"
   },
   "LinkedIn": {
-   "kept": 4,
-   "note": "1 new email(s), 4 relevant job(s) out of 6 in the alerts",
-   "found": 4,
-   "new": 14,
+   "kept": 0,
+   "note": "no new email (22 already read in an earlier run)",
+   "found": 0,
+   "new": 8,
    "final": 0
   }
  },
