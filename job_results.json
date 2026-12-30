@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-30T01:23:01+00:00",
+ "generated": "2026-12-30T11:20:49+00:00",
  "digest_date": "2026-12-30",
- "count": 21,
+ "count": 22,
  "alerts": [],
- "waiting_in_queue": 64,
+ "waiting_in_queue": 61,
  "diagnostics": {
   "JournalismJobs": {
    "http": "200",
@@ -11,11 +11,8 @@
    "method": "selectors",
    "kept": 7,
    "found": 7,
-   "new": 5,
-   "final": 2,
-   "dropped": {
-    "outside target areas": 3
-   }
+   "new": 0,
+   "final": 0
   },
   "IRE": {
    "http": "200",
@@ -32,8 +29,8 @@
    "method": "anchor-scan",
    "kept": 11,
    "found": 11,
-   "new": 4,
-   "final": 3
+   "new": 1,
+   "final": 0
   },
   "Media Job Board": {
    "http": "403",
@@ -49,21 +46,17 @@
    "method": "selectors",
    "kept": 10,
    "found": 10,
-   "new": 4,
-   "final": 1,
-   "dropped": {
-    "posting closed": 1,
-    "outside target areas": 2
-   }
+   "new": 1,
+   "final": 1
   },
   "PRSA": {
    "http": "200",
-   "raw": 51,
+   "raw": 50,
    "method": "selectors",
    "kept": 2,
    "found": 2,
-   "new": 1,
-   "final": 1
+   "new": 0,
+   "final": 0
   },
   "States Newsroom": {
    "http": "200",
@@ -85,7 +78,7 @@
   },
   "MD State Jobs": {
    "http": "200",
-   "raw": 523,
+   "raw": 499,
    "method": "anchor-scan",
    "kept": 2,
    "found": 2,
@@ -101,42 +94,42 @@
    "page": ""
   },
   "Employer feeds": {
-   "raw": 1316,
+   "raw": 1317,
    "kept": 57,
    "note": "51 of 51 company feeds read",
    "found": 57,
-   "new": 6,
-   "final": 3
+   "new": 3,
+   "final": 0
   },
   "Adzuna": {
-   "raw": 702,
-   "kept": 42,
-   "miami_read": 173,
-   "miami_kept": 5,
-   "found": 42,
-   "new": 60,
-   "final": 5
+   "raw": 733,
+   "kept": 46,
+   "miami_read": 183,
+   "miami_kept": 4,
+   "found": 46,
+   "new": 53,
+   "final": 0
   },
   "USAJobs": {
-   "raw": 164,
+   "raw": 161,
    "kept": 4,
    "found": 4,
-   "new": 1,
-   "final": 1
+   "new": 0,
+   "final": 0
   },
   "Gmail": {
    "note": "logged in on try 1"
   },
   "Study Hall": {
    "kept": 0,
-   "note": "1 new email(s), full text sent to Claude"
+   "note": "no new email (3 already read in an earlier run)"
   },
   "LinkedIn": {
-   "kept": 9,
-   "note": "3 new email(s), 9 relevant job(s) out of 12 in the alerts",
-   "found": 9,
-   "new": 10,
-   "final": 5
+   "kept": 0,
+   "note": "no new email (22 already read in an earlier run)",
+   "found": 0,
+   "new": 4,
+   "final": 0
   }
  },
  "newsletters": [
@@ -655,6 +648,17 @@
    "link_checked": false,
    "digest_date": "2026-12-30",
    "id": "463315cd86c7"
+  },
+  {
+   "title": "Associate Editor - Bilingual",
+   "employer": "Maryknoll Fathers and Brothers",
+   "location": "Ossining, NY",
+   "link": "https://jobs.spj.org/job/associate-editor-bilingual-ossining-ny-ef73924e51eaf357dedc75a9c4c0fc51b",
+   "source": "SPJ",
+   "description": "Associate Editor - Bilingual in Ossining, NY | Society of Professional Journalists Who We Are: Maryknoll Fathers and Brothers \u2013 also known as the Catholic Foreign Mission Society of America, Inc. \u2013 was founded in 1911 with the support of the Bishops of the United States to be the chief mission outreach of the Catholic Church in the United States. We live and work side-by-side with the poor and marginalized to combat ... A minimum of 3 years of experience as a journalist writing in English and Spanish. | $71,216.00 per year Schedule: | Monday \u2013 Thursday, 8:00am \u2013 5:15pm or Monday \u2013 Friday, 8:30am \u2013 4:00pm Related Jobs Community Reporter, North County Inland inewsource San Diego, California (Hybrid) Posted December 28, 2026 Community News Editor inewsou",
+   "link_checked": true,
+   "digest_date": "2026-12-30",
+   "id": "764640e5ac5c"
   }
  ]
 }
