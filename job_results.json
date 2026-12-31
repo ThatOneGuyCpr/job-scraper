@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-31T01:06:53+00:00",
+ "generated": "2026-12-31T11:39:38+00:00",
  "digest_date": "2026-12-31",
  "count": 15,
  "alerts": [],
- "waiting_in_queue": 60,
+ "waiting_in_queue": 58,
  "diagnostics": {
   "JournalismJobs": {
    "http": "200",
@@ -11,12 +11,12 @@
    "method": "selectors",
    "kept": 7,
    "found": 7,
-   "new": 1,
-   "final": 1
+   "new": 0,
+   "final": 0
   },
   "IRE": {
    "http": "200",
-   "raw": 18,
+   "raw": 17,
    "kept": 3,
    "method": "data file",
    "found": 3,
@@ -29,11 +29,8 @@
    "method": "anchor-scan",
    "kept": 10,
    "found": 10,
-   "new": 1,
-   "final": 0,
-   "dropped": {
-    "outside target areas": 1
-   }
+   "new": 0,
+   "final": 0
   },
   "Media Job Board": {
    "http": "403",
@@ -54,7 +51,7 @@
   },
   "PRSA": {
    "http": "200",
-   "raw": 51,
+   "raw": 52,
    "method": "selectors",
    "kept": 3,
    "found": 3,
@@ -72,7 +69,7 @@
   },
   "Idealist": {
    "http": "200",
-   "raw": 122,
+   "raw": 120,
    "method": "sitemap",
    "kept": 2,
    "found": 2,
@@ -81,7 +78,7 @@
   },
   "MD State Jobs": {
    "http": "200",
-   "raw": 513,
+   "raw": 511,
    "method": "anchor-scan",
    "kept": 2,
    "found": 2,
@@ -97,24 +94,24 @@
    "page": ""
   },
   "Employer feeds": {
-   "raw": 1315,
+   "raw": 1313,
    "kept": 57,
    "note": "51 of 51 company feeds read",
    "found": 57,
-   "new": 3,
-   "final": 2
+   "new": 1,
+   "final": 0
   },
   "Adzuna": {
-   "raw": 649,
-   "kept": 40,
-   "miami_read": 174,
-   "miami_kept": 3,
-   "found": 40,
-   "new": 57,
-   "final": 7
+   "raw": 699,
+   "kept": 45,
+   "miami_read": 186,
+   "miami_kept": 2,
+   "found": 45,
+   "new": 48,
+   "final": 0
   },
   "USAJobs": {
-   "raw": 161,
+   "raw": 160,
    "kept": 4,
    "found": 4,
    "new": 0,
@@ -125,14 +122,14 @@
   },
   "Study Hall": {
    "kept": 0,
-   "note": "1 new email(s), full text sent to Claude"
+   "note": "no new email (3 already read in an earlier run)"
   },
   "LinkedIn": {
-   "kept": 14,
-   "note": "3 new email(s), 14 relevant job(s) out of 17 in the alerts",
-   "found": 14,
-   "new": 14,
-   "final": 5
+   "kept": 0,
+   "note": "no new email (22 already read in an earlier run)",
+   "found": 0,
+   "new": 9,
+   "final": 0
   }
  },
  "newsletters": [
