@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-30T11:20:49+00:00",
- "digest_date": "2026-12-30",
- "count": 22,
+ "generated": "2026-12-31T01:06:53+00:00",
+ "digest_date": "2026-12-31",
+ "count": 15,
  "alerts": [],
- "waiting_in_queue": 61,
+ "waiting_in_queue": 60,
  "diagnostics": {
   "JournalismJobs": {
    "http": "200",
@@ -11,8 +11,8 @@
    "method": "selectors",
    "kept": 7,
    "found": 7,
-   "new": 0,
-   "final": 0
+   "new": 1,
+   "final": 1
   },
   "IRE": {
    "http": "200",
@@ -27,10 +27,13 @@
    "http": "200",
    "raw": 38,
    "method": "anchor-scan",
-   "kept": 11,
-   "found": 11,
+   "kept": 10,
+   "found": 10,
    "new": 1,
-   "final": 0
+   "final": 0,
+   "dropped": {
+    "outside target areas": 1
+   }
   },
   "Media Job Board": {
    "http": "403",
@@ -46,15 +49,15 @@
    "method": "selectors",
    "kept": 10,
    "found": 10,
-   "new": 1,
-   "final": 1
+   "new": 0,
+   "final": 0
   },
   "PRSA": {
    "http": "200",
-   "raw": 50,
+   "raw": 51,
    "method": "selectors",
-   "kept": 2,
-   "found": 2,
+   "kept": 3,
+   "found": 3,
    "new": 0,
    "final": 0
   },
@@ -69,7 +72,7 @@
   },
   "Idealist": {
    "http": "200",
-   "raw": 124,
+   "raw": 122,
    "method": "sitemap",
    "kept": 2,
    "found": 2,
@@ -78,7 +81,7 @@
   },
   "MD State Jobs": {
    "http": "200",
-   "raw": 499,
+   "raw": 513,
    "method": "anchor-scan",
    "kept": 2,
    "found": 2,
@@ -94,21 +97,21 @@
    "page": ""
   },
   "Employer feeds": {
-   "raw": 1317,
+   "raw": 1315,
    "kept": 57,
    "note": "51 of 51 company feeds read",
    "found": 57,
    "new": 3,
-   "final": 0
+   "final": 2
   },
   "Adzuna": {
-   "raw": 733,
-   "kept": 46,
-   "miami_read": 183,
-   "miami_kept": 4,
-   "found": 46,
-   "new": 53,
-   "final": 0
+   "raw": 649,
+   "kept": 40,
+   "miami_read": 174,
+   "miami_kept": 3,
+   "found": 40,
+   "new": 57,
+   "final": 7
   },
   "USAJobs": {
    "raw": 161,
@@ -122,14 +125,14 @@
   },
   "Study Hall": {
    "kept": 0,
-   "note": "no new email (3 already read in an earlier run)"
+   "note": "1 new email(s), full text sent to Claude"
   },
   "LinkedIn": {
-   "kept": 0,
-   "note": "no new email (22 already read in an earlier run)",
-   "found": 0,
-   "new": 4,
-   "final": 0
+   "kept": 14,
+   "note": "3 new email(s), 14 relevant job(s) out of 17 in the alerts",
+   "found": 14,
+   "new": 14,
+   "final": 5
   }
  },
  "newsletters": [
@@ -140,284 +143,17 @@
    "date": "Tue, 29 Dec 2026 19:14:23 +0000 (UTC)",
    "body": "Opps of the Week: The Verge, Semafor, Axios\nAn $800 opportunity to write about AI and small businesses\nDecember 29, 2026\nOpps of the Week: The Verge, Semafor, Axios\nAn $800 opportunity to write about AI and small businesses\nICYMI: Interview with Andrew Cockburn\nOn the latest podcast\nepisode\n, Andrew Cockburn, the Washington editor at\nHarper\u2019s Magazine\n, discussed his reporting on the AI bubble and American foreign policy. The episode is available on\nApple Podcasts\nand\nYouTube\n.\nExposing the AI Bubble & War Machine (Andrew Cockburn)\nNews Opps\nThe Verge\n$800/piece\nCalling for pitches on how AI impacts small businesses.\nThe Verge News and Reports Editor, Meredith Haggerty, shared with Study Hall that she is calling for pitches of reported stories for a package on how AI is changing the landscape for small businesses, artisans and online creators. They want human-centered pieces featuring interviews with business ow...\nDetails and pitch contact here\nThis is just a sample of this week's new opportunities. There are more News listings on the\nopps finder\n.\nDeadline Approaching\nSask Dispatch\n$100 for profiles, short essays, and reviews\nPitches of \"short essays, profiles, and reviews\" on \"grassroots activism, environmental ac...\nSask Dispatch is always calling for pitches of \u201cshort essays, profiles, and reviews\u201d on \u201cgrassroots activism, environmental activism, rural stories, Indigenous rights, arts and culture, economic justice, ecology, gender equity, harm reduction, and more.\u201d \u201cWe welcome pitches from unpublishe...\nDetails and pitch contact here\nThe Argument\n$50,000\nAccepting applications for The Argument Fellowship, a yearlong, full-time program based in...\nThe Argument is accepting applications for The Argument Fellowship, a yearlong, full-time program based in Washington, DC to train early-career opinion journalists. Running from January to December 2027, fellows will report and write on a dedicated beat, co-author the Sunday newsletter, produce mult...\nDetails and pitch contact here\nShort Story, Long\n$150\nAccepting submissions of short stories.\nShort Story, Long is accepting submissions of short stories 2k-8k words long (with the 3,000-5,500 range being preferred). Every published story will be paired with original art, and both writer and artist are each paid $150.Submit through their Submittable page through the end of 2026.Here's more i...\nDetails and pitch contact here\nCNBC International\n$1,500 SGD per month\nHiring a News Editorial Intern based in Singapore for a 6-month internship from January-Ju...\nCNBC International is hiring a News Editorial Intern based in Singapore for a 6-month internship from January to June to provide support to show production teams. They will cut videos, build graphics, write scripts, and manage teleprompters for live programming. Candidates should be university stude...\nDetails and pitch contact here\nInternational Consortium of Investigative Journalists\n$100,000-$120,000\nHiring a Unit Head based in Washington, DC to build and run a new investigative unit.\nThe International Consortium of Investigative Journalists is hiring a Unit Head based in Washington, DC to build and run a new investigative unit that will identify and analyze cross-border stories from around the world. The role involves recruiting and managing a team of journalists, identifying da...\nDetails and pitch contact here\nAssociated Press\n$55,349.32-$88,197.20\nHiring a Sportswriter based in Miami, FL\nThe Associated Press is hiring a Sportswriter based in Miami, FL to cover the Dolphins and women\u2019s sports while contributing to general assignment reporting. They will produce first-rate coverage of the Miami Dolphins, break news about women\u2019s sports, and jump into national sports stories. Candi...\nDetails and pitch contact here\nSemafor\n$140,000 to $180,000\nHiring a Washington Editor based in Washington, DC\nSemafor is hiring a Washington Editor based in Washington, DC, to lead fast-paced political and government coverage. They will assign, write, and edit daily stories and newsletter items, manage longer-term editorial projects, coordinate cross-beat reporting, and help plan and moderate live journalis...\nDetails and pitch contact here\nSemafor\n$130,000 to $200,000\nHiring a Tech Editor based in San Francisco, CA\nSemafor is hiring a Tech Editor based in San Francisco, CA to edit and lead coverage of major technology and AI stories. They will edit high-profile scoops and analysis, lead the production of daily tech briefings, coordinate coverage across the global newsroom, and develop story distribution strate...\nDetails and pitch contact here\nSemafor\n$150,000-$200,000\nHiring a Senior Editor, Business and Finance, based in NYC\nSemafor is hiring a Senior Editor, Business and Finance, based in NYC to edit major stories and help lead coverage of global finance, including private investing, hedge funds, banking, deals, and private equity. They will edit scoops and analysis, oversee the business and finance briefings, coordina...\nDetails and pitch contact here\nAxios\n$150,000-$200,000\nHiring a Politics Enterprise Editor based in Washington, DC\nAxios is hiring a Politics Enterprise Editor based in Washington, DC to set the agenda for its political coverage and develop distinctive, high-impact enterprise journalism. They will generate original story ideas, work with reporters to land major scoops, and identify opportunities for collaboratio...\nDetails and pitch contact here",
    "digest_date": "2026-12-30"
+  },
+  {
+   "source": "Study Hall",
+   "subject": "Study Hall Wrapped",
+   "id": "<E0MsJzLsRN2tHJtTGWiQlQ@geopod-ismtpd-98>",
+   "date": "Wed, 30 Dec 2026 19:56:00 +0000 (UTC)",
+   "body": "Study Hall Wrapped\nCheck out this great work from our community!\nDecember 30, 2026\nStudy Hall Wrapped\nCheck out this great work from our community!\nWelcome to Study Hall Wrapped: a compilation of work from our community! Thank you to everyone who has submitted their work. It was great to go through all of these features, books, and podcasts! If you haven\u2019t yet, please subscribe to Study Hall\u2019s YouTube\nchannel\n, and check out the latest\nepisode\nof the Study Hall podcast.\nCongrats everyone on a fantastic 2026!\nSome submissions have been edited and condensed for clarity\nBarry Rueger\n\u201cThe\nstory\nthat I really loved this year was about learning to fly gliders while in England. Signing up for these lessons, while my wife Susan was working on an Mphil degree at Cambridge University, was out of character for me, but ultimately fulfilled a lifelong dream, and reminded me of the value of caring for myself. More or less directly from that experience I have registered for a proper creative writing major, with the goal of finally earning a degree, and perhaps also refining by grammar.\u201d\nPete Croatto\n\"When I reviewed movies regularly some 15 years ago, I compiled my top-10 list with equal parts elation and dread. I always wondered if others felt the same way in cramming in screenings and begging publicists for screeners, so I was thrilled that\nPoynter\ngreen-lit my pitch. The reporting reminded me of the joy and nervousness I once felt and why I'm happy to be writing these kinds of pieces. P.S.: Study Hall was hugely helpful when I placed a call for sources on the list serv\u2014Edwin Arnaudin and Ilana Masad were terrific.\"\nSteven Friedlander\n\u201cMy recent feature for\nHyperallergic\nexplores the work of Knoxville artist Lauren Farkas, whose inventive, multimedia maps of the city\u2019s monthly First Friday art walk function as both works of art and practical navigational tools. Beyond examining Farkas\u2019s artistic process, the piece considers how her work makes Knoxville\u2019s increasingly diverse arts landscape more accessible. At its heart, the article explores the intersection of art, geography, and community\u2014and the capacity of an individual artist to change how people experience their city.\u201d\nChrista Miller\n\u201cIn August my\ntwo-part\ninvestigation\nabout a wrongful CA conviction was published.The case unfolded in ways that underpin some of what we're currently seeing on the national stage, including what\nRolling Stone\n's\nJack Crosbie called\n\"no real burden of proof\" to back up authorities' claims about suspects. It highlights\nhow easy it is\nto get swept away on a rip current of false and untrustworthy memories, cognitive biases, bad-faith lies, and shifting narratives, especially for people who live precariously due to mental illness, economic instability, and other challenges.I also wrote a post about it at my own\nsite\n.\u201d\nJulie Kliegman\n\u201c\nFinding Ren\u00e9e Richards: The Groundbreaking Story of Tennis\u2019s Trans Pioneer\nis the first journalistic biography of Ren\u00e9e Richards, the transgender woman tennis player who successfully sued for her right to compete in the 1977 U.S. Open women\u2019s draw. Through extensive interviews \u2014 with Richards, now 92, and those in her orbit \u2014 as well as archival research, I juxtaposed her legacy against the backdrop of today\u2019s attacks on trans athletes. It\u2019s made all the more complicated by Richards\u2019s change of heart on the matter: She no longer believes most trans girls and women should compete alongside cisgender girls and women.\u201d\nChristine Grimaldi\n\u201cI published my essay \"\nNarrative Arc of No One's Gumara\n\" in\nThe Offing\nin March. I have since toggled between wishing not to be perceived for it, since the writing style is \"erotic,\" and sharing it occasionally on Bluesky where I just don't get engagement like I did on Twitter. I am really proud of the essay\u2014it took me 15 years to write it right, and the erotic belies the real meaning: the tension I used to feel between journalism, which I considered a trade, and writing, an \"art.\" I hope other reporter-writers can identify with how I learned (the hard way) that the trade and the art can find peace with each other and even work together.\u201d\nSuzanne Paola\n\u201cAs soon as I began reading around in the Epstein files I\nrealized\nthat the financier's eugenic obsessions were falling to the wayside of the many other terrible things he was responsible for. And of course what you dehumanize you can abuse. It proves eugenic\nthinking\nis still very much with us, and flourishing amongst a set of the very rich.\u201d\nMark Yarm\n\u201cThis year, I did three very fun pieces for\nThe\nNew Yorker\n's Talk of the Town. For\nthe most recent one\n, I went horseback riding (my first time!) with Lisa Hanawalt, the production designer for\nBoJack Horseman\nand author of\nI Can't Stop Thinking About Horses and Sex\n. If you'll allow me to brag for a moment, I got this amazing note from the story's fact checker: \"I'm not sure I've ever said this before but: I've got nothing. No notes, no changes. A perfect game!\" Links to my other two Talk stories from 2026 are\nhere\n.\u201d\nAlessandra Bergamin\n\u201cFor\nXtra\nmagazine, I wrote about the killing of Kai Sorem \u2014 a 26-year-old activist from the Seattle area who had traveled to the Philippines to volunteer alongside marginalized farming communities. Her killing, at the hands of the Philippines military, showed not only how social movements are deeply linked but the additional challenges that LGBT environmental defenders face in the field.\u201d\nBenjamin Swift\n\u201cFor\nThe New York Times\n, I\nreported on\nthe shadowy political operator who brought MAGA to Latin America along with colleagues Genevieve Glatsky, David C. Adams, and Mar\u00eda Silvia Trigo. The piece involved months of reporting, dozens of interviews, and tracking down current and former government officials. Though Fernando Cerimedo's pregnant ex-girlfriend was shot back in August, I think the piece still lends insight into Trump's growing sway in Latin America.\u201d\nTobias Carroll\n\u201cMy book about the horror film\nKill List\nwas published as part of Bloomsbury Academic's Timecodes series! The series takes a minute-by-minute approach to different films (as well as one episode of\nTwin Peaks: The Return\n), and I was thrilled to be able to contribute to it. Earlier this year, Repeater Books published Ben Wheatley and Amy Jump's screenplay for the film, and I'm hoping that an uptick in\nKill List\n's bookshelf presence can get more people talking about this wonderfully unsettling movie.\u201d\nSophie Brookover\n\u201cAs a lifelong museum enthusiast, I was thrilled when my editor at\nFunworld\n, a trade journal for the attractions industry, accepted my pitch about what big museums can learn from their niche siblings. The resulting piece, \"\nTiny But Mighty: The Impact of Small Museums\n\", draws on interviews with staff at Philadelphia's Mutter Museum, the National Mustard Museum in Wisconsin, England's Museum of English Rural Life, and the Tenement Museum on Manhattan's Lower East Side. Staff in the museums' research, interpretation, marketing, and curation teams were so generous and forthcoming in their conversations with me -- they made it easy to write something substantive about the intrinsic, social, and cultural value of pursuing ultra-specialized interests.\u201d\nIlana Masad\n\u201cReality TV is an escape for many of us, but it's also a series of rich texts worthy of consideration. This year, my co-editor Stevie Seibert Desjarlais and I published\nHere for All the Reasons: Why We Watch The Bachelor\n,\nan anthology of essays that ask why so many of us keep coming back to one of the ur-texts of modern reality TV. Fun, funny, and also full of wisdom from our incredible contributors (including\nLove to See It\n's Emma Gray and Claire Fallon and critically acclaimed authors like Prisca Dorcas Mojica Rodr\u00edguez, Samantha Allen, Carolyn Hyunh, and many more), it's the perfect holiday read for you or your reality TV-obsessed loved one!\u201d\nRen\u00e9e Lynn Reizman\n\u201cHere\u2019s a\npiece\npublished back in January, which won best literature feature at the national arts & entertainment journalism awards earlier this month. I wrote this feature on the younger generation of cowboy poets in Los Angeles. Moseying into the scene as a writer and earnest fan was a peak journalist moment for me, and shows how important it is for publications to keep supporting stories often deemed \u2018too niche\u2019 for wide audiences.\u201d\nMonya De\n\u201cA\nreview\nof a language fan's dream play, English. In which one of the stars turned out to be someone I had been a fit model for on TV. Only in LA!\u201d\nRea McNamara\n\u201cI'm happy with how this piece turned out;\nHyperallergic\npublished it in August. It's a profile of the Korean conceptual artist Kimsooja, revisiting her first North American solo exhibition, mounted in Toronto nearly 30 years ago. By speaking with her about her recent MOCA survey\u2014and conducting archival research about her previous show\u2014I traced how that show and the place-based connections she made on her last visit to the city have shaped her career today.\u201d\nLygia Navarro\n\u201cReporting this investigative\npiece\non disability accommodation denials in Canadian academia was intense, and involved careful negotiation of anonymity with sources afraid of losing their jobs for speaking out about being denied legally-protected accommodation. I interviewed students, professors and university staffers about the lengths they'd gone to trying to get schools to provide accessibility -- battles that were often in vain. Afterwards, I heard from student and instructor readers worldwide with similar experiences who said they felt seen. As a disabled journalist, reporting on injustices faced by disabled folks can be trying, but I know I was able to get a much deeper view into the story because of my cultural competence from belonging to the disabled community.\u201d\nAlejandra O'Connell-Domenech\n\u201cThe\narticle\nwas published in National Geographic's animals section in early December and is about how spiders use the Earth's atmosphere electric fields to travel long distances. Scientists have been trying to figure out how spiders use their webs to travel for at least 200 years. Aristotle noticed spiders floating in the air on silk webs and Charles Darwin noted it in the diary he kept on the HMS Beagle. Seeing the article go up on the site was a great way to finish out the year.\u201d\nConor Crockford\n\u201cI\npublished\nmy second collection\nWith One's Own Eyes\nwith Moonstone Press.\u201d\nKayla Clough\n\u201cI'd love to submit a podcast I produced this October for ESSENCE's Black Women In. The episode, \"\nWhy Stepping Back Is Essential With Anifa Mvuemba\n,\" hosted by Rechelle Dennis, explores Anifa's journey as a Black woman founder. She emphasizes why it's okay to \"rest\" and put yourself first, even when you're at the top of your game after 15 years in the fashion industry. Anifa also reflects on being named ESSENCE's Entrepreneur of the Year and why being celebrated by her community feels \"empowering.\"\nAli M Latifi\n\u201cI saw the listing from\nPlayboy\nasking for stories about what masculinity means in different parts of the world. I thought pitching from Afghanistan would be fun, but unlikely. To my surprise, they picked it up. I had to report a little covertly and anonymize all the sources because of the outlet, but it was still pretty cool to say I had a\nstory\nin\nPlayboy\n.\u201d\nLynn Hallarman\n\u201c\nA Long Island doctor\nonce treated 9/11 responders who were dying. Now she\u2019s a reporter and trying to figure out why the illnesses haven\u2019t stopped.\u201d\nBlane Bachelor\n\u201cIn 2026, I had the privilege of working on one of the most challenging \u2014 and fulfilling \u2014 projects of my career: writing\n100 Haunts of a Lifetime: The World's Ultimate Supernatural Destinations\nfor National Geographic (available for pre-order). A 400-page book scheduled for publication on August 10, 2027 (just in time for spooky season!), the project allowed me to deep dive into two of my longtime passions \u2014 travel writing and all things spooky, scary, or mysterious. The result serves up something for every thrill seeker, from graveyards that give you goosebumps to truly terrifying caves, forests, and even a remote French ch\u00e2teau.\u201d\nYael Grauer\n\u201cI loved this\npost\nbecause it was the first thing I wrote after getting laid off from Consumer Reports, and I love The Verge so much and have always wanted to write for them. Then they got these great zombie drawings... I felt like I was learning about the implications of vibecoding along with the audience I was writing for, so it was great to have such solid sources. It's been interesting to watch their predictions play out.\u201d\nColin Hanner\n\u201cOld Joliet Prison has found a second life as a museum, a haunted house and, most recently, a ballpark, while Stateville, the prison built to replace it, is coming down. I spoke with more than a dozen people about who gets to shape the site's history, and whether a place can entertain visitors and still be honest about what happened there. The\nstory\ngrew out of the past few years I've spent working with men and women inside three Illinois prisons, including Stateville before it was largely emptied in late 2024.\u201d\nAndrew Rosenblum\n\u201cThanks to answering an open pitch call I saw on Study Hall, I published a\nfeature\nfor the MIT Technology Review this fall on how DARPA has invested tens of millions of dollars to invent \"fake blood\" -- transfusion products that are shelf-stable and either fully or partially synthetic. At a conference, a scientist told me that after a mass casualty event, enlisted personnel line up to give blood. That's because blood is hard to preserve in a way that keeps its components usable, even with refrigeration or freezing. The military science will benefit civilian medicine as well -- only 1-2% of our ambulance systems allow for transfusion products onboard, leading to about 10,000 preventable deaths in the U.S. each year.\u201d\nSara Kaye Larson\n\u201cWe celebrated America's 250th birthday by uncovering the lesser-known stories of all the intrepid women that fearlessly contributed to the country's revolutionary era. From saving ol' George Washington with sustenance to espionage to radical thought leaders, these are women everyone should get to know. My co-host Joanna Vantaram and I were aware of all of the conflicted feelings people were having around\nAmerica's 250\n. So we chose a topic that was a reminder of the gumption, grit, and formidability of women in America.\u201d\nLola Rosario Aponte\n\u201cMy\nop-ed\nis a cultural critique piece seeking to draw awareness to the broader context of toxic masculinity and the HERstory of beauty pageants on the Caribbean island archipelago.\u201d\nJordan Gass-Poor\u00e9\n\u201cFor\nThe Margin\n, Jordan Gass-Poor\u00e9 and Helina Selemon exposed the deadly consequences of inadequate cooling access in New York City, showing how unaffordable air conditioning and unequal heat protections leave Black residents disproportionately vulnerable to extreme summer temperatures.\u201d\nAmy Omar\n\u201cI'd like to\nmy narrative nonfiction piece in The Markaz Review. I contributed to the issue themed around \"Mother Tongue\". The piece is about the repercussions resulting from a severance of cultural ties (mother tongue) and how that can manifest in physical ailments.\u201d\nJulia Scott\n\u201cWith all the bad news circulating about the struggles of new college grads trying to find work, there is a bright spot in the skilled trades. A lot of youths find their way there by entering skills competitions for fun. These skills contests are a little-known subculture in the U.S. that are helping set kids up for AI-proof careers. I profiled three such students in\nThe Guardian\n.\n\u201d\nDeborah Copperud\n\u201cMy new\npodcast\n, Read Minnesota Books, was an impulse project born out of my anger at the federal occupation and my frustration at major media outlets reducing book coverage. Turns out, I really enjoy interviewing authors, expanding my own reading list, and highlighting Minnesota literary culture. I released over thirty episodes this year and I have lots of fun interviews planned for 2027.\u201d\nRebecca Bratburd\n\u201cFor\nQuiltfolk\nmagazine, which covers quilt culture in America, I wrote about Michelle Vincent. \u201cIt\u2019s just as important for boys to know how to sew as girls,\u201d Michelle Vincent said\u2014and in her Springfield, Missouri home, those words shape far more than quilts. As she balances a thriving longarm business with raising four sons, sewing is a way to teach creativity and self-reliance, and, perhaps most importantly, create space for the conversations that matter most. This story explores how one family is stitching together practical skills, lasting memories, and a love of quilting that will carry into the next generation.\u201d\nEkemini Ekpo\n\u201cFor\nThe Brooklyn Rail\n,\nI wrote a review of Saidiya Hartman's \"Minor Music at the End of the World,\" which ran at the Brooklyn Academy of Music for a single weekend in December. Hartman's theatrical work builds upon three essays, which she also wrote, in service of imagining \u201cthe possibility of Black life at the end of the world.\u201d My essay explores the messy work of making \"a play out of no play.\"\nDevin Pope\n\u201cI'm particularly proud of my feature that ran in the first issue of\nTomato Tomato\n,\nAlicia Kennedy's new magazine that publishes food writing about culture. My article,\nInventing a New Thing\n, is about how four food writers (Hannah Selinger, Julia Turshen, Adam Roberts, and Mark Kurlansky) turned to fiction and why this is great news for readers.\u201d\nBrittany Kooienga\n\u201cTwo things seemed to be everywhere in pop culture this year:\nHeated Rivalry\nand divorce. I wanted to explore what happens when the two collide, and tell the stories of the women who found one through the other. For some women, watching Shane and Ilya\u2019s fictional love story became an unexpected catalyst for reevaluating their own marriages \u2014 and ultimately walking away. It was a story about the power of pop culture to hold up a mirror to our real lives, sometimes revealing things we weren't ready to see. My\nSeptember feature for ELLE magazine\nwent viral upon publication, sparking intense online conversation, discussion on talk shows (including\nToday Australia\n), think pieces examining the phenomenon, and even a social media boost from\nHeated Rivalry\nauthor Rachel Reid herself.\u201d\nLily Goldberg\n\u201cWhen Dolly Parton passed this summer, I got a message from my editor asking if I'd like to be an \"understudy\" for writing her Afterword, the Pitchfork version of an obituary considering an artist's life and music. I ended up writing a \"\nSaturday Track\n,\" our shorter version of Pitchfork's classic Sunday Review, about \"I Will Always Love You\"\u2014a classic love song that I interpreted as an assertion of autonomy. It was an honor to pay tribute to Dolly!\u201d\nDeepti Kannapan\n\u201c\nFire's Ally\nis a fantasy climate-fiction with queer characters, sci fi elements, and coming of age themes. It is cozy-adjacent but has high stakes. You'll like it if you like deep, immersive world-building and political intrigue.\u201d\nAndrea Javor\n\u201cOne of my proudest writing accomplishments of 2026 was making my debut in the\nNew York Times\nwith a reported\npiece\nfor Well about the benefits and safety of dry needling. This assignment stretched me as a writer, challenging me to dig into scientific research, develop my skills interviewing medical experts and translate complex information into accessible prose. I\u2019m particularly proud of how much I learned about the craft of reporting in the process.\u201d\nAndrea Cooper\n\u201cFor\nThe Guardian\n, I reported on the growing number of Jewish people in the U.S. who are seeking purpose and community through farming. Though Jews have been farmers since ancient times, there's a renewed interest among Jews in farming as an expression of their religion, culture or values. Farmer Wendy Rhein, featured in the story, said she feels \u201cmore self-aware, more confident, more alive and whole as a human being here, doing this, than I ever felt living in Manhattan \u2026 This way of life \u2013 attaching yourself to land and animals and seasonality \u2013 is a constant sense of joy.\u201d\nMatthew King\n\u201cThis summer, I launched the independent podcast\nTalking Trash\n, a hybrid narrative interview show about the waste upstream of the household bin: coal ash, forever chemicals, garbage ships, abandoned skyscrapers. The project grew from a decade writing about waste in essays and reported pieces, and I developed it through Stony Brook University's podcast incubator. The first seven episodes take on the largest industrial disaster in U.S. history and the workers who cleaned it up, a banned pesticide still in the soil of the West Indies, a ghost ship of Philadelphia garbage no port would take, a Belfast poet's decade working night shifts in a plastics factory, and more. Spotify named it a Breakout Show of 2026.\u201d\nJanine Parkinson\n\u201cAs a student pilot in Santa Monica who dreams of owning a plane, I worked through every scheme to get one for free, the lottery, $100 raffles, a wealthy long-lost uncle, a disgruntled retiree, and a haunted, sun-faded airplane in the southeast parking area at Santa Monica Airport. It was the\npiece\nwhere I got to let my sense of humor loose, and underneath the jokes is the real dream: I working on earning my certificate then finding a real way to own a plane of my own. For now, I have just the tail number.\u201d\nAlanna Schubach\n\u201cThis year,\nThe Literarian\nand I launched the Insufferable Bastards podcast, snobby commentary on contemporary literature, publishing, arts, entertainment, and politics. Our most recent episode,\nFeuds!\n, opens with Norman Mailer vs. Gore Vidal and a discussion of literary feuds and why they've died out, as well as everything from\nLonesome Dove\nto the movie\nMargaret\nto the O.J. Simpson trial, and more. You can listen on\nSpotify\n,\nApple podcasts\n,\nYouTube,\nor Substack.\u201d\nAdam Popescu\n\u201cI'm very proud to share that I'll be launching a writing retreat\nnext May in India with a trio of accomplished international authors\n. We'll be focusing on fiction, non-fiction and memoir, with workshops, one-on-ones, and mentoring. And we'll be ",
+   "digest_date": "2026-12-31"
   }
  ],
  "jobs": [
-  {
-   "title": "Web Content Developer - RECENT GRADUATE",
-   "employer": "National Transportation Safety Board",
-   "location": "Washington, District of Columbia",
-   "link": "https://www.usajobs.gov/job/897424800",
-   "description": "Grade 11/11. Pay $85447 to $111087. Application deadline 2027-01-07. Applicant Count: This announcement will remain open until the closing date, or when the applicant count is reached, whichever is earlier. The applicant count is the point at which the first 100 applications are received. All applications submitted that day up to 11:59 p.m. Eastern Standard Time on the date the applicant count is reached will be ... communications, digital media, information design, user experience) OR 3 full years of progressively higher-level graduate education leading to such a degree in a related field OR LL.M., if related. | General Arts and Information Series 1001 Two-Grade Interval Positions Overstating your qualifications and/or experience in your application materials or application questionnaire may result in your removal from considera",
-   "source": "USAJobs",
-   "link_checked": false,
-   "digest_date": "2026-12-29",
-   "id": "fa745c6f470e"
-  },
-  {
-   "title": "Marketing / Communications Coordinator",
-   "employer": "Morning Star Fields",
-   "location": "Miami, Florida",
-   "link": "https://www.mediabistro.com/jobs/3543898287-marketing-communications-coordinator",
-   "source": "MediaBistro",
-   "description": "Marketing / Communications Coordinator Job in Miami, Florida, FL at Morning Star Fields Marketing / Communications Coordinator Morning Star Fields \u00b7 Miami, Florida, FL, USA \u00b7 20 days ago Pay : $50,000-$60,000/yr Level : Experienced Job type : Full Time Save Job Apply with MB Morning Star Fields is an innovative Florida-based, Certified Humane, cage-free egg farm committed to sustainable agriculture, animal welfare, ... 2+ years of marketing experience, preferably in consumer packaged goods (CPG), food and beverage, agriculture, or retail industries. | Hands-on experience with Meta Ads Manager and Google Ads, including campaign creation, audience targeting, optimization, and performance analysis. | Experience in website design, development, and content management systems such as WordPress or similar platforms.",
-   "link_checked": true,
-   "digest_date": "2026-12-29",
-   "id": "4cf7e67a3dad"
-  },
-  {
-   "title": "Freelance Writer",
-   "employer": "Switchboard Magazine",
-   "location": "New York, New York (Remote)",
-   "link": "https://www.journalismjobs.com/1694530-freelance-writer-switchboard-magazine",
-   "source": "JournalismJobs",
-   "description": "JournalismJobs.com - Job Listing - Freelance Writer Freelance Writer Switchboard Magazine New York, New York Save Share Facebook Twitter Linkedin Email Date Posted December 27, 2026 Industry Newspapers, Television, Magazines / Publishing, Academia Specialty Not Specified Remote / Telecommute Telecommute Job Status Not Specified Salary Not Specified Description: Switchboard Magazine , which was founded by Emmy ... Commissioned authors receive a $2000 payment to write the story, and the stories will then be actively positioned to film and television producers for potential adaptation opportunities. | A grounded disaster in a remote place ( Leave the World Behind ).",
-   "link_checked": true,
-   "digest_date": "2026-12-29",
-   "id": "6d09aa2959d9"
-  },
-  {
-   "title": "Multimedia Reporter, Space",
-   "employer": "The New York Times",
-   "location": "New York City, NY",
-   "link": "https://jobs.spj.org/job/multimedia-reporter-space-new-york-city-ny-d9a84959239b0558cb20eed3a6705749b",
-   "source": "SPJ",
-   "description": "Multimedia Reporter, Space in New York City, NY | Society of Professional Journalists The mission of The New York Times is to seek the truth and help people understand the world. That means independent journalism is at the heart of all we do as a company. It\u2019s why we have a world-renowned newsroom that sends journalists to report on the ground from nearly 160 countries. It\u2019s why we focus deeply on how our readers ... There may also be flexibility to work remotely per departmental guidance. | 5+ years of experience covering space or science-related topics Experience covering complex subjects with elegance, sensitivity and fairness A portfolio that demonstrates you are well-versed in a range of topics, and hav | $113,270.67 - $136,000 USD Candidate Use of GenAI Tools:",
-   "link_checked": true,
-   "digest_date": "2026-12-29",
-   "id": "4cb29b198fcc"
-  },
-  {
-   "title": "PUBLIC RELATIONS ACCOUNT ASSOCIATE",
-   "employer": "",
-   "location": "New York City, NY",
-   "link": "https://jobs.prsa.org/job/public-relations-account-associate-new-york-city-ny-4ec045d25b88d2257be8dc8bd9b69c74b",
-   "source": "PRSA",
-   "description": "PUBLIC RELATIONS ACCOUNT ASSOCIATE in New York City, NY | Public Relations Society of America Anat Gerstein, Inc. is a full-service communications firm that exclusively works with nonprofit and government organizations that support and enrich the lives of people and communities. We are seeking to fill a role at the account associate level (one to three years of experience). We are looking for a creative, ... high-energy, self-starter who has excellent oral and written communications skills and some experience with traditional and social media. | Strong multi-tasker who thrives on working under tight deadlines. | Experience with managing and building social media accounts. | SALARY $55,000-$70,000 per year, commensurate with experience. | Ability to work fully remote for up to 2 weeks annually; | all other weeks are on a hybrid basis.",
-   "link_checked": true,
-   "digest_date": "2026-12-29",
-   "id": "24e04dabca65"
-  },
-  {
-   "title": "Reporter, Axios Madison",
-   "employer": "Axios",
-   "location": "Madison, WI - Remote",
-   "link": "https://job-boards.greenhouse.io/axios/jobs/8466234",
-   "source": "Employer feeds",
-   "description": "The big picture: Axios is a growth-stage company dedicated to providing trustworthy, essential news in a format that respects readers' time. We're hiring a reporter to cover Madison, Wisconsin as part of our growing local news initiative . Why it matters: This reporter will help Madison residents understand what's happening in their own backyards, getting readers smarter, faster on the news, events and local ... Because this is a remote-optional job posting, this salary range takes into account all possible locations within the United States, but candidates will only be eligible for the salary range for their location. | What Axios brings to the table besides salary:",
-   "link_checked": false,
-   "digest_date": "2026-12-29",
-   "id": "219927f9d0ff"
-  },
-  {
-   "title": "AI Content Creator",
-   "employer": "TechnologyAdvice",
-   "location": "United States (Remote)",
-   "link": "https://www.linkedin.com/jobs/view/4502051176/",
-   "source": "LinkedIn",
-   "description": "",
-   "link_checked": false,
-   "digest_date": "2026-12-29",
-   "id": "a43cb592219d"
-  },
-  {
-   "title": "Media Relations Advisor (DC)",
-   "employer": "Exxon Mobil",
-   "location": "Rosslyn, Arlington County",
-   "link": "https://www.adzuna.com/details/6020192479",
-   "description": "About us For well over a century, ExxonMobil has been at the heart of creating and growing a modern world. We embrace the power and promise of technology, pushing the boundaries of what's possible. For billions around the world, lives are better and last longer because of the innovative problem solving and reliable energy we provide. And when it comes to developing industrial solutions to reduce carbon emissions, ExxonMobil is truly the leader. We don't stop at \"good enough.\" We are committed t\u2026",
-   "source": "Adzuna",
-   "link_checked": false,
-   "digest_date": "2026-12-29",
-   "id": "fa285d359eff"
-  },
-  {
-   "title": "Graphics/Multimedia Editor, News",
-   "employer": "The New York Times",
-   "location": "New York City, NY",
-   "link": "https://jobs.spj.org/job/graphics-multimedia-editor-news-new-york-city-ny-17716b5643efe0ec35d5ba11fc4bf96bb",
-   "source": "SPJ",
-   "description": "Graphics/Multimedia Editor, News in New York City, NY | Society of Professional Journalists The mission of The New York Times is to seek the truth and help people understand the world. That means independent journalism is at the heart of all we do as a company. It\u2019s why we have a world-renowned newsroom that sends journalists to report on the ground from nearly 160 countries. It\u2019s why we focus deeply on how our ... You will execute visual coverage on major breaking stories, producing maps, charts, diagrams and interactive graphics on deadline. | This is an in-office position based in New York City, and includes regular attendance in the office four days each week. | 5+ years of professional experience producing, reporting, or editing visual journalism or news graphics. | Demonstrated experience with data reporting, interface design, and information graphics design.",
-   "link_checked": true,
-   "digest_date": "2026-12-29",
-   "id": "892bff7b4391"
-  },
-  {
-   "title": "Public Relations Specialist",
-   "employer": "",
-   "location": "Bethesda, MD",
-   "link": "https://jobs.prsa.org/job/public-relations-specialist-bethesda-md-d04d8d89e492990ca3086fc8493b71efb",
-   "source": "PRSA",
-   "description": "Public Relations Specialist in Bethesda, MD | Public Relations Society of America About Us: We find strength in teamwork-a better you is a better us BLN24 is an award-winning Management Consulting Firm that supports the U.S. Federal Government in successfully achieving their mission and goals. Our service and solutions delivery start with understanding each client\u2019s end-state, and then seamlessly integrating within ... At least five years of public affairs, public relations, project management, or combined experience. | Experience with project-management and digital-communications tools. | Depending on projects, we allow remote working opportunities so you can always be in the game no matter where you call home. | Close Find Jobs By Category Education Marketing Communications Strategic Communications Public Relations Remote jobs Powered by Web Scribble Solutions , Inc.",
-   "link_checked": true,
-   "digest_date": "2026-12-29",
-   "id": "d6e6c7c59725"
-  },
-  {
-   "title": "Reporter, Axios Milwaukee",
-   "employer": "Axios",
-   "location": "Milwaukee, WI - Remote",
-   "link": "https://job-boards.greenhouse.io/axios/jobs/8465686",
-   "source": "Employer feeds",
-   "description": "The big picture: Axios is a growth-stage company dedicated to providing trustworthy, essential news in a format that respects readers' time. We're hiring a reporter to cover Milwaukee as part of our growing local news initiative . Why it matters: This reporter will help Milwaukee residents understand what's happening in their own backyards, getting readers smarter, faster on the news, events and local folkways that ... Because this is a remote-optional job posting, this salary range takes into account all possible locations within the United States, but candidates will only be eligible for the salary range for their location. | What Axios brings to the table besides salary:",
-   "link_checked": false,
-   "digest_date": "2026-12-29",
-   "id": "89e912f7b375"
-  },
-  {
-   "title": "AI Content Creator",
-   "employer": "SalaryGuide",
-   "location": "United States (Remote)",
-   "link": "https://www.linkedin.com/jobs/view/4503960619/",
-   "source": "LinkedIn",
-   "description": "",
-   "link_checked": false,
-   "digest_date": "2026-12-29",
-   "id": "d4f4dedf4a86"
-  },
-  {
-   "title": "Technical Editor",
-   "employer": "Bridge Defense",
-   "location": "Arlington, Arlington County",
-   "link": "https://www.adzuna.com/land/ad/6019423231?se=rpKv77oC8hG2w8ZCxICazQ&v=08228BE5F66B5ADA0688FFF3F501BB8C0089A276",
-   "description": "Summary: Bridge Defense is seeking a Technical Editor for a full-time salaried position supporting an Intelligence Community partner. With all the information available today, it takes a skilled professional to know how to find, interpret, refine, and communicate the right information to give clients clear and actionable answers. In environments where critical decisions are made every day, organizations need a technical editor and consulting support specialist who can improve the quality, clari\u2026",
-   "source": "Adzuna",
-   "link_checked": false,
-   "digest_date": "2026-12-29",
-   "id": "d9165a35a256"
-  },
-  {
-   "title": "Graphics Editor, Opinion",
-   "employer": "The New York Times",
-   "location": "New York City, NY",
-   "link": "https://jobs.spj.org/job/graphics-editor-opinion-new-york-city-ny-2789db1a6edc28d6c9337c47dd4b6a99b",
-   "source": "SPJ",
-   "description": "Graphics Editor, Opinion in New York City, NY | Society of Professional Journalists The mission of The New York Times is to seek the truth and help people understand the world. That means independent journalism is at the heart of all we do as a company. It\u2019s why we have a world-renowned newsroom that sends journalists to report on the ground from nearly 160 countries. It\u2019s why we focus deeply on how our readers will ... This is an in-office position based in New York and includes regular attendance in the office four days each week. | There may be some flexibility to work remotely per your departmental guidance. | Meet deadlines and adapt quickly to breaking news priorities. | 2+ years of relevant experience. | Experience with web development, including JavaScript, HTML and CSS. | Experience with data analysis, using tools like R or Python.",
-   "link_checked": true,
-   "digest_date": "2026-12-29",
-   "id": "1fe1bbd9180b"
-  },
-  {
-   "title": "Public Relations Coordinator (2027 Graduates Apply Here)",
-   "employer": "",
-   "location": "New York City, NY",
-   "link": "https://jobs.prsa.org/job/public-relations-coordinator-2027-graduates-apply-here-new-york-city-ny-710fd641affe4237b03ae835372803bab",
-   "source": "PRSA",
-   "description": "Public Relations Coordinator (2027 Graduates Apply Here) in New York City, NY | Public Relations Society of America LaunchSquad is known for building brands from scratch. Together we create public relations programs for innovative startup and mid-stage technology, consumer lifestyle and media companies like Waabi, Prelude Ventures and On Running. We are looking for a storyteller to join our team. LaunchSquad is ... working in a flexible, hybrid environment. | We are open to remote work candidates for this opportunity. | Related Jobs 311 Director - City of Richmond, Virginia Confidential Richmond, Virginia Posted December 23, 2026 Senior Director of Strategic Communications Tampa Bay Partnership Tampa, Florida (Hybrid) Posted December 22",
-   "link_checked": true,
-   "digest_date": "2026-12-29",
-   "id": "9bfa6cea3cb3"
-  },
-  {
-   "title": "Content Writer",
-   "employer": "Superworq",
-   "location": "United States (Remote)",
-   "link": "https://www.linkedin.com/jobs/view/4503627012/",
-   "source": "LinkedIn",
-   "description": "",
-   "link_checked": false,
-   "digest_date": "2026-12-29",
-   "id": "f0dca7658c6d"
-  },
-  {
-   "title": "Writer and Editor, Communications",
-   "employer": "U.S. Travel Association",
-   "location": "Washington, Washington, D.C.",
-   "link": "https://www.adzuna.com/land/ad/6018075276?se=rpKv77oC8hG2w8ZCxICazQ&v=91D061B9576BAF32F33C73A1215F533D5DB81609",
-   "description": "Summary: The Writer & Editor, Communications is responsible for originating, writing and editing substantive, issue-based content that advances the U.S. Travel strategic communications priorities. Under the direction of the Senior Director, Communications, this individual translates policy developments, research, economic data and industry issues into clear, compelling content that serves as the foundation for communications across the association\u2019s channels and audiences. This role is central \u2026",
-   "source": "Adzuna",
-   "link_checked": false,
-   "digest_date": "2026-12-29",
-   "id": "03e0bf889542"
-  },
-  {
-   "title": "Editor I, NPR One",
-   "employer": "NPR",
-   "location": "United States (Remote)",
-   "link": "https://www.linkedin.com/jobs/view/4504562323/",
-   "source": "LinkedIn",
-   "description": "",
-   "link_checked": false,
-   "digest_date": "2026-12-29",
-   "id": "f3e3cc4dd7c0"
-  },
-  {
-   "title": "Local Government Reporter, Montgomery County",
-   "employer": "The Banner",
-   "location": "Rockville, Montgomery County",
-   "link": "https://www.adzuna.com/details/6017864465",
-   "description": "Join one of Baltimore's Best Places to Work! About the role: The Banner is looking for an ambitious journalist to cover local government in Montgomery County, Maryland. In this role, you\u2019ll focus primarily on the Montgomery County Council, County Executive office, and the county\u2019s incorporated cities \u2014 Gaithersburg, Rockville and Takoma Park \u2014 while jumping in to help cover breaking news and other assignments as needed. You\u2019ll produce smart, accountability-focused journalism that helps readers \u2026",
-   "source": "Adzuna",
-   "link_checked": false,
-   "digest_date": "2026-12-29",
-   "id": "9cc91a112099"
-  },
-  {
-   "title": "Producer, CNN en Espa\u00f1ol",
-   "employer": "CNN",
-   "location": "Miami, FL",
-   "link": "https://www.linkedin.com/jobs/view/4409098000/",
-   "source": "LinkedIn",
-   "description": "",
-   "link_checked": false,
-   "digest_date": "2026-12-29",
-   "id": "d4aa5f2245cf"
-  },
-  {
-   "title": "Exhibit Content Writer",
-   "employer": "The Exhibit Practice",
-   "location": "Washington, D.C., US",
-   "link": "https://www.adzuna.com/details/6022780847",
-   "description": "The label next to a museum's oldest object has only a few lines, and the curator still has to approve every word. Our Exhibit Content Writer drafts labels like that and takes them through review. You join our planning team at The Exhibit Practice in Huntsville, Alabama, full-time and remote from anywhere in the United States. In the workroom Draft object labels, section texts and introduction panels from the curator's notes Edit texts for length and reading level Track each label through review\u2026",
-   "source": "Adzuna",
-   "link_checked": false,
-   "digest_date": "2026-12-29",
-   "id": "d5b503bde722"
-  },
-  {
-   "title": "ADMINISTRATOR II (Administrator for Policy and Program Integration)",
-   "employer": "State of Maryland - MDE - Water and Science Administration (WSA)",
-   "location": "Maryland",
-   "link": "https://www.jobapscloud.com/MD/sup/bulpreview.asp?b=&R1=26&R2=002587&R3=0065",
-   "source": "MD State Jobs",
-   "description": "Job Announcement: ADMINISTRATOR II - State of Maryland Skip to Main Content Menu Menu Maryland.gov Phone Directory State Agencies Online Services ADMINISTRATOR II Administrator for Policy and Program Integration Recruitment # 26-002587-0065 Job details and properties Department MDE - Water and Science Administration (WSA) Date Opened 12/28/2026 11:15:00 AM Filing Deadline 1/11/2027 5:00:00 PM Salary $71,805.00 - ... $113,243.00/year Employment Type Full-Time HR Analyst Shantasia Baker Work Location Baltimore City Go Back Apply View Benefits Introduction The Water and Science Administration (WSA) is the regulatory agency responsible  | Five years of administrative staff or professional work. | Candidates may substitute 30 credit hours from an accredited college or university for each year up to four years of the required experience.",
-   "link_checked": true,
-   "digest_date": "2026-12-29",
-   "id": "3ed0d724e57e"
-  },
-  {
-   "title": "Editor/Reporter",
-   "employer": "Sound Publishing",
-   "location": "Snoqualmie, Washington (Remote)",
-   "link": "https://www.journalismjobs.com/1694540-editorreporter-sound-publishing",
-   "source": "JournalismJobs",
-   "description": "JournalismJobs.com - Job Listing - Editor/Reporter Editor/Reporter Sound Publishing Snoqualmie, Washington Save Share Facebook Twitter Linkedin Email Date Posted December 28, 2026 Industry Newspapers Specialty Not Specified Required Education Bachelor's Degree Remote / Telecommute Telecommute Job Status Full-time Salary $50,000 to $55,000 Description: The Snoqualmie Valley Record is looking for an editor/writer who wants to be the go-to source for what\u2019s happening in Snoqualmie and the surrounding communities, publishing online daily and in print every week. This is a hands-on role. You\u2019ll report, write, edit and plan the paper, with support from colleagues at Sound Publishing\u2019s other King County newsrooms. You\u2019ll work from home and spend plenty of time out in the community. What you\u2019ll do Report and write local news and feature stories, including city government, schools, public safety,",
-   "link_checked": true,
-   "digest_date": "2026-12-29",
-   "id": "592c7700413f"
-  },
-  {
-   "title": "Radio News Anchor/Reporter (Part Time)",
-   "employer": "Hearst Television",
-   "location": "Baltimore, MD",
-   "link": "https://www.mediabistro.com/jobs/3544391091-radio-news-anchor-reporter-part-time",
-   "source": "MediaBistro",
-   "description": "Radio News Anchor/Reporter (Part Time) Job in Baltimore, MD USA at Hearst Television Radio News Anchor/Reporter (Part Time) Hearst Television \u00b7 Baltimore, MD USA \u00b7 10 hours ago National multimedia company reaching 24 million households Pay : $23.07-$24.23/hr Job type : Part Time Save Job Apply on Company Site Hearst-owned WBAL NewsRadio 1090 and FM 101.5 is seeking a versatile journalist to join our award-winning ... The salary range for this position is $23.07 to $24.23 per hour.",
-   "link_checked": true,
-   "digest_date": "2026-12-29",
-   "id": "cb95f939ad91"
-  },
-  {
-   "title": "Editorial & Office Coordinator",
-   "employer": "The Real Deal",
-   "location": "New York City",
-   "link": "https://jobs.lever.co/therealdeal/bdc3c561-1d9a-4aa4-bfee-348fd6cdff64",
-   "source": "Employer feeds",
-   "description": "The Real Deal is seeking a highly organized, proactive, and resourceful Part-Time (3 days a week) Editorial & Office Coordinator to support our editorial operations and oversee the day-to-day administrative needs of our New York City office. The ideal candidate is tech-savvy, detail-oriented, comfortable with hands-on responsibilities, and capable of managing competing priorities in a fast-paced media organization. ... 1\u20133 years of experience in administrative support, office coordination, editorial operations, or a related role.",
-   "link_checked": false,
-   "digest_date": "2026-12-29",
-   "id": "53e045c1cfbc"
-  },
   {
    "title": "Editorial and Communications Associate",
    "employer": "",
@@ -659,6 +395,171 @@
    "link_checked": true,
    "digest_date": "2026-12-30",
    "id": "764640e5ac5c"
+  },
+  {
+   "title": "News Editor",
+   "employer": "Surround Sound News",
+   "location": "Anytown, USA, Telecommute (Remote)",
+   "link": "https://www.journalismjobs.com/1694549-news-editor-surround-sound-news",
+   "source": "JournalismJobs",
+   "description": "JournalismJobs.com - Job Listing - News Editor News Editor Surround Sound News Anytown, USA, Telecommute Save Share Facebook Twitter Linkedin Email Date Posted December 30, 2026 Industry Digital Media Specialty Local News Remote / Telecommute Telecommute Job Status Full-time Salary 70k-80k Description: News Editor We are building the country's largest network of local news outlets , powered by human journalists who ... This is a hands-on role for an accomplished journalist of at least 10 years of professional newsroom experience at established news organizations with a reputation for journalistic excellence. | Candidates must have experience with generative and agentic AI tools in newsgathering, or a willingness to learn and embrace these technologies while upholding rigorous journalistic standards. | Enforce deadlines and provide constructive feedback to reporters.",
+   "link_checked": true,
+   "digest_date": "2026-12-31",
+   "id": "cf23197ce020"
+  },
+  {
+   "title": "Reporter, Axios Sacramento",
+   "employer": "Axios",
+   "location": "Sacramento, CA - Remote",
+   "link": "https://job-boards.greenhouse.io/axios/jobs/8465571",
+   "source": "Employer feeds",
+   "description": "The big picture: Axios is a growth-stage company dedicated to providing trustworthy, essential news in a format that respects readers' time. We're hiring a reporter to cover Sacramento, California as part of our growing local news initiative . Why it matters: This reporter will help Sacramento residents understand what's happening in their own backyards, getting readers smarter, faster on the news, events and local ... Because this is a remote-optional job posting, this salary range takes into account all possible locations within the United States, but candidates will only be eligible for the salary range for their location. | What Axios brings to the table besides salary:",
+   "link_checked": false,
+   "digest_date": "2026-12-31",
+   "id": "3de58f14bc74"
+  },
+  {
+   "title": "Reporter/Multimedia Journalist, NBC & Telemundo Miami",
+   "employer": "NBCUniversal",
+   "location": "Miramar, FL (On-site)",
+   "link": "https://www.linkedin.com/jobs/view/4499424711/",
+   "source": "LinkedIn",
+   "description": "",
+   "link_checked": false,
+   "digest_date": "2026-12-31",
+   "id": "c74a25b9ea83"
+  },
+  {
+   "title": "Digital Communications & Marketing Coordinator",
+   "employer": "Little Flower Children and Family Services of New York",
+   "location": "Bushwick and Williamsburg, Brooklyn",
+   "link": "https://www.adzuna.com/details/6025699237",
+   "description": "Summary Job Description: Digital Communications and Development Coordinator to drive measurable impact through strategic digital storytelling and innovative engagement campaigns. This role supports both the Development and Communications teams in the creation of content designed to drive fundraising success, increase community awareness, and boost the organization\u2019s recruiting and retention efforts. This position offers a full-time, 35 -hour - per - week hybrid work schedule and is based in Lit\u2026",
+   "source": "Adzuna",
+   "link_checked": false,
+   "digest_date": "2026-12-31",
+   "id": "dbb57b4757f1"
+  },
+  {
+   "title": "Reporter, Axios Tucson",
+   "employer": "Axios",
+   "location": "Tucson, AZ - Remote",
+   "link": "https://job-boards.greenhouse.io/axios/jobs/8460533",
+   "source": "Employer feeds",
+   "description": "The big picture: Axios is a growth-stage company dedicated to providing trustworthy, essential news in a format that respects readers' time. We're hiring a reporter to cover Tucson as part of our growing local news initiative . Why it matters: This reporter will help Tucson residents understand what's happening in their own backyards, getting readers smarter, faster on the news, events and local folkways that matter ... Because this is a remote-optional job posting, this salary range takes into account all possible locations within the United States, but candidates will only be eligible for the salary range for their location. | What Axios brings to the table besides salary:",
+   "link_checked": false,
+   "digest_date": "2026-12-31",
+   "id": "bb65f71ab4dc"
+  },
+  {
+   "title": "Healthcare Business Reporter",
+   "employer": "Arrowfly",
+   "location": "United States (Remote)",
+   "link": "https://www.linkedin.com/jobs/view/4488529980/",
+   "source": "LinkedIn",
+   "description": "",
+   "link_checked": false,
+   "digest_date": "2026-12-31",
+   "id": "68f71b9ef51d"
+  },
+  {
+   "title": "Communications Specialist",
+   "employer": "RemX",
+   "location": "Southfield, Oakland County (Remote)",
+   "link": "https://www.adzuna.com/land/ad/6025107917?se=zPemWUME8hGRdehcR2n-aA&v=FAA8376B687DAE4B93E7A513652DCF04EE570DF9",
+   "description": "Job Description Job Description NOW HIRING! Communications Specialist (Contract) Location: Remote (requires onsite training in Southfield, MI) Pay: $23/hour Schedule: Monday-Friday, 9:00 AM-5:00 PM Duration: 6-9 months Position Summary: Seeking a creative and organized Communications Specialist to support internal communications, employee engagement, and company branding initiatives. This remote role is ideal for candidates located in Southeast Michigan. Key Responsibilities: Redesign and updat\u2026",
+   "source": "Adzuna",
+   "link_checked": false,
+   "digest_date": "2026-12-31",
+   "id": "3862ef7bca5b"
+  },
+  {
+   "title": "Staff Writer/Producer",
+   "employer": "National Association of Black Journalists (NABJ)",
+   "location": "New York, NY",
+   "link": "https://www.linkedin.com/jobs/view/4506863211/",
+   "source": "LinkedIn",
+   "description": "",
+   "link_checked": false,
+   "digest_date": "2026-12-31",
+   "id": "08b595839a8c"
+  },
+  {
+   "title": "Public Relations Assistant",
+   "employer": "Oikos Associati",
+   "location": "Brickell, Miami-Dade County",
+   "link": "https://www.adzuna.com/details/6025037646",
+   "description": "Job Summary We are seeking a public relaitons assistant to support brand communication, public engagement, and relationship-building initiatives. This position assists with preparing communication materials, sharing consistent brand information, and helping coordinate activities that strengthen the company's public presence. Key Responsibilities Assist with public relations and brand communication activities. Help prepare presentations, informational materials, and other communication resources\u2026",
+   "source": "Adzuna",
+   "link_checked": false,
+   "digest_date": "2026-12-31",
+   "id": "fe7ca461d190"
+  },
+  {
+   "title": "Associate Booking Producer",
+   "employer": "Versant Media",
+   "location": "New York, NY (Hybrid)",
+   "link": "https://www.linkedin.com/jobs/view/4506866722/",
+   "source": "LinkedIn",
+   "description": "",
+   "link_checked": false,
+   "digest_date": "2026-12-31",
+   "id": "246eb1571df6"
+  },
+  {
+   "title": "Copywriter Consultant (multiple)",
+   "employer": "Viya Health",
+   "location": "Washington, Washington, D.C.",
+   "link": "https://www.adzuna.com/details/6024233050",
+   "description": "Job Description Potential Scopes of Work Copywriting needs may include: Packaging and product communication for OTC and pharmaceutical products \u2014 labels, inserts, instructions for use, and product claims Digital copy \u2014 social media, paid ads, email, SMS, WhatsApp, and website Long-form content \u2014 blog posts, articles, and newsletters Retail and trade \u2014 retailer sell-in materials, shelf talkers, in-store displays and point-of-sale, catalogs, and trade show materials E-commerce and marketplace lis\u2026",
+   "source": "Adzuna",
+   "link_checked": false,
+   "digest_date": "2026-12-31",
+   "id": "e720420a1845"
+  },
+  {
+   "title": "Homebuilding Editor",
+   "employer": "HousingWire",
+   "location": "Dallas-Fort Worth Metroplex (Remote)",
+   "link": "https://www.linkedin.com/jobs/view/4505801774/",
+   "source": "LinkedIn",
+   "description": "",
+   "link_checked": false,
+   "digest_date": "2026-12-31",
+   "id": "bbf19fec6a2b"
+  },
+  {
+   "title": "Technical Proposal Writer",
+   "employer": "CyberData Technologies",
+   "location": "Herndon, Fairfax County (Remote)",
+   "link": "https://www.adzuna.com/details/6025040597",
+   "description": "Technical Proposal Writer Company: CyberData Technologies, Inc. Location: Remote \u2013 Occasional on-site support in Reston, VA, as needed Engagement Type: Part-Time, 1099 Independent Contractor Workload: Based on proposal volume and business needs, with surge periods near submission deadlines Compensation: Negotiable based on experience Security Clearance: None required Position Overview CyberData Technologies is seeking an experienced Federal Technical Proposal Writer to support the development o\u2026",
+   "source": "Adzuna",
+   "link_checked": false,
+   "digest_date": "2026-12-31",
+   "id": "c760cfb145ed"
+  },
+  {
+   "title": "Technical Writer",
+   "employer": "VivSoft Technologies",
+   "location": "Herndon, Fairfax County (Remote)",
+   "link": "https://www.adzuna.com/details/6024864140",
+   "description": "Title: Technical Writer Location: Remote (United States) Clearance: Ability to obtain a Public Trust clearance Salary: $115,000-$125,000 per year About VivSoft: VivSoft is a mission-driven technology company specializing in Cloud, DevSecOps, Artificial Intelligence, and Digital Experience. We are a diverse team of innovators focused on creating open, scalable, and automated solutions that drive digital transformation in federal space. Our work culture fosters collaboration, creativity, and cont\u2026",
+   "source": "Adzuna",
+   "link_checked": false,
+   "digest_date": "2026-12-31",
+   "id": "def42d268a62"
+  },
+  {
+   "title": "Health Communications Expert - Fully Remote",
+   "employer": "Mercor",
+   "location": "New York City, New York (Remote)",
+   "link": "https://www.adzuna.com/details/6025692548",
+   "description": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Public health communications Evaluator Type: Contract Compensation: $80\u2013$120/hour Location: Remote Role Responsibilities Evaluate AI-generated artifacts against domain-specific quality rubrics. Identify factual, aesthetic, and presentation err\u2026",
+   "source": "Adzuna",
+   "link_checked": false,
+   "digest_date": "2026-12-31",
+   "id": "a097c6520cc7"
   }
  ]
 }
