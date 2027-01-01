@@ -1,18 +1,21 @@
 {
- "generated": "2026-12-31T11:39:38+00:00",
- "digest_date": "2026-12-31",
+ "generated": "2027-01-01T01:27:27+00:00",
+ "digest_date": "2027-01-01",
  "count": 15,
  "alerts": [],
- "waiting_in_queue": 58,
+ "waiting_in_queue": 54,
  "diagnostics": {
   "JournalismJobs": {
    "http": "200",
-   "raw": 36,
+   "raw": 33,
    "method": "selectors",
    "kept": 7,
    "found": 7,
-   "new": 0,
-   "final": 0
+   "new": 1,
+   "final": 0,
+   "dropped": {
+    "outside target areas": 1
+   }
   },
   "IRE": {
    "http": "200",
@@ -51,7 +54,7 @@
   },
   "PRSA": {
    "http": "200",
-   "raw": 52,
+   "raw": 51,
    "method": "selectors",
    "kept": 3,
    "found": 3,
@@ -69,7 +72,7 @@
   },
   "Idealist": {
    "http": "200",
-   "raw": 120,
+   "raw": 118,
    "method": "sitemap",
    "kept": 2,
    "found": 2,
@@ -86,7 +89,7 @@
    "final": 0
   },
   "ONA Career Center": {
-   "http": "403",
+   "http": "202",
    "raw": 0,
    "kept": 0,
    "method": "none",
@@ -94,21 +97,21 @@
    "page": ""
   },
   "Employer feeds": {
-   "raw": 1313,
+   "raw": 1314,
    "kept": 57,
    "note": "51 of 51 company feeds read",
    "found": 57,
    "new": 1,
-   "final": 0
+   "final": 1
   },
   "Adzuna": {
-   "raw": 699,
-   "kept": 45,
-   "miami_read": 186,
+   "raw": 689,
+   "kept": 41,
+   "miami_read": 192,
    "miami_kept": 2,
-   "found": 45,
-   "new": 48,
-   "final": 0
+   "found": 41,
+   "new": 52,
+   "final": 9
   },
   "USAJobs": {
    "raw": 160,
@@ -122,25 +125,17 @@
   },
   "Study Hall": {
    "kept": 0,
-   "note": "no new email (3 already read in an earlier run)"
+   "note": "1 new email(s), full text sent to Claude"
   },
   "LinkedIn": {
-   "kept": 0,
-   "note": "no new email (22 already read in an earlier run)",
-   "found": 0,
-   "new": 9,
-   "final": 0
+   "kept": 14,
+   "note": "3 new email(s), 14 relevant job(s) out of 14 in the alerts",
+   "found": 14,
+   "new": 16,
+   "final": 5
   }
  },
  "newsletters": [
-  {
-   "source": "Study Hall",
-   "subject": "Opps of the Week: The Verge, Semafor, Axios",
-   "id": "<cU82FR3NR6ed9_Oa2_r4eA@geopod-ismtpd-54>",
-   "date": "Tue, 29 Dec 2026 19:14:23 +0000 (UTC)",
-   "body": "Opps of the Week: The Verge, Semafor, Axios\nAn $800 opportunity to write about AI and small businesses\nDecember 29, 2026\nOpps of the Week: The Verge, Semafor, Axios\nAn $800 opportunity to write about AI and small businesses\nICYMI: Interview with Andrew Cockburn\nOn the latest podcast\nepisode\n, Andrew Cockburn, the Washington editor at\nHarper\u2019s Magazine\n, discussed his reporting on the AI bubble and American foreign policy. The episode is available on\nApple Podcasts\nand\nYouTube\n.\nExposing the AI Bubble & War Machine (Andrew Cockburn)\nNews Opps\nThe Verge\n$800/piece\nCalling for pitches on how AI impacts small businesses.\nThe Verge News and Reports Editor, Meredith Haggerty, shared with Study Hall that she is calling for pitches of reported stories for a package on how AI is changing the landscape for small businesses, artisans and online creators. They want human-centered pieces featuring interviews with business ow...\nDetails and pitch contact here\nThis is just a sample of this week's new opportunities. There are more News listings on the\nopps finder\n.\nDeadline Approaching\nSask Dispatch\n$100 for profiles, short essays, and reviews\nPitches of \"short essays, profiles, and reviews\" on \"grassroots activism, environmental ac...\nSask Dispatch is always calling for pitches of \u201cshort essays, profiles, and reviews\u201d on \u201cgrassroots activism, environmental activism, rural stories, Indigenous rights, arts and culture, economic justice, ecology, gender equity, harm reduction, and more.\u201d \u201cWe welcome pitches from unpublishe...\nDetails and pitch contact here\nThe Argument\n$50,000\nAccepting applications for The Argument Fellowship, a yearlong, full-time program based in...\nThe Argument is accepting applications for The Argument Fellowship, a yearlong, full-time program based in Washington, DC to train early-career opinion journalists. Running from January to December 2027, fellows will report and write on a dedicated beat, co-author the Sunday newsletter, produce mult...\nDetails and pitch contact here\nShort Story, Long\n$150\nAccepting submissions of short stories.\nShort Story, Long is accepting submissions of short stories 2k-8k words long (with the 3,000-5,500 range being preferred). Every published story will be paired with original art, and both writer and artist are each paid $150.Submit through their Submittable page through the end of 2026.Here's more i...\nDetails and pitch contact here\nCNBC International\n$1,500 SGD per month\nHiring a News Editorial Intern based in Singapore for a 6-month internship from January-Ju...\nCNBC International is hiring a News Editorial Intern based in Singapore for a 6-month internship from January to June to provide support to show production teams. They will cut videos, build graphics, write scripts, and manage teleprompters for live programming. Candidates should be university stude...\nDetails and pitch contact here\nInternational Consortium of Investigative Journalists\n$100,000-$120,000\nHiring a Unit Head based in Washington, DC to build and run a new investigative unit.\nThe International Consortium of Investigative Journalists is hiring a Unit Head based in Washington, DC to build and run a new investigative unit that will identify and analyze cross-border stories from around the world. The role involves recruiting and managing a team of journalists, identifying da...\nDetails and pitch contact here\nAssociated Press\n$55,349.32-$88,197.20\nHiring a Sportswriter based in Miami, FL\nThe Associated Press is hiring a Sportswriter based in Miami, FL to cover the Dolphins and women\u2019s sports while contributing to general assignment reporting. They will produce first-rate coverage of the Miami Dolphins, break news about women\u2019s sports, and jump into national sports stories. Candi...\nDetails and pitch contact here\nSemafor\n$140,000 to $180,000\nHiring a Washington Editor based in Washington, DC\nSemafor is hiring a Washington Editor based in Washington, DC, to lead fast-paced political and government coverage. They will assign, write, and edit daily stories and newsletter items, manage longer-term editorial projects, coordinate cross-beat reporting, and help plan and moderate live journalis...\nDetails and pitch contact here\nSemafor\n$130,000 to $200,000\nHiring a Tech Editor based in San Francisco, CA\nSemafor is hiring a Tech Editor based in San Francisco, CA to edit and lead coverage of major technology and AI stories. They will edit high-profile scoops and analysis, lead the production of daily tech briefings, coordinate coverage across the global newsroom, and develop story distribution strate...\nDetails and pitch contact here\nSemafor\n$150,000-$200,000\nHiring a Senior Editor, Business and Finance, based in NYC\nSemafor is hiring a Senior Editor, Business and Finance, based in NYC to edit major stories and help lead coverage of global finance, including private investing, hedge funds, banking, deals, and private equity. They will edit scoops and analysis, oversee the business and finance briefings, coordina...\nDetails and pitch contact here\nAxios\n$150,000-$200,000\nHiring a Politics Enterprise Editor based in Washington, DC\nAxios is hiring a Politics Enterprise Editor based in Washington, DC to set the agenda for its political coverage and develop distinctive, high-impact enterprise journalism. They will generate original story ideas, work with reporters to land major scoops, and identify opportunities for collaboratio...\nDetails and pitch contact here",
-   "digest_date": "2026-12-30"
-  },
   {
    "source": "Study Hall",
    "subject": "Study Hall Wrapped",
@@ -148,251 +143,17 @@
    "date": "Wed, 30 Dec 2026 19:56:00 +0000 (UTC)",
    "body": "Study Hall Wrapped\nCheck out this great work from our community!\nDecember 30, 2026\nStudy Hall Wrapped\nCheck out this great work from our community!\nWelcome to Study Hall Wrapped: a compilation of work from our community! Thank you to everyone who has submitted their work. It was great to go through all of these features, books, and podcasts! If you haven\u2019t yet, please subscribe to Study Hall\u2019s YouTube\nchannel\n, and check out the latest\nepisode\nof the Study Hall podcast.\nCongrats everyone on a fantastic 2026!\nSome submissions have been edited and condensed for clarity\nBarry Rueger\n\u201cThe\nstory\nthat I really loved this year was about learning to fly gliders while in England. Signing up for these lessons, while my wife Susan was working on an Mphil degree at Cambridge University, was out of character for me, but ultimately fulfilled a lifelong dream, and reminded me of the value of caring for myself. More or less directly from that experience I have registered for a proper creative writing major, with the goal of finally earning a degree, and perhaps also refining by grammar.\u201d\nPete Croatto\n\"When I reviewed movies regularly some 15 years ago, I compiled my top-10 list with equal parts elation and dread. I always wondered if others felt the same way in cramming in screenings and begging publicists for screeners, so I was thrilled that\nPoynter\ngreen-lit my pitch. The reporting reminded me of the joy and nervousness I once felt and why I'm happy to be writing these kinds of pieces. P.S.: Study Hall was hugely helpful when I placed a call for sources on the list serv\u2014Edwin Arnaudin and Ilana Masad were terrific.\"\nSteven Friedlander\n\u201cMy recent feature for\nHyperallergic\nexplores the work of Knoxville artist Lauren Farkas, whose inventive, multimedia maps of the city\u2019s monthly First Friday art walk function as both works of art and practical navigational tools. Beyond examining Farkas\u2019s artistic process, the piece considers how her work makes Knoxville\u2019s increasingly diverse arts landscape more accessible. At its heart, the article explores the intersection of art, geography, and community\u2014and the capacity of an individual artist to change how people experience their city.\u201d\nChrista Miller\n\u201cIn August my\ntwo-part\ninvestigation\nabout a wrongful CA conviction was published.The case unfolded in ways that underpin some of what we're currently seeing on the national stage, including what\nRolling Stone\n's\nJack Crosbie called\n\"no real burden of proof\" to back up authorities' claims about suspects. It highlights\nhow easy it is\nto get swept away on a rip current of false and untrustworthy memories, cognitive biases, bad-faith lies, and shifting narratives, especially for people who live precariously due to mental illness, economic instability, and other challenges.I also wrote a post about it at my own\nsite\n.\u201d\nJulie Kliegman\n\u201c\nFinding Ren\u00e9e Richards: The Groundbreaking Story of Tennis\u2019s Trans Pioneer\nis the first journalistic biography of Ren\u00e9e Richards, the transgender woman tennis player who successfully sued for her right to compete in the 1977 U.S. Open women\u2019s draw. Through extensive interviews \u2014 with Richards, now 92, and those in her orbit \u2014 as well as archival research, I juxtaposed her legacy against the backdrop of today\u2019s attacks on trans athletes. It\u2019s made all the more complicated by Richards\u2019s change of heart on the matter: She no longer believes most trans girls and women should compete alongside cisgender girls and women.\u201d\nChristine Grimaldi\n\u201cI published my essay \"\nNarrative Arc of No One's Gumara\n\" in\nThe Offing\nin March. I have since toggled between wishing not to be perceived for it, since the writing style is \"erotic,\" and sharing it occasionally on Bluesky where I just don't get engagement like I did on Twitter. I am really proud of the essay\u2014it took me 15 years to write it right, and the erotic belies the real meaning: the tension I used to feel between journalism, which I considered a trade, and writing, an \"art.\" I hope other reporter-writers can identify with how I learned (the hard way) that the trade and the art can find peace with each other and even work together.\u201d\nSuzanne Paola\n\u201cAs soon as I began reading around in the Epstein files I\nrealized\nthat the financier's eugenic obsessions were falling to the wayside of the many other terrible things he was responsible for. And of course what you dehumanize you can abuse. It proves eugenic\nthinking\nis still very much with us, and flourishing amongst a set of the very rich.\u201d\nMark Yarm\n\u201cThis year, I did three very fun pieces for\nThe\nNew Yorker\n's Talk of the Town. For\nthe most recent one\n, I went horseback riding (my first time!) with Lisa Hanawalt, the production designer for\nBoJack Horseman\nand author of\nI Can't Stop Thinking About Horses and Sex\n. If you'll allow me to brag for a moment, I got this amazing note from the story's fact checker: \"I'm not sure I've ever said this before but: I've got nothing. No notes, no changes. A perfect game!\" Links to my other two Talk stories from 2026 are\nhere\n.\u201d\nAlessandra Bergamin\n\u201cFor\nXtra\nmagazine, I wrote about the killing of Kai Sorem \u2014 a 26-year-old activist from the Seattle area who had traveled to the Philippines to volunteer alongside marginalized farming communities. Her killing, at the hands of the Philippines military, showed not only how social movements are deeply linked but the additional challenges that LGBT environmental defenders face in the field.\u201d\nBenjamin Swift\n\u201cFor\nThe New York Times\n, I\nreported on\nthe shadowy political operator who brought MAGA to Latin America along with colleagues Genevieve Glatsky, David C. Adams, and Mar\u00eda Silvia Trigo. The piece involved months of reporting, dozens of interviews, and tracking down current and former government officials. Though Fernando Cerimedo's pregnant ex-girlfriend was shot back in August, I think the piece still lends insight into Trump's growing sway in Latin America.\u201d\nTobias Carroll\n\u201cMy book about the horror film\nKill List\nwas published as part of Bloomsbury Academic's Timecodes series! The series takes a minute-by-minute approach to different films (as well as one episode of\nTwin Peaks: The Return\n), and I was thrilled to be able to contribute to it. Earlier this year, Repeater Books published Ben Wheatley and Amy Jump's screenplay for the film, and I'm hoping that an uptick in\nKill List\n's bookshelf presence can get more people talking about this wonderfully unsettling movie.\u201d\nSophie Brookover\n\u201cAs a lifelong museum enthusiast, I was thrilled when my editor at\nFunworld\n, a trade journal for the attractions industry, accepted my pitch about what big museums can learn from their niche siblings. The resulting piece, \"\nTiny But Mighty: The Impact of Small Museums\n\", draws on interviews with staff at Philadelphia's Mutter Museum, the National Mustard Museum in Wisconsin, England's Museum of English Rural Life, and the Tenement Museum on Manhattan's Lower East Side. Staff in the museums' research, interpretation, marketing, and curation teams were so generous and forthcoming in their conversations with me -- they made it easy to write something substantive about the intrinsic, social, and cultural value of pursuing ultra-specialized interests.\u201d\nIlana Masad\n\u201cReality TV is an escape for many of us, but it's also a series of rich texts worthy of consideration. This year, my co-editor Stevie Seibert Desjarlais and I published\nHere for All the Reasons: Why We Watch The Bachelor\n,\nan anthology of essays that ask why so many of us keep coming back to one of the ur-texts of modern reality TV. Fun, funny, and also full of wisdom from our incredible contributors (including\nLove to See It\n's Emma Gray and Claire Fallon and critically acclaimed authors like Prisca Dorcas Mojica Rodr\u00edguez, Samantha Allen, Carolyn Hyunh, and many more), it's the perfect holiday read for you or your reality TV-obsessed loved one!\u201d\nRen\u00e9e Lynn Reizman\n\u201cHere\u2019s a\npiece\npublished back in January, which won best literature feature at the national arts & entertainment journalism awards earlier this month. I wrote this feature on the younger generation of cowboy poets in Los Angeles. Moseying into the scene as a writer and earnest fan was a peak journalist moment for me, and shows how important it is for publications to keep supporting stories often deemed \u2018too niche\u2019 for wide audiences.\u201d\nMonya De\n\u201cA\nreview\nof a language fan's dream play, English. In which one of the stars turned out to be someone I had been a fit model for on TV. Only in LA!\u201d\nRea McNamara\n\u201cI'm happy with how this piece turned out;\nHyperallergic\npublished it in August. It's a profile of the Korean conceptual artist Kimsooja, revisiting her first North American solo exhibition, mounted in Toronto nearly 30 years ago. By speaking with her about her recent MOCA survey\u2014and conducting archival research about her previous show\u2014I traced how that show and the place-based connections she made on her last visit to the city have shaped her career today.\u201d\nLygia Navarro\n\u201cReporting this investigative\npiece\non disability accommodation denials in Canadian academia was intense, and involved careful negotiation of anonymity with sources afraid of losing their jobs for speaking out about being denied legally-protected accommodation. I interviewed students, professors and university staffers about the lengths they'd gone to trying to get schools to provide accessibility -- battles that were often in vain. Afterwards, I heard from student and instructor readers worldwide with similar experiences who said they felt seen. As a disabled journalist, reporting on injustices faced by disabled folks can be trying, but I know I was able to get a much deeper view into the story because of my cultural competence from belonging to the disabled community.\u201d\nAlejandra O'Connell-Domenech\n\u201cThe\narticle\nwas published in National Geographic's animals section in early December and is about how spiders use the Earth's atmosphere electric fields to travel long distances. Scientists have been trying to figure out how spiders use their webs to travel for at least 200 years. Aristotle noticed spiders floating in the air on silk webs and Charles Darwin noted it in the diary he kept on the HMS Beagle. Seeing the article go up on the site was a great way to finish out the year.\u201d\nConor Crockford\n\u201cI\npublished\nmy second collection\nWith One's Own Eyes\nwith Moonstone Press.\u201d\nKayla Clough\n\u201cI'd love to submit a podcast I produced this October for ESSENCE's Black Women In. The episode, \"\nWhy Stepping Back Is Essential With Anifa Mvuemba\n,\" hosted by Rechelle Dennis, explores Anifa's journey as a Black woman founder. She emphasizes why it's okay to \"rest\" and put yourself first, even when you're at the top of your game after 15 years in the fashion industry. Anifa also reflects on being named ESSENCE's Entrepreneur of the Year and why being celebrated by her community feels \"empowering.\"\nAli M Latifi\n\u201cI saw the listing from\nPlayboy\nasking for stories about what masculinity means in different parts of the world. I thought pitching from Afghanistan would be fun, but unlikely. To my surprise, they picked it up. I had to report a little covertly and anonymize all the sources because of the outlet, but it was still pretty cool to say I had a\nstory\nin\nPlayboy\n.\u201d\nLynn Hallarman\n\u201c\nA Long Island doctor\nonce treated 9/11 responders who were dying. Now she\u2019s a reporter and trying to figure out why the illnesses haven\u2019t stopped.\u201d\nBlane Bachelor\n\u201cIn 2026, I had the privilege of working on one of the most challenging \u2014 and fulfilling \u2014 projects of my career: writing\n100 Haunts of a Lifetime: The World's Ultimate Supernatural Destinations\nfor National Geographic (available for pre-order). A 400-page book scheduled for publication on August 10, 2027 (just in time for spooky season!), the project allowed me to deep dive into two of my longtime passions \u2014 travel writing and all things spooky, scary, or mysterious. The result serves up something for every thrill seeker, from graveyards that give you goosebumps to truly terrifying caves, forests, and even a remote French ch\u00e2teau.\u201d\nYael Grauer\n\u201cI loved this\npost\nbecause it was the first thing I wrote after getting laid off from Consumer Reports, and I love The Verge so much and have always wanted to write for them. Then they got these great zombie drawings... I felt like I was learning about the implications of vibecoding along with the audience I was writing for, so it was great to have such solid sources. It's been interesting to watch their predictions play out.\u201d\nColin Hanner\n\u201cOld Joliet Prison has found a second life as a museum, a haunted house and, most recently, a ballpark, while Stateville, the prison built to replace it, is coming down. I spoke with more than a dozen people about who gets to shape the site's history, and whether a place can entertain visitors and still be honest about what happened there. The\nstory\ngrew out of the past few years I've spent working with men and women inside three Illinois prisons, including Stateville before it was largely emptied in late 2024.\u201d\nAndrew Rosenblum\n\u201cThanks to answering an open pitch call I saw on Study Hall, I published a\nfeature\nfor the MIT Technology Review this fall on how DARPA has invested tens of millions of dollars to invent \"fake blood\" -- transfusion products that are shelf-stable and either fully or partially synthetic. At a conference, a scientist told me that after a mass casualty event, enlisted personnel line up to give blood. That's because blood is hard to preserve in a way that keeps its components usable, even with refrigeration or freezing. The military science will benefit civilian medicine as well -- only 1-2% of our ambulance systems allow for transfusion products onboard, leading to about 10,000 preventable deaths in the U.S. each year.\u201d\nSara Kaye Larson\n\u201cWe celebrated America's 250th birthday by uncovering the lesser-known stories of all the intrepid women that fearlessly contributed to the country's revolutionary era. From saving ol' George Washington with sustenance to espionage to radical thought leaders, these are women everyone should get to know. My co-host Joanna Vantaram and I were aware of all of the conflicted feelings people were having around\nAmerica's 250\n. So we chose a topic that was a reminder of the gumption, grit, and formidability of women in America.\u201d\nLola Rosario Aponte\n\u201cMy\nop-ed\nis a cultural critique piece seeking to draw awareness to the broader context of toxic masculinity and the HERstory of beauty pageants on the Caribbean island archipelago.\u201d\nJordan Gass-Poor\u00e9\n\u201cFor\nThe Margin\n, Jordan Gass-Poor\u00e9 and Helina Selemon exposed the deadly consequences of inadequate cooling access in New York City, showing how unaffordable air conditioning and unequal heat protections leave Black residents disproportionately vulnerable to extreme summer temperatures.\u201d\nAmy Omar\n\u201cI'd like to\nmy narrative nonfiction piece in The Markaz Review. I contributed to the issue themed around \"Mother Tongue\". The piece is about the repercussions resulting from a severance of cultural ties (mother tongue) and how that can manifest in physical ailments.\u201d\nJulia Scott\n\u201cWith all the bad news circulating about the struggles of new college grads trying to find work, there is a bright spot in the skilled trades. A lot of youths find their way there by entering skills competitions for fun. These skills contests are a little-known subculture in the U.S. that are helping set kids up for AI-proof careers. I profiled three such students in\nThe Guardian\n.\n\u201d\nDeborah Copperud\n\u201cMy new\npodcast\n, Read Minnesota Books, was an impulse project born out of my anger at the federal occupation and my frustration at major media outlets reducing book coverage. Turns out, I really enjoy interviewing authors, expanding my own reading list, and highlighting Minnesota literary culture. I released over thirty episodes this year and I have lots of fun interviews planned for 2027.\u201d\nRebecca Bratburd\n\u201cFor\nQuiltfolk\nmagazine, which covers quilt culture in America, I wrote about Michelle Vincent. \u201cIt\u2019s just as important for boys to know how to sew as girls,\u201d Michelle Vincent said\u2014and in her Springfield, Missouri home, those words shape far more than quilts. As she balances a thriving longarm business with raising four sons, sewing is a way to teach creativity and self-reliance, and, perhaps most importantly, create space for the conversations that matter most. This story explores how one family is stitching together practical skills, lasting memories, and a love of quilting that will carry into the next generation.\u201d\nEkemini Ekpo\n\u201cFor\nThe Brooklyn Rail\n,\nI wrote a review of Saidiya Hartman's \"Minor Music at the End of the World,\" which ran at the Brooklyn Academy of Music for a single weekend in December. Hartman's theatrical work builds upon three essays, which she also wrote, in service of imagining \u201cthe possibility of Black life at the end of the world.\u201d My essay explores the messy work of making \"a play out of no play.\"\nDevin Pope\n\u201cI'm particularly proud of my feature that ran in the first issue of\nTomato Tomato\n,\nAlicia Kennedy's new magazine that publishes food writing about culture. My article,\nInventing a New Thing\n, is about how four food writers (Hannah Selinger, Julia Turshen, Adam Roberts, and Mark Kurlansky) turned to fiction and why this is great news for readers.\u201d\nBrittany Kooienga\n\u201cTwo things seemed to be everywhere in pop culture this year:\nHeated Rivalry\nand divorce. I wanted to explore what happens when the two collide, and tell the stories of the women who found one through the other. For some women, watching Shane and Ilya\u2019s fictional love story became an unexpected catalyst for reevaluating their own marriages \u2014 and ultimately walking away. It was a story about the power of pop culture to hold up a mirror to our real lives, sometimes revealing things we weren't ready to see. My\nSeptember feature for ELLE magazine\nwent viral upon publication, sparking intense online conversation, discussion on talk shows (including\nToday Australia\n), think pieces examining the phenomenon, and even a social media boost from\nHeated Rivalry\nauthor Rachel Reid herself.\u201d\nLily Goldberg\n\u201cWhen Dolly Parton passed this summer, I got a message from my editor asking if I'd like to be an \"understudy\" for writing her Afterword, the Pitchfork version of an obituary considering an artist's life and music. I ended up writing a \"\nSaturday Track\n,\" our shorter version of Pitchfork's classic Sunday Review, about \"I Will Always Love You\"\u2014a classic love song that I interpreted as an assertion of autonomy. It was an honor to pay tribute to Dolly!\u201d\nDeepti Kannapan\n\u201c\nFire's Ally\nis a fantasy climate-fiction with queer characters, sci fi elements, and coming of age themes. It is cozy-adjacent but has high stakes. You'll like it if you like deep, immersive world-building and political intrigue.\u201d\nAndrea Javor\n\u201cOne of my proudest writing accomplishments of 2026 was making my debut in the\nNew York Times\nwith a reported\npiece\nfor Well about the benefits and safety of dry needling. This assignment stretched me as a writer, challenging me to dig into scientific research, develop my skills interviewing medical experts and translate complex information into accessible prose. I\u2019m particularly proud of how much I learned about the craft of reporting in the process.\u201d\nAndrea Cooper\n\u201cFor\nThe Guardian\n, I reported on the growing number of Jewish people in the U.S. who are seeking purpose and community through farming. Though Jews have been farmers since ancient times, there's a renewed interest among Jews in farming as an expression of their religion, culture or values. Farmer Wendy Rhein, featured in the story, said she feels \u201cmore self-aware, more confident, more alive and whole as a human being here, doing this, than I ever felt living in Manhattan \u2026 This way of life \u2013 attaching yourself to land and animals and seasonality \u2013 is a constant sense of joy.\u201d\nMatthew King\n\u201cThis summer, I launched the independent podcast\nTalking Trash\n, a hybrid narrative interview show about the waste upstream of the household bin: coal ash, forever chemicals, garbage ships, abandoned skyscrapers. The project grew from a decade writing about waste in essays and reported pieces, and I developed it through Stony Brook University's podcast incubator. The first seven episodes take on the largest industrial disaster in U.S. history and the workers who cleaned it up, a banned pesticide still in the soil of the West Indies, a ghost ship of Philadelphia garbage no port would take, a Belfast poet's decade working night shifts in a plastics factory, and more. Spotify named it a Breakout Show of 2026.\u201d\nJanine Parkinson\n\u201cAs a student pilot in Santa Monica who dreams of owning a plane, I worked through every scheme to get one for free, the lottery, $100 raffles, a wealthy long-lost uncle, a disgruntled retiree, and a haunted, sun-faded airplane in the southeast parking area at Santa Monica Airport. It was the\npiece\nwhere I got to let my sense of humor loose, and underneath the jokes is the real dream: I working on earning my certificate then finding a real way to own a plane of my own. For now, I have just the tail number.\u201d\nAlanna Schubach\n\u201cThis year,\nThe Literarian\nand I launched the Insufferable Bastards podcast, snobby commentary on contemporary literature, publishing, arts, entertainment, and politics. Our most recent episode,\nFeuds!\n, opens with Norman Mailer vs. Gore Vidal and a discussion of literary feuds and why they've died out, as well as everything from\nLonesome Dove\nto the movie\nMargaret\nto the O.J. Simpson trial, and more. You can listen on\nSpotify\n,\nApple podcasts\n,\nYouTube,\nor Substack.\u201d\nAdam Popescu\n\u201cI'm very proud to share that I'll be launching a writing retreat\nnext May in India with a trio of accomplished international authors\n. We'll be focusing on fiction, non-fiction and memoir, with workshops, one-on-ones, and mentoring. And we'll be ",
    "digest_date": "2026-12-31"
+  },
+  {
+   "source": "Study Hall",
+   "subject": "Media Opps: Business Insider, Atria Books, The Boston Globe",
+   "id": "<flrIHGPLSqqR9P7WtkkbAw@geopod-ismtpd-31>",
+   "date": "Thu, 31 Dec 2026 15:45:56 +0000 (UTC)",
+   "body": "Media Opps: Business Insider, Atria Books, The Boston Globe\nA weekend editor role with a salary range of $76,000 to $81,000\nDecember 31, 2026\nMedia Opps: Business Insider, Atria Books, The Boston Globe\nA weekend editor role with a salary range of $76,000 to $81,000\nICYMI: Interview with Andrew Cockburn\nOn the latest podcast\nepisode\n, Andrew Cockburn, the Washington editor at\nHarper\u2019s Magazine\n, discussed his reporting on the AI bubble and American foreign policy. The episode is available on\nApple Podcasts\nand\nYouTube\n.\nExposing the AI Bubble & War Machine (Andrew Cockburn)\nThe listings are now posted throughout the week on our\nOpportunity Finder\n.\nIf you have any technical questions or want to submit an opportunity m, please email \u2018\nsupport AT studyhall DOT xyz\nwith \u201cOpps:\u201d in the subject line.\nPlease note:\nAnything marked as \u201c\nNEW\n\u201d is from the past seven days and is included alongside newly added opps (but more than one week old). Finally, old opps from previous issues with upcoming deadlines are listed at the end of the newsletter.\nOTHER RESOURCES\n\u25b6 Add to the Rate-Sharing Database\nThe\nFreelance Solidarity Project\nmaintains an ongoing\nRate Sharing Database\nto build a clearer picture of freelance pay\u2014and, ultimately, change how we are paid. Add your rates, and help build a more equitable future for freelancers in the industry.\nCALLS FOR PITCHES\nPlease note:\nWe are not endorsing every publication or company listed here. Engaging with a publication or company is entirely up to the reader. We currently sort each section from the most to least recently posted.\nFinal note:\nBefore pitching,\nalways\ncheck the links to confirm the opportunities are still available.\nTIME-SENSITIVE PITCH CALLS\nNEW:\n-The Verge News and Reports Editor, Meredith Haggerty, shared with Study Hall that she is calling for pitches of reported stories for a package on how AI is changing the landscape for small businesses, artisans and online creators. They want human-centered pieces featuring interviews with business owners, creators and experts, exploring how accessible AI tools are creating opportunities, disrupting livelihoods and changing competition for smaller companies and independent workers. The rate is a flat project fee of $800 for an approximately 800-word story.\nThe pitch deadline is January 5, with completed stories due January 22.\nEmail a pitch and several writing samples to\nmeredith@theverge.com\nwith \u201csmall business pitch\u201d in the subject line. See our\nOpps Finder listing\nfor more info.\n(Dec 28)\n-Short Story, Long is\naccepting submissions\nof short stories 2k-8k words long (with the 3,000-5,500 range being preferred). Every published story will be paired with original art, and both writer and artist are each paid $150. Submit through their\nSubmittable page\nthrough the end of 2026. See our\nOpps Finder listing\nfor more info.\n(Dec 17)\n-Sask Dispatch is always\ncalling for pitches\nof \u201cshort essays, profiles, and reviews\u201d on \u201cgrassroots activism, environmental activism, rural stories, Indigenous rights, arts and culture, economic justice, ecology, gender equity, harm reduction, and more.\u201d \u201cWe welcome pitches from unpublished writers, seasoned freelancers, front-line activists, and anyone with a compelling story.\u201d The rate is $100 for profiles, short essays, and reviews (less than 1,000 words). Send pitches to\namielle@briarpatchmagazine.com\nby December 30. See our\nOpps Finder listing\nfor more info.\n(Dec 17)\n-Limit Break Comics is\ncalling for pitches\nof crime noir comics featuring Greek mythology for its upcoming anthology,\nReturn to Shadow\n. The book will feature 24 four-page comics, with each story incorporating an element of Greek myth and a crime noir twist. The editors are seeking 20th-century settings for retellings of Greek myths, and all stories must be completed in full color. The rate is \u20ac100 per page, payable via PayPal to one specified address. Submit pitches through the\npitch form\nby January 30\n. See our\nOpps Finder listing\nfor more info.\n(Dec 14)\n-Floodlight is\ncalling for pitches\nfor 1,000 to 2,000-word investigations into the plastics industry. Contributors will pursue clear accountability angles examining plastic pollution, public health effects, industry lobbying, disinformation, and greenwashing, with priority given to stories highlighting environmental injustices affecting vulnerable communities. The publication is seeking freelance journalists with relevant writing samples to deliver thoroughly fact-checked stories\nslated for January publication\n. Pay is $2 per word. See our\nOpps Finder listing\nfor more info.\n(Nov 25)\nEVERGREEN PITCH CALLS\n-Fansplaining is\ncalling for pitches\nof \u201cfeatures, criticism, and personal essays on fandom and fan culture.\u201d They are \u201cespecially interested in global perspectives and marginalized demographics, and want to encourage early career writers to reach out as well\u2014while our editorial standards are rigorous, we are excited to work with new voices.\u201d The rate is $300 per piece. Send pitches through their\npitch form\n. See our\nOpps Finder listing\nfor more info.\n(Dec 17)\n-Playboy is always\ncalling for pitches\nof \u201csharp voices and original ideas that push against convention.\u201d They publish \u201ca mix of fiction, non-fiction, and poetry, with a particular focus on work that challenges the status quo and pushes the boundaries of traditional storytelling.\u201d The rates range from $250 to $1,000. Send pitches through their\npitch form\n. See our\nOpps Finder listing\nfor more info.\n(Dec 14)\n-Mothership is always\nlooking for pitches\nof \u201carticles in a wide variety of story formats\u201d on the intersection of games and identity, specifically as it pertains to gender, sexuality, and the bodies we inhabit in reality and in games. They publish investigative reporting, coverage of game studios run by people who aren\u2019t cisgender men, and games criticism through a gender or queer lens. They also publish well-considered news analysis and opinion, and personal essays from people of marginalized genders, races, classes, and abilities. The rate is $250 per story, and they accept pitches from new voices. Send pitches to\nteam@mothership.blog\n. See our\nOpps Finder listing\nfor more info.\n(Dec 14)\n-Kotaku is always\ncalling for pitches\nof \"unique angles or access to provide our readers with exclusive insights, information, or high-quality writing about something they never knew they wanted to read about before.\" They are particularly interested in feature stories, opinion pieces, essays, reported scoops, sweeping investigations, and fascinating interviews. They are not interested in reviews or previews. The rate is $150 for short features (750-1,000 words) and $300 for more in-depth articles. Send pitches to\npitches@kotaku.com\n. See our\nOpps Finder listing\nfor more info.\n(Dec 14)\n-Jank is always\ncalling for pitches\nof \u201cfeatures, opinions, recommendations and things that introduce or explain PC games.\u201d They want to \u201cencourage pitches from new writers, and those with diverse backgrounds.\u201d The rate is \u00a3250 for a 1,000-1,750 word feature. Send pitches to\npitches@jank.cool\n. See our\nOpps Finder listing\nfor more info.\n(Dec 14)\nFELLOWSHIPS, INTERNSHIPS, AND RESIDENCIES\n-The News & Observer is\naccepting applications\nfor 10 week paid internships in Raleigh, NC covering breaking news, metro and politics, and service journalism. Interns will report daily and enterprise stories, cover breaking news in real time, produce vertical video, and use analytics and social media to reach audiences. Applicants should have sharp news judgment, digital and SEO skills, a commitment to accuracy and fairness, and the ability to meet deadlines and build relationships with diverse communities. College journalism experience is strongly recommended; previous professional newsroom or freelance experience is a plus. The rate is $18 per hour.\nApply with a r\u00e9sum\u00e9, cover letter, and three to five writing samples by January 31.\nSee our\nOpps Finder listing\nfor more info.\n(Dec 21)\n-New America is\naccepting applications\nfor its Class of 2028 New America Fellows program, which supports \u201cthinkers, creators, and storytellers whose work shapes public conversation on the defining issues of our time.\u201d The fellowship provides unrestricted funding, a supportive community, and increased visibility for narrative-driven nonfiction projects, including books, films, longform articles, and podcasts. Applicants should have substantial reporting on their project or significant experience in the field it covers. The stipend is $50,000, and the program is open to U.S. citizens and permanent residents.\nApply through the\napplication page\nby February 1.\nSee our\nOpps Finder listing\nfor more info.\n(Dec 17)\n-STAT is\naccepting applications\nfor its Disability in Health Care Reporting Fellowship, a 12-month program for journalists interested in covering disability issues while building their health and science reporting skills. The fellow will report on barriers to health care access for disabled people, cultivate sources, and write a mix of breaking news, scoops, and enterprise. Candidates should have up to five years of professional journalism experience, with a strong interest in reporting on disability issues. The salary is $75,000.\nApply through the\nfellowship page\nby January 22.\nSee our\nOpps Finder listing\nfor more info.\n(Dec 16)\n-Fader is\nhiring\na Spring 2027 Writing Intern based in NYC to cover music news and interview artists. They will cover music news, transcribe interviews, and research cultural trends, with the opportunity to interview artists and write about regional scenes. Candidates should be enrolled in an undergraduate or graduate program, have a deep curiosity about music across genres, and have a willingness to learn and meet deadlines. This is an unpaid role, but will count toward college credit. See our\nOpps Finder listing\nfor more info.\n(Dec 14)\n-The International Women\u2019s Media Foundation is\naccepting applications\nfor the 2026 Alicia C. Shepard Legacy Fellowship, which provides grants of up to $3,500 to women and nonbinary journalists of any nationality for ambitious reporting projects, professional development, and opportunities that advance diversity in journalism. Applicants must work primarily as journalists and have at least three years of professional journalism experience outside internships. Applications must be submitted in English, though reporting may be conducted in any language. Grants of up to $3,500 are available.\nApply through the\nfellowship page\nby January 11.\nSee our\nOpps Finder listing\nfor more info.\n(Dec 14)\n-The Allbritton Journalism Institute is\naccepting applications\nfor its two-year journalism fellowship program, which is open to applicants authorized to work in the US for the full duration of the fellowship. Applicants must be able to work in the US without employment-based immigration sponsorship. Apply through the fellowship\napplication page\nby January 31, 2027\n. See our\nOpps Finder listing\nfor more info.\n(Dec 09)\n-UC Berkeley is\naccepting applications\nfor the Ferriss-UC Berkeley Psychedelic Journalism Fellowship, which supports journalists producing in-depth print and audio reporting on the science, policy, business, and culture of psychedelics. The program awards eight $10,000 reporting fellowships and two $15,000 investigative reporting fellowships annually. Applicants should have compelling, underreported story ideas grounded in political, economic, scientific, or cultural contexts. Journalists of all nationalities and backgrounds are eligible. Fellowships provide $10,000 or $15,000.\nApply through the\nfellowship page\nby January 31.\nSee our\nOpps Finder listing\nfor more info.\n(Dec 03)\nFULL-TIME JOURNALISM JOBS\nNEW YORK CITY\nNEW:\n-Business Insider is\nhiring\na Showrunner and host for its flagship YouTube series, Big Business, to manage, produce, and present on-camera for original episodes. They will pitch and research stories, conduct interviews, write scripts, plan shoots, and oversee post-production. Candidates should have experience producing high-performing YouTube journalism and reporting on business trends. The salary range is $135,000 to $160,000. See our\nOpps Finder listing\nfor more info.\n(Dec 30)\n-Intelligencer is\nhiring\na Staff Editor based in NYC to drive political coverage and manage a roster of writers. They will edit original reporting, manage outside contributors, and work within the 24/7 news cycle. Candidates should have three or more years of newsroom experience, strong digital editing skills, and the ability to meet deadlines. The salary range is $86,263 to $94,500. See our\nOpps Finder listing\nfor more info.\n(Dec 23)\nWASHINGTON, DC\nNEW:\n-The U.S. Travel Association is\nhiring\na Hybrid Writer and Editor based in Washington, DC to originate, write, and edit substantive content on priority issues, including policy, advocacy, research, economic trends, and industry developments. They will develop original editorial content for the association\u2019s website, industry updates, and issue explainers, translating organizational messaging into foundational content for various channels. Candidates should have three to five years of experience in communications, journalism, or content development, a bachelor\u2019s degree in a related field, and a strong writing portfolio demonstrating clarity and editorial judgment. The salary range is $85,000 to $97,000. See our\nOpps Finder listing\nfor more info.\n(Dec 30)\nNEW:\n-Axios is\nhiring\na Reporter based in Washington, DC to cover the politics and policy of artificial intelligence. They will break news on AI legislation, regulation, and enforcement, develop sources across federal agencies and tech companies, and co-author the daily Axios AI+ newsletter. Candidates should have a track record of breaking original news on tech policy, federal policy, or a closely related beat, and experience collaborating across desks. The salary range is $100,000 to $140,000. See our\nOpps Finder listing\nfor more info.\n(Dec 28)\n-Transformer is\nhiring\na Staff Writer based in Washington, DC to produce fast, argued analysis for AI policymakers. They will write original analysis, report on AI policy, and contribute to the Transformer Weekly newsletter. Candidates should have a record of sharp, original writing about policy, politics, or technology, and be comfortable approaching sources and experts. The salary range is $120,000 to $170,000.\nApply by January 14.\nSee our\nOpps Finder listing\nfor more info.\n(Dec 22)\nCALIFORNIA\nNEW:\n-Business Insider is\nhiring\nan Executive Editor, Technology based in San Francisco, CA to lead its award-winning technology team of around a dozen people in the U.S. The role involves setting daily priorities and shaping long-term coverage strategy, developing story ideas, and managing and developing the team. Candidates should have at least 10 years of business journalism experience, a successful track record of getting scoops, and experience reporting or editing on the tech industry. The salary range is $225,000 to $275,000. See our\nOpps Finder listing\nfor more info.\n(Dec 28)\n-Reuters is\nhiring\na Technology Correspondent based in San Francisco, CA to break news on AI and technology. They will produce exclusive stories on public and private companies, deliver high-impact coverage of major breaking news, and collaborate with a global team on enterprise stories. Candidates should have at least 10 years of experience reporting or editing at a major news organization, a track record of producing original business stories, and the ability to cultivate non-obvious sources. The salary is $72,000. See our\nOpps Finder listing\nfor more info.\n(Dec 15)\n-POLITICO is\nhiring\na California Education Reporter based in Sacramento or the San Francisco Bay Area to cover higher education and K-12 policy and politics for California and national audiences. They will break news, produce enterprise reporting, track education legislation and budget debates, cultivate sources across state government and public education, and connect California policy decisions to national trends. Candidates should have experience breaking policy news, strong writing skills, knowledge of state politics and government, and the ability to produce spot news and enterprise on deadline. The salary range is $80,000 to $90,000. Apply with a r\u00e9sum\u00e9, cover letter, and three to five clips. See our\nOpps Finder listing\nfor more info.\n(Dec 14)\nOTHER LOCATIONS\nNEW:\n-The Banner is\nhiring\na Local Government Reporter based in Rockville, MD to cover local government in Montgomery County, Maryland. They will produce accountability-focused journalism on the county council and executive office, break news on compelling stories, and collaborate with the audience and data teams. Candidates should have at least two years of experience in a newsroom or journalistic setting, strong writing skills, and familiarity with public records requests. The salary range is $65,000 to $80,000. See our\nOpps Finder listing\nfor more info.\n(Dec 30)\nNEW:\n-The Boston Globe is\nhiring\na Director of Photography based in Boston, MA to lead the photo department's vision, people, and output across print and digital. They will set editorial standards, make final decisions on high-stakes imagery, and manage a team of staff photographers and picture editors. Candidates should have experience managing a newsroom photo operation and a track record of strong news judgment. The salary range is $139,000 to $165,000. See our\nOpps Finder listing\nfor more info.\n(Dec 30)\n-Courier Newsroom is\nhiring\na Contract Reporter based in New Hampshire to produce original reporting for its New Hampshire newsroom, The Granite Post. They will produce two original story packages per week on New Hampshire politics and policy, connecting state and local decisions to the lives of residents. Candidates should have three or more years of reporting experience with a focus on politics or public affairs, strong reporting and writing skills, and deep familiarity with New Hampshire's political landscape. The rate is $560 per deliverable. See our\nOpps Finder listing\nfor more info.\n(Dec 21)\n-Chicago Public Media is\nhiring\na High School Sports Reporter based in Chicago, IL to cover high school sports across the region. They will break news, produce game coverage, and tell human-interest stories about athletes and coaches. Candidates should have one to two years of experience covering sports, strong reporting instincts, and proficiency with social media and digital publishing tools. The salary range is $72,828 to $86,100. See our\nOpps Finder listing\nfor more info.\n(Dec 15)\n-Axios is\nhiring\na Reporter based in Toledo, Ohio to cover local news, lifestyle, and sports for its growing local news initiative. They will author a daily newsletter, maintain a social media presence, and break news in the Toledo and Bowling Green areas. Candidates should have experience covering news in the region, excellent sourcing, and the ability to work on deadline. The salary range is $75,000 to $110,000. See our\nOpps Finder listing\nfor more info.\n(Dec 15)\n-Chicago Public Media is\nhiring\na Sports Business Reporter/Columnist based in Chicago to cover stadium and arena developments, team ownership, public financing, league business, and major sporting events. They will cultivate sources to break news, write informed analysis and columns, and collaborate with the Sports team on audience strategy. Candidates should have at least three years of journalism experience, strong writing skills, and familiarity with public records and financial documents. The salary range is $87,500 to $105,000. See our\nOpps Finder listing\nfor more info.\n(Dec 15)\nREMOTE-FRIENDLY OR MULTIPLE LOCATIONS\nNEW:\n-Business Insider is\nhiring\na hybrid leader for its U.S. technology team based on the West Coast to oversee coverage of the tech industry, venture capital, enterprise technology, AI and Silicon Valley. They will set coverage priorities, develop and edit scoops and features, manage and coach editors and reporters, shape long-term editorial strategy, and coordinate coverage with international teams and newsletter, video and events colleagues. Candidates should have at least 10 years of business journalism experience, a track record of breaking major stories and developing sources, strong leadership and editing skills, and ideally experience covering the technology industry. The salary range is $225,000 to $275,000. See our\nOpps Finder listing\nfor more info.\n(Dec 30)\nNEW:\n-The American Journalism Project is\nhiring\na remote Editorial Associate based in the US to provide writing and editorial capacity across the organization\u2019s communications work. They will draft original content, develop communications plans, and prepare materials for press outreach and executive engagements. Candidates should have experience developing communications for an organization, excellent writing and editing skills, and familiarity with press materials and AP style. The salary range is $73,513 to $80,864. See our\nOpps Finder listing\nfor more info.\n(Dec 30)\nNEW:\n-The Atlantic is\nhiring\na Design Director based in Washington, DC or NYC to lead a new team focused on visual storytelling design across social platforms, podcasts, video, and data-driven journalism. They will oversee a team of designers creating social and podcast designs, motion graphics, and data visualizations, while developing systems and workflows for ambitious work. Candidates should have a track record in editorial design or visual journalism, experience leading designers in a news environment, and expertise in Adobe Creative Cloud and Figma. The salary range is $105,000 to $175,000. See our\nOpps Finder listing\nfor more info.\n(Dec 28)\nNEW:\n-The Verge is\nhiring\na remote Weekend Editor based in the US to run the publication\u2019s weekend edition. They will curate the homepage, cover breaking news, and write short-form stories. Candidates should have substantial experience editing short-form news stories or self-publishing, a",
+   "digest_date": "2027-01-01"
   }
  ],
  "jobs": [
-  {
-   "title": "Editorial and Communications Associate",
-   "employer": "",
-   "location": "Alexandria, Virginia",
-   "link": "https://jobs.prsa.org/job/editorial-and-communications-associate-alexandria-virginia-3720",
-   "source": "PRSA",
-   "description": "Editorial and Communications Associate in Alexandria, Virginia | Public Relations Society of America Commute Time Show on map From Location To Location 124 S West St, Alexandria, VA 22314, USA Job Summary: The Editorial and Communications Associate supports FSBPT's assessment and communications initiatives through editorial review, proofreading, newsletter development, and meeting support activities. This position ... Washington, District of Columbia (Hybrid) Posted December 4, 2026 Vice President, Communications ASIS International Remote Posted December 11, 2026 Director of Public Relations The Scotts Company LLC Marysville, OH Poste",
-   "link_checked": true,
-   "digest_date": "2026-12-30",
-   "id": "af1ab0121dd4"
-  },
-  {
-   "title": "Analyst in U.S. Defense Policy",
-   "employer": "Library of Congress",
-   "location": "Washington, District of Columbia",
-   "link": "https://www.usajobs.gov/job/895615600",
-   "description": "Grade 13/13. Pay $121785 to $158322. Application deadline 2027-01-06. The Library of Congress shares its vast collections of books, manuscripts, photographs, maps, audiovisual materials, and priceless artifacts to cultivate curiosity and spark imagination. We engage, inspire, and inform Congress and the American people with a universal and enduring source of knowledge and creativity. We seek highly talented professionals to join a vibrant and collaborative community. Your work here will have lasting impact on the Library and its users well into the future. Applicants must have had progressively responsible experience and training sufficient in scope and quality to furnish them with an acceptable level of the following knowledge, skills, and abilities to perform the duties of the position without more than normal supervision. Knowledge of U.S. defense policy. ** Ability to analyze public ",
-   "source": "USAJobs",
-   "link_checked": false,
-   "digest_date": "2026-12-30",
-   "id": "b50243d5df6d"
-  },
-  {
-   "title": "Staff Photo Editor, Projects & Initiatives",
-   "employer": "The New York Times",
-   "location": "New York City, NY",
-   "link": "https://jobs.spj.org/job/staff-photo-editor-projects-initiatives-new-york-city-ny-3b09963124b0a5461d76be9bde0fa9feb",
-   "source": "SPJ",
-   "description": "Staff Photo Editor, Projects & Initiatives in New York City, NY | Society of Professional Journalists The mission of The New York Times is to seek the truth and help people understand the world. That means independent journalism is at the heart of all we do as a company. It\u2019s why we have a world-renowned newsroom that sends journalists to report on the ground from nearly 160 countries. It\u2019s why we focus deeply on ... This is an in-office position, based in New York City and includes regular attendance in the office four days each week. | There may be some flexibility to work remotely per your departmental guidance. | 5+ years experience in a newsroom or equivalent. | Experience making quick decisions under deadlines and a high-pressure news environment. | $113,945.85 - $115,000 USD Candidate Use of GenAI Tools:",
-   "link_checked": true,
-   "digest_date": "2026-12-30",
-   "id": "ff58a3978d89"
-  },
-  {
-   "title": "Staff Writer/Editor",
-   "employer": "Columbia University",
-   "location": "Morningside Heights, NY",
-   "link": "https://www.mediabistro.com/jobs/3544301955-staff-writer-editor",
-   "source": "MediaBistro",
-   "description": "Staff Writer/Editor Job in Morningside Heights, NY at Columbia University Staff Writer/Editor Columbia University \u00b7 Morningside Heights, NY, USA \u00b7 21 hours ago Pay : $85,000-$90,000/yr Level : Experienced Job type : Full Time Save Job Apply on Company Site The Writer/Editor is a gifted storyteller who is able to research, write, edit, and produce a wide range of compelling content\u2014from news stories to marketing ... Manage projects, produce digital content (including website updates and e-newsletters), set deadlines, and ensure work is delivered on time and on message. | 3-5 years of experience as a writer and editor, preferably in an environment that required idea generation, collaboration, and flexibility. | Experience interacting with and interviewing leadership, prominent scholars, and other public figures.",
-   "link_checked": true,
-   "digest_date": "2026-12-30",
-   "id": "90187f504fa3"
-  },
-  {
-   "title": "Editor (Research and Data)",
-   "employer": "Muckrock Foundation",
-   "location": "Remote/Distributed Team, United States (Remote)",
-   "link": "https://www.journalismjobs.com/1694541-editor-research-and-data-muckrock-foundation",
-   "source": "JournalismJobs",
-   "description": "JournalismJobs.com - Job Listing - Editor (Research and Data) Editor (Research and Data) MuckRock Foundation Remote/Distributed Team, United States Save Share Facebook Twitter Linkedin Email Apply Now Date Posted December 28, 2026 Industry Digital Media Specialty Investigative Remote / Telecommute Telecommute Job Status Full-time Salary $110,000 to $120,000 Description: MuckRock Foundation is a nonprofit that helps ... MuckRock is a fully distributed team and this is a remote position: | work with member newsrooms to review and refine their requests for support, assign projects to the research team, and make sure work our team produces is accurate, thorough and delivered on deadline. | An editor with experience in investigative research and data. | Salary Range We have budgeted $110,000 to $120,000 for this role, based on relevant experience.",
-   "link_checked": true,
-   "digest_date": "2026-12-30",
-   "id": "f2ddfdca19cb"
-  },
-  {
-   "title": "Reporter, Axios Montgomery",
-   "employer": "Axios",
-   "location": "Montgomery, AL - Remote",
-   "link": "https://job-boards.greenhouse.io/axios/jobs/8460419",
-   "source": "Employer feeds",
-   "description": "The big picture: Axios is a modern media company dedicated to providing trustworthy, essential news in a format that respects readers' time. We're hiring a reporter to cover Montgomery, Alabama as part of our growing local news initiative . Why it matters: This reporter will help Montgomery residents understand what's happening in their own backyards, getting readers smarter, faster on the news, events and local ... Because this is a remote-optional job posting, this salary range takes into account all possible locations within the United States, but candidates will only be eligible for the salary range for their location. | What Axios brings to the table besides salary:",
-   "link_checked": false,
-   "digest_date": "2026-12-30",
-   "id": "97dc4aba383a"
-  },
-  {
-   "title": "Deputy Editor",
-   "employer": "Ladders",
-   "location": "United States (Remote)",
-   "link": "https://www.linkedin.com/jobs/view/4504797449/",
-   "source": "LinkedIn",
-   "description": "",
-   "link_checked": false,
-   "digest_date": "2026-12-30",
-   "id": "d420b8d124cc"
-  },
-  {
-   "title": "Public Relations Assistant",
-   "employer": "Bekuf",
-   "location": "Miami, Miami-Dade County",
-   "link": "https://www.adzuna.com/details/6024535204",
-   "description": "BEKUF brings together disciplined warehouse operations and useful technology to remove friction from growing supply chains. We design every process around real movement: how an item arrives, where it waits, who touches it and what the customer needs next. Job Description We are seeking an enthusiastic, articulate, and detail-oriented Public Relations Assistant to join our growing team in Miami, FL. In this role, you will support public relations initiatives, assist with corporate communications\u2026",
-   "source": "Adzuna",
-   "link_checked": false,
-   "digest_date": "2026-12-30",
-   "id": "c85cbc289789"
-  },
-  {
-   "title": "Reporter",
-   "employer": "Arizent",
-   "location": "Remote",
-   "link": "https://www.journalismjobs.com/1694538-reporter-arizent",
-   "source": "JournalismJobs",
-   "description": "JournalismJobs.com - Job Listing - Reporter Reporter Arizent New York, All Locations Save Share Facebook Twitter Linkedin Email Apply Now Date Posted December 28, 2026 Industry Digital Media, Trade Publications Specialty Financial Writing Remote / Telecommute Telecommute Job Status Full-time Salary $75,000 to $85,000 Description: Arizent is the trusted business information company that advances professional ... Develop ongoing beat coverage in the wealth management industry Cultivate sources and generate enterprise story ideas Report and break news on a tight deadline Research and write at least one news article a day Work clos | A passion for reporting, ideally with demonstrated experience covering wealth management, banking or other financial topics 3-8 years of experience in daily reporting Ability to write with clarity, insight and depth in a",
-   "link_checked": true,
-   "digest_date": "2026-12-30",
-   "id": "bdd34a5e598f"
-  },
-  {
-   "title": "Local News Reporter",
-   "employer": "Hearst Television",
-   "location": "Baltimore, MD",
-   "link": "https://www.mediabistro.com/jobs/3544391197-local-news-reporter",
-   "source": "MediaBistro",
-   "description": "Local News Reporter Job in Baltimore, MD USA at Hearst Television Local News Reporter Hearst Television \u00b7 Baltimore, MD USA \u00b7 1 day ago National multimedia company reaching 24 million households Pay : $65,000-$68,000/yr Job type : Full Time Save Job Apply with MB WBAL-TV, the NBC affiliate in Baltimore, Maryland is looking for a Reporter who can create story ideas, conduct informed interviews, develop sources, and ... You will be a versatile, enterprising self-starter who is fast, efficient, works well under tight deadlines, can develop sources, and has excellent live reporting skills. | The salary range for this position is $65,000.00 - $68,000.00. | Have and exhibit unwavering journalistic integrity and ethical standards Requirements Professional reporting experience Experience with enterprise reporting and ability to uncover details Your demo reel is indicative of ",
-   "link_checked": true,
-   "digest_date": "2026-12-30",
-   "id": "e016b2bbbea1"
-  },
-  {
-   "title": "Reporter, Axios Oklahoma City",
-   "employer": "Axios",
-   "location": "Oklahoma City, OK - Remote",
-   "link": "https://job-boards.greenhouse.io/axios/jobs/8466235",
-   "source": "Employer feeds",
-   "description": "The big picture: Axios is a growth-stage company dedicated to providing trustworthy, essential news in a format that respects readers' time. We're hiring a reporter to cover Oklahoma City as part of our growing local news initiative . Why it matters: This reporter will help Oklahoma City residents understand what's happening in their own backyards, getting readers smarter, faster on the news, events and local ... Because this is a remote-optional job posting, this salary range takes into account all possible locations within the United States, but candidates will only be eligible for the salary range for their location. | What Axios brings to the table besides salary:",
-   "link_checked": false,
-   "digest_date": "2026-12-30",
-   "id": "646d1beb3633"
-  },
-  {
-   "title": "Editor, Politics (Enterprise)",
-   "employer": "Ladders",
-   "location": "United States (Remote)",
-   "link": "https://www.linkedin.com/jobs/view/4504787936/",
-   "source": "LinkedIn",
-   "description": "",
-   "link_checked": false,
-   "digest_date": "2026-12-30",
-   "id": "2154511fc874"
-  },
-  {
-   "title": "Content Development Editor",
-   "employer": "Royal Society of Chemistry",
-   "location": "Washington, Washington, D.C.",
-   "link": "https://www.adzuna.com/details/6024389022",
-   "description": "Application Closing Date: 17 January 2027 11:59pm Salary: $80,000-$86,000 per annum plus benefits. Salary offers are determined by considering varied factors: relevant experience, skills and capabilities, the responsibilities of the role and the contribution an individual is expected to bring. Join our small and very friendly team at the Royal Society of Chemistry as a Content Development Editor and become a key ambassador for our world-leading publishing portfolio. Working closely with our Jou\u2026",
-   "source": "Adzuna",
-   "link_checked": false,
-   "digest_date": "2026-12-30",
-   "id": "dd20b35396c9"
-  },
-  {
-   "title": "Reporter",
-   "employer": "Arizent",
-   "location": "Remote",
-   "link": "https://www.mediabistro.com/jobs/3544391585-reporter",
-   "source": "MediaBistro",
-   "description": "Reporter Job in USA at Arizent Reporter Arizent \u00b7 USA \u00b7 Remote \u00b7 1 day ago A Platform for Professionals to Lead Level : Experienced Job type : Full Time Save Job Apply on Company Site Arizent is the trusted business information company that advances professional communities in financial and professional services. Through independent journalism, proprietary research, market intelligence platforms, influential ... Develop ongoing beat coverage in the wealth management industry Cultivate sources and generate enterprise story ideas Report and break news on a tight deadline Research and write at least one news article a day Work clos | A passion for reporting, ideally with demonstrated experience covering wealth management, banking or other financial topics 3-8 years of experience in daily reporting Ability to write with clarity, insight and depth in a",
-   "link_checked": true,
-   "digest_date": "2026-12-30",
-   "id": "176a998dacb7"
-  },
-  {
-   "title": "Social Video Producer, Podcast, Temporary",
-   "employer": "ProPublica",
-   "location": "Remote, United States",
-   "link": "https://job-boards.greenhouse.io/propublica/jobs/4737536006",
-   "source": "Employer feeds",
-   "description": "ProPublica is an independent, nonprofit newsroom that produces investigative journalism in the public interest. We are seeking a social video producer to adapt episodes of our investigative podcast into video that draws in new listeners and followers. About the show On \u201c Paper Trail ,\u201d listeners ride along as reporters talk to sources, uncover hidden facts and show you the receipts. Investigative reporter and host ... Shoot and direct on-camera segments with members of the podcast team, reporters and guests in studio, remotely and in the field. | Three or more years of video journalism or social video experience, including work adapting audio or long-form content into short-form video. | Experience conducting on-camera interviews and directing video subjects in person and remotely. | Experience with project management software such as Trello, Airtable or Notion.",
-   "link_checked": false,
-   "digest_date": "2026-12-30",
-   "id": "23020084d7ed"
-  },
-  {
-   "title": "Editorial Content Strategist, Digital & Insights",
-   "employer": "FTI Consulting",
-   "location": "New York, NY (Hybrid)",
-   "link": "https://www.linkedin.com/jobs/view/4454307254/",
-   "source": "LinkedIn",
-   "description": "",
-   "link_checked": false,
-   "digest_date": "2026-12-30",
-   "id": "ca076ab49157"
-  },
-  {
-   "title": "Communications",
-   "employer": "Advance Group Inc",
-   "location": "New York City, New York",
-   "link": "https://www.adzuna.com/land/ad/6024568133?se=aD6quO8D8hGtC6UNAWAzHA&v=45199A8590100058568839D9099D6E9726ACC91E",
-   "description": "Job Description Job Description New York-based government relations, lobbying, and political consulting firm, is seeking a Communications Manager to support media strategy, message development, and press outreach for our clients across government affairs, political campaigns, and public affairs sectors. About the Role This position sits at the intersection of strategic communications and political know-how. You'll help shape narratives, draft press materials, manage media relationships, and sup\u2026",
-   "source": "Adzuna",
-   "link_checked": false,
-   "digest_date": "2026-12-30",
-   "id": "e06f817bef69"
-  },
-  {
-   "title": "Associate Producer/Booker, Hannity",
-   "employer": "Fox News Media",
-   "location": "New York, NY (On-site)",
-   "link": "https://www.linkedin.com/jobs/view/4465342466/",
-   "source": "LinkedIn",
-   "description": "",
-   "link_checked": false,
-   "digest_date": "2026-12-30",
-   "id": "43ff4f1afb8e"
-  },
-  {
-   "title": "Ops Communications Leader",
-   "employer": "TikTok",
-   "location": "New York City, New York",
-   "link": "https://www.adzuna.com/details/6022724988",
-   "description": "The Consumer & Business Communications team helps users, media, creators, advertisers, and other partners understand TikTok's products, businesses, and communities. Our work spans e-commerce, creators and content, business-to-business services, music, monetization, enterprise products, and consumer communications. Each area brings different audiences, market contexts, and communications needs. We partner with business teams early to shape launches and narratives, anticipate questions and potent\u2026",
-   "source": "Adzuna",
-   "link_checked": false,
-   "digest_date": "2026-12-30",
-   "id": "8edb2a154bbd"
-  },
-  {
-   "title": "Associate Producer, America's Newsroom",
-   "employer": "Fox News Media",
-   "location": "New York, NY (On-site)",
-   "link": "https://www.linkedin.com/jobs/view/4465381122/",
-   "source": "LinkedIn",
-   "description": "",
-   "link_checked": false,
-   "digest_date": "2026-12-30",
-   "id": "3e4d1f1131fc"
-  },
-  {
-   "title": "Temporary Reporter-Researcher",
-   "employer": "The New Republic",
-   "location": "New York City, New York",
-   "link": "https://www.adzuna.com/details/6021646186",
-   "description": "The New Republic is looking for journalists with up to five years of professional fact- checking experience to fill the role of reporter-researcher on a temporary basis . An institution of liberal journalism in America, The New Republic has sought to develop a distinctive and independent approach to political analysis, cultural commentary, and deep reporting. Reporter-researchers play a key role in carrying that tradition forward. The primary role of reporter-researchers is to fact-check the ar\u2026",
-   "source": "Adzuna",
-   "link_checked": false,
-   "digest_date": "2026-12-30",
-   "id": "463315cd86c7"
-  },
-  {
-   "title": "Associate Editor - Bilingual",
-   "employer": "Maryknoll Fathers and Brothers",
-   "location": "Ossining, NY",
-   "link": "https://jobs.spj.org/job/associate-editor-bilingual-ossining-ny-ef73924e51eaf357dedc75a9c4c0fc51b",
-   "source": "SPJ",
-   "description": "Associate Editor - Bilingual in Ossining, NY | Society of Professional Journalists Who We Are: Maryknoll Fathers and Brothers \u2013 also known as the Catholic Foreign Mission Society of America, Inc. \u2013 was founded in 1911 with the support of the Bishops of the United States to be the chief mission outreach of the Catholic Church in the United States. We live and work side-by-side with the poor and marginalized to combat ... A minimum of 3 years of experience as a journalist writing in English and Spanish. | $71,216.00 per year Schedule: | Monday \u2013 Thursday, 8:00am \u2013 5:15pm or Monday \u2013 Friday, 8:30am \u2013 4:00pm Related Jobs Community Reporter, North County Inland inewsource San Diego, California (Hybrid) Posted December 28, 2026 Community News Editor inewsou",
-   "link_checked": true,
-   "digest_date": "2026-12-30",
-   "id": "764640e5ac5c"
-  },
   {
    "title": "News Editor",
    "employer": "Surround Sound News",
@@ -557,6 +318,171 @@
    "link_checked": false,
    "digest_date": "2026-12-31",
    "id": "a097c6520cc7"
+  },
+  {
+   "title": "Reporter, Axios West Valley (Glendale + Peoria)",
+   "employer": "Axios",
+   "location": "West Valley, AZ - Remote",
+   "link": "https://job-boards.greenhouse.io/axios/jobs/8460531",
+   "source": "Employer feeds",
+   "description": "The big picture: Axios is a growth-stage company dedicated to providing trustworthy, essential news in a format that respects readers' time. We're hiring a reporter to cover Glendale and Peoria, Arizona as part of our growing local news initiative . Why it matters: This reporter will help Glendale and Peoria residents understand what's happening in their own backyards, getting readers smarter, faster on the news, ... Because this is a remote-optional job posting, this salary range takes into account all possible locations within the United States, but candidates will only be eligible for the salary range for their location. | What Axios brings to the table besides salary:",
+   "link_checked": false,
+   "digest_date": "2027-01-01",
+   "id": "e7f2ca40d860"
+  },
+  {
+   "title": "Assistant Books Editor, Opinion",
+   "employer": "Dow Jones",
+   "location": "New York, NY (Hybrid)",
+   "link": "https://www.linkedin.com/jobs/view/4500019597/",
+   "source": "LinkedIn",
+   "description": "",
+   "link_checked": false,
+   "digest_date": "2027-01-01",
+   "id": "0fca70272508"
+  },
+  {
+   "title": "Communications Specialist (Temp/Part-time)",
+   "employer": "Relevante",
+   "location": "Washington, D.C., US",
+   "link": "https://www.adzuna.com/details/6026052934",
+   "description": "Pay Rate: $23.00 / hour We have partnered with an established organization connected to the financial services industry seeking a Communications Specialist to provide temporary, part-time support to its External Relations/Communications team. The successful candidate must be an excellent writer with exceptional proofreading skills. This individual will write, edit, and proofread a range of communications, help move content through the review process, and compile a daily internal email of releva\u2026",
+   "source": "Adzuna",
+   "link_checked": false,
+   "digest_date": "2027-01-01",
+   "id": "fd6d19e55aec"
+  },
+  {
+   "title": "News Editor",
+   "employer": "The Epoch Times",
+   "location": "United States (Remote)",
+   "link": "https://www.linkedin.com/jobs/view/4505317213/",
+   "source": "LinkedIn",
+   "description": "",
+   "link_checked": false,
+   "digest_date": "2027-01-01",
+   "id": "10440d48a4d4"
+  },
+  {
+   "title": "Doctrine and Policy Writer",
+   "employer": "Knowledge Management, Inc",
+   "location": "State Farm, Arlington County",
+   "link": "https://www.adzuna.com/land/ad/6026920494?se=WHxGkYIF8hGNgcpXESgjaQ&v=9305E833FE216B43354A87BD2603DE16CCA0F6C9",
+   "description": "Knowledge Management, Inc. (KMI) has the leadership and experience to deliver innovative technology, logistics and management solutions to meet real mission requirements. KMI is a Minority Business Enterprise (MBE) and Small Disadvantage Business (SDB) that specializes in Logistics, Warehouse Services, Distance Learning/Training, Enterprise Solutions, Financial Management Support, Program Management, Intelligence Analysis & Threat Assessment, and Data Analytics/Operations Research. Since 1998, \u2026",
+   "source": "Adzuna",
+   "link_checked": false,
+   "digest_date": "2027-01-01",
+   "id": "7ca451e24e4e"
+  },
+  {
+   "title": "Business Reporter",
+   "employer": "Ladders",
+   "location": "United States (Remote)",
+   "link": "https://www.linkedin.com/jobs/view/4505388613/",
+   "source": "LinkedIn",
+   "description": "",
+   "link_checked": false,
+   "digest_date": "2027-01-01",
+   "id": "4d1e85503f81"
+  },
+  {
+   "title": "Content Editor",
+   "employer": "Trigyn Technologies, Inc.",
+   "location": "Grand Central, Manhattan",
+   "link": "https://www.adzuna.com/land/ad/6026919232?se=4A7-loIF8hGk47q9eOOOCw&v=81856116ADFFD928943A6EEE2E8B7B9B55318260",
+   "description": "We are seeking a dedicated content editor to work within our instructional design team and SME team to ensure the clarity, accuracy, and quality of course materials. The content editor will support the instructional design team in refining course content to ensure it is consistent, accessible, and free from errors. His/her schedule will be managed by the client?s project manager. The candidate will be required to attempt a test as the screening process. Key Responsibilities: The Content Editor \u2026",
+   "source": "Adzuna",
+   "link_checked": false,
+   "digest_date": "2027-01-01",
+   "id": "959d95f176f1"
+  },
+  {
+   "title": "Health Editor, Conde Nast",
+   "employer": "Cond\u00e9 Nast",
+   "location": "New York, NY",
+   "link": "https://www.linkedin.com/jobs/view/4447163989/",
+   "source": "LinkedIn",
+   "description": "",
+   "link_checked": false,
+   "digest_date": "2027-01-01",
+   "id": "a61d76a8bc0e"
+  },
+  {
+   "title": "Content Marketing",
+   "employer": "Rogo",
+   "location": "New York City, New York",
+   "link": "https://www.adzuna.com/details/6025564563",
+   "description": "Why Rogo Our mission is to transform global finance by empowering professionals at the world's top investment banks, private equity funds, and investment firms with AI that delivers unparalleled speed, accuracy, and insight. We're not just improving financial workflows; we're redefining them. This is a unique opportunity to join a generational company driving transformation in one of the most important industries in the world. With a rapidly growing, global client base, proven product-market fi\u2026",
+   "source": "Adzuna",
+   "link_checked": false,
+   "digest_date": "2027-01-01",
+   "id": "33a054dfd6a9"
+  },
+  {
+   "title": "Staff Writer, Business",
+   "employer": "Cond\u00e9 Nast",
+   "location": "New York, NY",
+   "link": "https://www.linkedin.com/jobs/view/4447186065/",
+   "source": "LinkedIn",
+   "description": "",
+   "link_checked": false,
+   "digest_date": "2027-01-01",
+   "id": "fed83c7b08d6"
+  },
+  {
+   "title": "Web Editor",
+   "employer": "Inova",
+   "location": "Falls Church City, Virginia",
+   "link": "https://www.adzuna.com/details/6026325675",
+   "description": "Description Inova Health is looking for a dedicated Web Editor to join the team. This role is working Full-time Monday\u2013Friday in a Hybrid capacity. Inova is consistently ranked a national healthcare leader in safety, quality and patient experience. We are also proud to be consistently recognized as a top employer in both the D.C. metro area and the nation. Featured Benefits: Committed to Team Member Health: offering medical, dental and vision coverage, and a robust team member wellness program.\u2026",
+   "source": "Adzuna",
+   "link_checked": false,
+   "digest_date": "2027-01-01",
+   "id": "d2c5c3f7d3dd"
+  },
+  {
+   "title": "Specialist, Regulatory Policy & Intelligence, North America",
+   "employer": "Viatris",
+   "location": "Washington, Washington, D.C.",
+   "link": "https://www.adzuna.com/details/6026529318",
+   "description": "Mylan Inc. Viatris is a global healthcare company uniquely positioned to bridge the traditional divide between generics and brands, combining the best of both to more holistically address healthcare needs globally. With a mission to empower people worldwide to live healthier at every stage of life, we provide access at scale, currently supplying high-quality medicines to approximately 1 billion patients around the world annually and touching all of life's moments, from birth to the end of life,\u2026",
+   "source": "Adzuna",
+   "link_checked": false,
+   "digest_date": "2027-01-01",
+   "id": "3ba6a06ee9b6"
+  },
+  {
+   "title": "Research Assistant, Technology Policy",
+   "employer": "American Enterprise Institute",
+   "location": "Washington, D.C., US",
+   "link": "https://www.adzuna.com/details/6026617887",
+   "description": "The American Enterprise Institute (AEI) seeks a full-time, in-person research assistant to collaborate with technology policy scholars to advance policies that encourage innovation, competition, security, and growth in a complex digital world. The anticipated start date for this position is summer 2027. Soon to be graduates are encouraged to apply. The research assistant will support the work of AEI\u2019s Center for Technology, Science, and Energy (CTSE), which cultivates intellectual and moral res\u2026",
+   "source": "Adzuna",
+   "link_checked": false,
+   "digest_date": "2027-01-01",
+   "id": "957c6597f416"
+  },
+  {
+   "title": "26-6100: Multimedia & Audiovisual (AV) Specialist - DC Metro",
+   "employer": "Navitas Business Consulting",
+   "location": "Washington, Washington, D.C.",
+   "link": "https://www.adzuna.com/details/6025956696",
+   "description": "Multimedia & Audiovisual (AV) Specialist Job ID:6100 Clearance: Top Secret Location: DC Metro Who We Are : S ince our inception back in 2006, Navitas has grown to be an industry leader in the digital transformation space, and we\u2019ve served as trusted advisors supporting our client base within the commercial, federal, and state and local markets. What We Do : At our very core, we\u2019re a group of problem solvers providing our award-winning technology solutions to drive digital acceleration for our c\u2026",
+   "source": "Adzuna",
+   "link_checked": false,
+   "digest_date": "2027-01-01",
+   "id": "346d2f1c70a9"
+  },
+  {
+   "title": "Multimedia Design Specialist",
+   "employer": "KeenLogic",
+   "location": "Washington, Washington, D.C.",
+   "link": "https://www.adzuna.com/details/6025216892",
+   "description": "Multimedia Specialist \u2013 Design KeenLogic is seeking a Multimedia Specialist \u2013 Design to provide graphic design and visual communications support for the U.S. House of Representatives. This role supports House offices through the creation of print, digital, and motion graphic products that enhance communications, outreach, branding, and marketing efforts. This role will be heavily focused on print design, typography, layout/composition, and text-heavy publications using InDesign. The ideal candi\u2026",
+   "source": "Adzuna",
+   "link_checked": false,
+   "digest_date": "2027-01-01",
+   "id": "ea8569814cde"
   }
  ]
 }
