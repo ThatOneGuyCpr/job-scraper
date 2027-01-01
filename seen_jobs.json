@@ -2044,7 +2044,8 @@
   "usajobs:896800700": "2026-12-23",
   "usajobs:897061100": "2026-12-23",
   "usajobs:897424800": "2026-12-28",
-  "usajobs:897774200": "2026-12-23"
+  "usajobs:897774200": "2026-12-23",
+  "usajobs:898296300": "2027-01-01"
  },
  "fingerprints": {
   "26 6100 multimedia audiovisual av specialist dc metro|navitasbusinessconsulting": "2026-12-31",
@@ -2830,6 +2831,7 @@
   "writer and editor communications|ustravelassociation": "2026-12-28",
   "writer and editor international multimedia journalist iii|unitedstatesagencyforglobalmediausagm": "2026-12-26",
   "writer editor|citizenshipandimmigrationservices": "2026-12-23",
+  "writer editor|immediateofficeofthechiefofnavaloperations": "2027-01-01",
   "writer editor|manhattanuniversity": "2026-12-23",
   "writer journalist|100hrremote": "2026-12-23",
   "writer journalist|100hrremotetheaitrainingcompanyunitedstatesremote": "2026-12-23",
@@ -3325,24 +3327,74 @@
    "description": ""
   },
   {
-   "title": "Anchor/Multimedia Journalist - Spectrum News SN+",
-   "employer": "Spectrum News",
-   "location": "New York, NY (On-site)",
-   "link": "https://www.linkedin.com/jobs/view/4481564355/",
-   "from_email": true,
-   "source": "LinkedIn",
-   "queued": "2026-12-26",
-   "description": ""
+   "title": "Communication and Marketing Specialist",
+   "employer": "PROMESA R.H.C.F.",
+   "location": "Bronx, New York City",
+   "link": "https://www.adzuna.com/details/6027761820",
+   "description": "MISSION STATEMENT Are you ready to give back to the community while pursuing your passion? For over 50 years, Acacia Network and its affiliates have been committed to improving the quality-of-life and wellbeing of underserved communities in New York City and beyond. We are one of the leading human services organizations in New York City and the largest Hispanic-led nonprofit in the State, serving over 150,000 individuals every year. Our programs serve individuals at every age and developmental \u2026",
+   "trusted": true,
+   "source": "Adzuna",
+   "queued": "2027-01-01"
   },
   {
-   "title": "Multi-Media Journalist\u2013 APPLE VALLEY NEWS NOW TV | Kennewick, WA",
-   "employer": "Morgan Murphy Media",
-   "location": "United States (Remote)",
-   "link": "https://www.linkedin.com/jobs/view/4506318276/",
-   "from_email": true,
-   "source": "LinkedIn",
-   "queued": "2026-12-26",
-   "description": ""
+   "title": "Digital Content Producer",
+   "employer": "Red Hospitality & Leisure",
+   "location": "Brickell, Miami-Dade County",
+   "link": "https://www.adzuna.com/land/ad/6027630561?se=LE4TK9oF8hGTd9Wf_bpZGA&v=CAD766C378A0882CDB18416917BCE9F1F77D6934",
+   "description": "Description Imagine spending your days turning footage of humpback whales in Hawaii, luxury yachts in the Caribbean and sunset cruises in the Florida Keys into content that makes people want to book their next adventure. RED Hospitality and Leisure is looking for a highly creative, hands-on Digital Content Producer to bring our growing portfolio of tourism and hospitality brands to life. You'll own the day-to-day creative production and social media publishing across our brands, with a strong e\u2026",
+   "trusted": true,
+   "source": "Adzuna",
+   "queued": "2027-01-01"
+  },
+  {
+   "title": "Conform Editor",
+   "employer": "Company3",
+   "location": "New York City, New York",
+   "link": "https://www.adzuna.com/details/6026585854",
+   "description": "Business Unit : Company 3 Position : Conform Editor Location : New York, NY (On Site) Requisition Number : 1075 *Pay Range : $40.00 - $50.00 USD hourly POSITION SUMMARY: Company 3 is looking to hire a Conform Editor to join its team! In this role you will act as support for finishing artists on projects assigned to them. Your responsibilities will include but not limited to preparing client turnovers, assembling timelines, dropping in VFX, and preparing timelines for deliveries. Possessing a se\u2026",
+   "trusted": true,
+   "source": "Adzuna",
+   "queued": "2027-01-01"
+  },
+  {
+   "title": "Research Writer and Editor / Research Scholar",
+   "employer": "New York University",
+   "location": "Brooklyn, New York City",
+   "link": "https://www.adzuna.com/details/6026418611",
+   "description": "The Transportation and Land Use program invites applications for a Research Scholar / Research Writer and Editor at the NYU Marron Institute starting Fall 2026. The Transportation and Land Use program seeks a full-time research writer and editor to establish an editorial voice, edit ongoing research reports, help develop research agenda, conduct original research and reports, and assist with web and visual presentations. The ideal candidate will have extensive experience writing and editing abo\u2026",
+   "trusted": true,
+   "source": "Adzuna",
+   "queued": "2027-01-01"
+  },
+  {
+   "title": "Editor, Politics",
+   "employer": "Fox",
+   "location": "Washington, Washington, D.C.",
+   "link": "https://www.adzuna.com/details/6027755244",
+   "description": "OVERVIEW OF THE COMPANY Fox News Media FOX News Media operates the FOX News Channel (FNC), FOX Business Network (FBN), FOX News Digital, FOX News Audio, FOX News Books, the direct-to-consumer digital streaming services FOX Nation and FOX News International and the newly announced platform FOX Weather. Currently the number one network in all of cable, FNC has also been the most watched television news channel for 20 consecutive years, while FBN currently ranks among the top business channels on \u2026",
+   "trusted": true,
+   "source": "Adzuna",
+   "queued": "2027-01-01"
+  },
+  {
+   "title": "Brand Content Creator",
+   "employer": "Warby Parker",
+   "location": "Chelsea and Clinton, Manhattan",
+   "link": "https://www.adzuna.com/details/6027032786",
+   "description": "Warby Parker is on the lookout for an Art and Motion Creator to join our Brand Design team. In this role, you'll lead the execution of short-form video content and digital assets-thinking like a storyteller to translate brand strategy into cohesive digital experiences across paid media, social, our site, and other channels. From concept through final delivery, you'll ensure every shot, transition, layout, and motion detail feels intentional and on-brand. What You'll Do: Lead the ideation and ex\u2026",
+   "trusted": true,
+   "source": "Adzuna",
+   "queued": "2027-01-01"
+  },
+  {
+   "title": "National Digital Content Producer",
+   "employer": "Sinclair Broadcast Group",
+   "location": "Arlington County, Virginia",
+   "link": "https://www.adzuna.com/details/6027149604",
+   "description": "Job Description We are seeking a Digital Content Producer to be a part of our amazing team and support a Washington, D.C.-based national evening newscast. Our goal is to offer audiences on multiple platforms something different. The kind of coverage they care about, the kind that impacts their lives - but that they cannot find anywhere else. In this role, you will be responsible for the day-to-day production of our website and social media platforms. You will work with our team to determine the\u2026",
+   "trusted": true,
+   "source": "Adzuna",
+   "queued": "2027-01-01"
   },
   {
    "title": "Public Relations Assistant Account Executive",
@@ -3505,16 +3557,6 @@
    "queued": "2026-12-27"
   },
   {
-   "title": "National Digital Content Producer",
-   "employer": "Sinclair Broadcast Group",
-   "location": "Arlington, Arlington County",
-   "link": "https://www.adzuna.com/details/6019583724",
-   "description": "Description We are seeking a Digital Content Producer to be a part of our amazing team and support a Washington, D.C.-based national evening newscast. Our goal is to offer audiences on multiple platforms something different. The kind of coverage they care about, the kind that impacts their lives \u2013 but that they cannot find anywhere else. In this role, you will be responsible for the day-to-day production of our website and social media platforms. You will work with our team to determine the con\u2026",
-   "trusted": true,
-   "source": "Adzuna",
-   "queued": "2026-12-27"
-  },
-  {
    "title": "Mathematics Researcher & Problem Writer (part-time work from home) - AI Trainer",
    "employer": "DataAnnotation",
    "location": "Phoenix, Maricopa County (Remote)",
@@ -3575,76 +3617,6 @@
    "queued": "2026-12-27"
   },
   {
-   "title": "E-Commerce & Digital Experience - Online Marketing Paid Media Specialist",
-   "employer": "B&H Photo",
-   "location": "New York City, New York",
-   "link": "https://www.adzuna.com/details/6020626720",
-   "description": "Position Overview: B&H is seeking a highly analytical, results-driven, and hands-on Paid Media Specialist to join our Digital Marketing team. This position plays an important role in driving customer acquisition, increasing online sales, and improving marketing efficiency through the execution and optimization of paid digital advertising campaigns. The Paid Media Specialist will manage campaigns across paid social, video advertising, and digital growth channels, with a primary focus on Meta (Fa\u2026",
-   "trusted": true,
-   "source": "Adzuna",
-   "queued": "2026-12-26"
-  },
-  {
-   "title": "Junior Video Editor (Remote)",
-   "employer": "Workada",
-   "location": "Jacksonville, Duval County (Remote)",
-   "link": "https://www.adzuna.com/land/ad/6017275338?se=VCwRsYYB8hG2b-p5ZLn6Ew&v=43133602AF3758EBEB7BE193920E5DC1C74592FD",
-   "description": "Job Description Remote | Flexible Hours | Contract | Data Labeling \\n Pay Rate: $17/hr (USD) \\n At Workada, we're not just labeling data, we're helping improve the technology people use every day. Our work creates the examples and feedback that make advanced systems more accurate, consistent, and useful. \\n What You'll Do \\n Evaluate outputs from AI models, text, images, video, and documents against detailed criteria. Assess quality, spot errors and inconsistencies, and write clear, well-reason\u2026",
-   "trusted": true,
-   "source": "Adzuna",
-   "queued": "2026-12-26"
-  },
-  {
-   "title": "Contract User Guide Writer (Remote)",
-   "employer": "Workada",
-   "location": "Denver, Colorado (Remote)",
-   "link": "https://www.adzuna.com/land/ad/6017275850?se=rFHssoYB8hGZYdK6z4Ms1g&v=30CCF66A88AB5DD8DD8C3506A641FC4073EBA330",
-   "description": "Job Description Remote | Flexible Hours | Contract | Data Labeling \\n Pay Rate: $17/hr (USD) \\n At Workada, we're not just labeling data, we're helping improve the technology people use every day. Our work creates the examples and feedback that make advanced systems more accurate, consistent, and useful. \\n What You'll Do \\n Evaluate outputs from AI models, text, images, video, and documents against detailed criteria. Assess quality, spot errors and inconsistencies, and write clear, well-reason\u2026",
-   "trusted": true,
-   "source": "Adzuna",
-   "queued": "2026-12-26"
-  },
-  {
-   "title": "User Guide Writer (Remote)",
-   "employer": "Workada",
-   "location": "Jacksonville, Duval County (Remote)",
-   "link": "https://www.adzuna.com/land/ad/6017274866?se=rFHssoYB8hGZYdK6z4Ms1g&v=443AA7795BC102F75561DFFEF43983A64BE74E82",
-   "description": "Job Description Remote | Flexible Hours | Contract | Data Labeling \\n Pay Rate: $17/hr (USD) \\n At Workada, we're not just labeling data, we're helping improve the technology people use every day. Our work creates the examples and feedback that make advanced systems more accurate, consistent, and useful. \\n What You'll Do \\n Evaluate outputs from AI models, text, images, video, and documents against detailed criteria. Assess quality, spot errors and inconsistencies, and write clear, well-reason\u2026",
-   "trusted": true,
-   "source": "Adzuna",
-   "queued": "2026-12-26"
-  },
-  {
-   "title": "User Manual Writer (Remote)",
-   "employer": "Workada",
-   "location": "Indianapolis, Marion County (Remote)",
-   "link": "https://www.adzuna.com/land/ad/6017274358?se=rFHssoYB8hGZYdK6z4Ms1g&v=B3C802665F2FBE6F0D3F4DBE331B7E1E6C22C5CB",
-   "description": "Job Description Remote | Flexible Hours | Contract | Data Labeling \\n Pay Rate: $17/hr (USD) \\n At Workada, we're not just labeling data, we're helping improve the technology people use every day. Our work creates the examples and feedback that make advanced systems more accurate, consistent, and useful. \\n What You'll Do \\n Evaluate outputs from AI models, text, images, video, and documents against detailed criteria. Assess quality, spot errors and inconsistencies, and write clear, well-reason\u2026",
-   "trusted": true,
-   "source": "Adzuna",
-   "queued": "2026-12-26"
-  },
-  {
-   "title": "UX Writer (Remote)",
-   "employer": "Workada",
-   "location": "New York City, New York (Remote)",
-   "link": "https://www.adzuna.com/land/ad/6017274055?se=rFHssoYB8hGZYdK6z4Ms1g&v=66BF6911D0E484A6788BB969061D24367569E031",
-   "description": "Job Description Remote | Flexible Hours | Contract | Data Labeling \\n Pay Rate: $17/hr (USD) \\n At Workada, we're not just labeling data, we're helping improve the technology people use every day. Our work creates the examples and feedback that make advanced systems more accurate, consistent, and useful. \\n What You'll Do \\n Evaluate outputs from AI models, text, images, video, and documents against detailed criteria. Assess quality, spot errors and inconsistencies, and write clear, well-reason\u2026",
-   "trusted": true,
-   "source": "Adzuna",
-   "queued": "2026-12-26"
-  },
-  {
-   "title": "Consultant, Public Affairs - Energy",
-   "employer": "FTI Consulting",
-   "location": "Washington, Washington, D.C.",
-   "link": "https://www.adzuna.com/details/6018080261",
-   "description": "Who We Are FTI Consulting is the leading global expert firm for organizations facing crisis and transformation. We work with many of the world\u2019s top multinational corporations, law firms, banks and private equity firms on their most important issues to deliver impact that makes a difference. From resolving disputes, navigating crises, managing risk and optimizing performance, our teams respond rapidly to dynamic and complex situations. At FTI Consulting, you\u2019ll work side-by side with leaders wh\u2026",
-   "trusted": true,
-   "source": "Adzuna",
-   "queued": "2026-12-26"
-  },
-  {
    "title": "Employee Benefits Producer Florida",
    "employer": "Criterion Executive Search",
    "location": "Miami, Miami-Dade County",
@@ -3665,14 +3637,24 @@
    "queued": "2026-12-29"
   },
   {
-   "title": "Creative Producer, Overheard Happy Hour",
-   "employer": "Doing Things",
+   "title": "Podcast Producer",
+   "employer": "Audacy Services",
    "location": "New York City, New York",
-   "link": "https://www.adzuna.com/details/6026453922",
-   "description": "Who We Are At Doing Things, our process is unique, but our purpose is clear. We connect consumers across the world through humor and happiness. Doing Things is responsible for the funniest, most shareable, and culturally relevant memes and video content on the Internet. The company is making ordinary life relatable, humorous and entertaining through a portfolio that includes some of the most popular brands built on Instagram, including Middle Class Fancy, Shithead Steve, Overheard, Recess Thera\u2026",
+   "link": "https://www.adzuna.com/details/6027789726",
+   "description": "Job Title: Podcast Producer Department: Podcast / Digital Content Reporting To: Executive Producer Employment Type: Full Time Location: Hybrid - New York The anticipated starting salary range for individuals expressing interest in this position is $80,000 to $90,000. Salary to be determined by the education, experience, knowledge, skills, abilities and location of the applicant, as well as internal and external equity. Audacy offers employees who are eligible for benefits with a comprehensive b\u2026",
    "trusted": true,
    "source": "Adzuna",
-   "queued": "2026-12-31"
+   "queued": "2027-01-01"
+  },
+  {
+   "title": "Creative Producer, Overheard Happy Hour",
+   "employer": "Doing Things Inc",
+   "location": "New York City, New York",
+   "link": "https://www.adzuna.com/land/ad/6027196968?se=jmPfD9oF8hGRdehcR2n-aA&v=19FA8F2985460F4923514CCBFB53D11B9AF1EBFF",
+   "description": "Job Description Job Description Who We Are At Doing Things, our process is unique, but our purpose is clear. We connect consumers across the world through humor and happiness. Doing Things is responsible for the funniest, most shareable, and culturally relevant memes and video content on the Internet. The company is making ordinary life relatable, humorous and entertaining through a portfolio that includes some of the most popular brands built on Instagram, including Middle Class Fancy, Shithea\u2026",
+   "trusted": true,
+   "source": "Adzuna",
+   "queued": "2027-01-01"
   },
   {
    "title": "Freelance Video Editor",
@@ -3682,7 +3664,7 @@
    "description": "OVERVIEW OF THE COMPANY Fox News Media FOX News Media operates the FOX News Channel (FNC), FOX Business Network (FBN), FOX News Digital, FOX News Audio, FOX News Books, the direct-to-consumer digital streaming services FOX Nation and FOX News International and the newly announced platform FOX Weather. Currently the number one network in all of cable, FNC has also been the most watched television news channel for 20 consecutive years, while FBN currently ranks among the top business channels on \u2026",
    "trusted": true,
    "source": "Adzuna",
-   "queued": "2026-12-31"
+   "queued": "2027-01-01"
   },
   {
    "title": "Social Media Analyst",
@@ -3692,7 +3674,7 @@
    "description": "We are seeking a Social Media Communications Specialist to provide timely, strategic communications support to a Military Department. This fast\u2011paced headquarters role offers a unique opportunity to lead a dynamic, multi\u2011channel social media program and produce high\u2011impact content each week. Only applicants who fully meet all required qualifications will be considered for further review. Salary: $55,000-$59,000. Commensurate with experience. Work Location and Schedule: Full-Time Position in the\u2026",
    "trusted": true,
    "source": "Adzuna",
-   "queued": "2026-12-31"
+   "queued": "2027-01-01"
   },
   {
    "title": "Visual Designer/Video Editor",
@@ -3702,7 +3684,7 @@
    "description": "Overview: TekWissen is a global workforce management provider headquartered in Ann Arbor, Michigan that offers strategic talent solutions tour clients worldwide. Our client is an American multinational information technology services and consulting company and is a leading provider of information technology, consulting, and business process outsourcing services, dedicated helping the world's leading companies build stronger businesses. Job Title: Visual Designer/Video Editor Location: Remote Du\u2026",
    "trusted": true,
    "source": "Adzuna",
-   "queued": "2026-12-31"
+   "queued": "2027-01-01"
   },
   {
    "title": "Social Media Community Engagement - AF2026",
@@ -3777,15 +3759,15 @@
  ],
  "health": {
   "JournalismJobs": {
-   "last_found": "2026-12-31",
+   "last_found": "2027-01-01",
    "last_used": "2026-12-30"
   },
   "IRE": {
-   "last_found": "2026-12-31",
+   "last_found": "2027-01-01",
    "last_used": "2026-12-23"
   },
   "MediaBistro": {
-   "last_found": "2026-12-31",
+   "last_found": "2027-01-01",
    "last_used": "2026-12-29"
   },
   "Media Job Board": {
@@ -3793,23 +3775,23 @@
    "last_used": "2026-12-23"
   },
   "SPJ": {
-   "last_found": "2026-12-31",
+   "last_found": "2027-01-01",
    "last_used": "2026-12-30"
   },
   "PRSA": {
-   "last_found": "2026-12-31",
+   "last_found": "2027-01-01",
    "last_used": "2026-12-29"
   },
   "States Newsroom": {
-   "last_found": "2026-12-31",
+   "last_found": "2027-01-01",
    "last_used": "2026-12-23"
   },
   "Idealist": {
-   "last_found": "2026-12-31",
+   "last_found": "2027-01-01",
    "last_used": "2026-12-23"
   },
   "MD State Jobs": {
-   "last_found": "2026-12-31",
+   "last_found": "2027-01-01",
    "last_used": "2026-12-28"
   },
   "ONA Career Center": {
@@ -3817,16 +3799,16 @@
    "last_used": "2026-12-23"
   },
   "Employer feeds": {
-   "last_found": "2026-12-31",
+   "last_found": "2027-01-01",
    "last_used": "2026-12-31"
   },
   "Adzuna": {
-   "last_found": "2026-12-31",
+   "last_found": "2027-01-01",
    "last_used": "2026-12-31"
   },
   "USAJobs": {
-   "last_found": "2026-12-31",
-   "last_used": "2026-12-29"
+   "last_found": "2027-01-01",
+   "last_used": "2027-01-01"
   },
   "LinkedIn": {
    "last_found": "2026-12-31",

@@ -1,9 +1,9 @@
 {
- "generated": "2027-01-01T01:27:27+00:00",
+ "generated": "2027-01-01T11:53:31+00:00",
  "digest_date": "2027-01-01",
- "count": 15,
+ "count": 16,
  "alerts": [],
- "waiting_in_queue": 54,
+ "waiting_in_queue": 52,
  "diagnostics": {
   "JournalismJobs": {
    "http": "200",
@@ -11,11 +11,8 @@
    "method": "selectors",
    "kept": 7,
    "found": 7,
-   "new": 1,
-   "final": 0,
-   "dropped": {
-    "outside target areas": 1
-   }
+   "new": 0,
+   "final": 0
   },
   "IRE": {
    "http": "200",
@@ -47,17 +44,17 @@
    "http": "200",
    "raw": 54,
    "method": "selectors",
-   "kept": 10,
-   "found": 10,
+   "kept": 8,
+   "found": 8,
    "new": 0,
    "final": 0
   },
   "PRSA": {
    "http": "200",
-   "raw": 51,
+   "raw": 50,
    "method": "selectors",
-   "kept": 3,
-   "found": 3,
+   "kept": 2,
+   "found": 2,
    "new": 0,
    "final": 0
   },
@@ -72,7 +69,7 @@
   },
   "Idealist": {
    "http": "200",
-   "raw": 118,
+   "raw": 116,
    "method": "sitemap",
    "kept": 2,
    "found": 2,
@@ -81,7 +78,7 @@
   },
   "MD State Jobs": {
    "http": "200",
-   "raw": 511,
+   "raw": 429,
    "method": "anchor-scan",
    "kept": 2,
    "found": 2,
@@ -89,7 +86,7 @@
    "final": 0
   },
   "ONA Career Center": {
-   "http": "202",
+   "http": "403",
    "raw": 0,
    "kept": 0,
    "method": "none",
@@ -97,42 +94,42 @@
    "page": ""
   },
   "Employer feeds": {
-   "raw": 1314,
+   "raw": 1312,
    "kept": 57,
    "note": "51 of 51 company feeds read",
    "found": 57,
-   "new": 1,
-   "final": 1
-  },
-  "Adzuna": {
-   "raw": 689,
-   "kept": 41,
-   "miami_read": 192,
-   "miami_kept": 2,
-   "found": 41,
-   "new": 52,
-   "final": 9
-  },
-  "USAJobs": {
-   "raw": 160,
-   "kept": 4,
-   "found": 4,
    "new": 0,
    "final": 0
+  },
+  "Adzuna": {
+   "raw": 750,
+   "kept": 57,
+   "miami_read": 209,
+   "miami_kept": 7,
+   "found": 57,
+   "new": 43,
+   "final": 0
+  },
+  "USAJobs": {
+   "raw": 161,
+   "kept": 5,
+   "found": 5,
+   "new": 1,
+   "final": 1
   },
   "Gmail": {
    "note": "logged in on try 1"
   },
   "Study Hall": {
    "kept": 0,
-   "note": "1 new email(s), full text sent to Claude"
+   "note": "no new email (4 already read in an earlier run)"
   },
   "LinkedIn": {
-   "kept": 14,
-   "note": "3 new email(s), 14 relevant job(s) out of 14 in the alerts",
-   "found": 14,
-   "new": 16,
-   "final": 5
+   "kept": 0,
+   "note": "no new email (22 already read in an earlier run)",
+   "found": 0,
+   "new": 9,
+   "final": 0
   }
  },
  "newsletters": [
@@ -483,6 +480,17 @@
    "link_checked": false,
    "digest_date": "2027-01-01",
    "id": "ea8569814cde"
+  },
+  {
+   "title": "WRITER-EDITOR",
+   "employer": "Immediate Office of the Chief of Naval Operations",
+   "location": "Washington Navy Yard, District of Columbia",
+   "link": "https://www.usajobs.gov/job/898296300",
+   "description": "Grade 11/12. Pay $85447 to $133142. Application deadline 2027-01-06. You will serve as a Writer-Editor in the Publishing and Website Management Branch of NAVAL HISTORY AND HERITAGE COMMAND. GS-11: Your resume must demonstrate at least one year of specialized experience equivalent to the next lower grade level (GS-09) or pay band in the federal service or equivalent experience in the private or public sector. This ... experience includes: | Your resume must demonstrate at least one year of specialized experience equivalent to the next lower grade level (GS-11) or pay band in the federal service or equivalent experience in the private or public sector. | This experience includes:",
+   "source": "USAJobs",
+   "link_checked": false,
+   "digest_date": "2027-01-01",
+   "id": "bc9f92bb6d5b"
   }
  ]
 }
