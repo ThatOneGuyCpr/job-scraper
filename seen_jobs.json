@@ -1209,12 +1209,15 @@
   "https://jobs.spj.org/job/community-reporter-north-county-inland-san-diego-california-0652": "2026-12-29",
   "https://jobs.spj.org/job/cs-editor-and-video-journalist-level-iii-miami-fl-2edc854240ea778ceef6a113ea53a4b0b": "2026-12-26",
   "https://jobs.spj.org/job/digital-producer-new-york-city-ny-1e02df1fbe93bef09f851e7469e4c980b": "2026-12-25",
+  "https://jobs.spj.org/job/editor-and-producer-international-multimedia-journalist-iv-new-york-city-ny-92046a740dff42b3e7656bf514ccc6bcb": "2027-01-02",
   "https://jobs.spj.org/job/food-and-restaurant-multimedia-reporter-daytona-beach-fl-034aa0dd66a348026a315798869ecdf3b": "2026-12-23",
   "https://jobs.spj.org/job/freelance-community-news-reporters-multiple-u-s-markets-0642": "2026-12-23",
   "https://jobs.spj.org/job/general-assignment-reporter-new-york-new-york-0639": "2026-12-23",
   "https://jobs.spj.org/job/graphics-editor-opinion-new-york-city-ny-2789db1a6edc28d6c9337c47dd4b6a99b": "2026-12-28",
   "https://jobs.spj.org/job/graphics-multimedia-editor-news-new-york-city-ny-17716b5643efe0ec35d5ba11fc4bf96bb": "2026-12-28",
   "https://jobs.spj.org/job/high-school-sports-reporter-chicago-il-e48854cd92ba753e7279f69ab81c9fd4b": "2026-12-23",
+  "https://jobs.spj.org/job/host-and-reporter-international-multimedia-journalist-iv-new-york-city-ny-7b861f14e994252a96971a6bf382e0c0b": "2027-01-02",
+  "https://jobs.spj.org/job/host-and-reporter-international-multimedia-journalist-v-new-york-city-ny-fe7914f70a4dd9c346f5a723d5319181b": "2027-01-02",
   "https://jobs.spj.org/job/investigative-reporter-san-diego-san-diego-california-0643": "2026-12-23",
   "https://jobs.spj.org/job/market-curation-editor-culture--e9727b817428bfb0485a248620c66ea0b": "2026-12-25",
   "https://jobs.spj.org/job/mlex-m-a-reporter-washington-dc-a23f93a5cddda12ffb86dbdc0d05b9acb": "2026-12-23",
@@ -2362,6 +2365,7 @@
   "editor ad pro|condnast": "2026-12-23",
   "editor affiliate commerce|fortune": "2026-12-23",
   "editor agent experience|standardtemplatelabs": "2026-12-23",
+  "editor and producer international multimedia journalist iv|unitedstatesagencyforglobalmediausagm": "2027-01-02",
   "editor axios local|axios": "2026-12-23",
   "editor consumer industry|deloitte": "2026-12-23",
   "editor english edition orato world media|oratoworld": "2026-12-23",
@@ -2462,6 +2466,8 @@
   "healthcare business reporter|arrowfly": "2026-12-30",
   "hockey news analysis and nhl draft writers|lastwordonsports": "2026-12-26",
   "homebuilding editor|housingwire": "2026-12-30",
+  "host and reporter international multimedia journalist iv|unitedstatesagencyforglobalmediausagm": "2027-01-02",
+  "host and reporter international multimedia journalist v|unitedstatesagencyforglobalmediausagm": "2027-01-02",
   "in house video editor|rtdtalentsolutions": "2026-12-23",
   "intelligence production editor|agiledefense": "2026-12-23",
   "interim communications specialist 26 30634|ustechsolutions": "2026-12-23",
@@ -3350,16 +3356,6 @@
    "description": ""
   },
   {
-   "title": "Press Officer",
-   "employer": "City of New York",
-   "location": "Manhattan, NY",
-   "link": "https://www.linkedin.com/jobs/view/4504275386/",
-   "from_email": true,
-   "source": "LinkedIn",
-   "queued": "2026-12-27",
-   "description": ""
-  },
-  {
    "title": "Backpack Journalist",
    "employer": "Connect for Health Colorado",
    "location": "Denver, CO (Remote)",
@@ -3510,86 +3506,6 @@
    "queued": "2026-12-28"
   },
   {
-   "title": "Technical Editor",
-   "employer": "Federated IT",
-   "location": "Crystal, Arlington County",
-   "link": "https://www.adzuna.com/details/6017805958",
-   "description": "About Bridge Defense. Bridge Defense is redefining how modern defense technology is delivered. Based in Washington, D.C., we are built for the dynamic mission environment facing the Department of Defense, the Intelligence Community, and federal law enforcement agencies. We provide full-spectrum national security solutions that combine secure infrastructure, cleared talent, and mission-ready software to meet evolving defense challenges. Our services include secure software development in classif\u2026",
-   "trusted": true,
-   "source": "Adzuna",
-   "queued": "2026-12-27"
-  },
-  {
-   "title": "Cybersecurity Technical Writer III",
-   "employer": "Argo Cyber Systems",
-   "location": "South, Arlington County",
-   "link": "https://www.adzuna.com/details/6017669822",
-   "description": "Location: Arlington, VA Citizenship: US only Clearance: Active TS/SCI (DHS EOD Suitability required ) Company: Argo Cyber Systems, LLC - Service-Disabled Veteran-Owned Small Business (SDVOSB) About Argo Cyber Systems Argo Cyber Systems provides mission-critical cybersecurity support to U.S. Government agencies and critical infrastructure owners nationwide. Our teams deliver rapid incident response , advanced forensics, and coordinated recovery operations to protect vital systems from evolving c\u2026",
-   "trusted": true,
-   "source": "Adzuna",
-   "queued": "2026-12-27"
-  },
-  {
-   "title": "Mathematics Researcher & Problem Writer (part-time work from home) - AI Trainer",
-   "employer": "DataAnnotation",
-   "location": "Phoenix, Maricopa County (Remote)",
-   "link": "https://www.adzuna.com/details/6022621034",
-   "description": "Job Description About the job: \\n Contribute to developing cutting-edge AI systems, while enjoying the flexibility of remote work and setting your own schedule. \\n We are looking for an existing expert Mathematician (this is an independent contractor position) to help advance AI development. You'll be part of a growing community of over 100,000 experts who are driving real-world impact in AI development. \\n Our platform offers an engaging blend of flexibility and challenge: you'll work closely \u2026",
-   "trusted": true,
-   "source": "Adzuna",
-   "queued": "2026-12-27"
-  },
-  {
-   "title": "Newsletter Writer / Content Developer",
-   "employer": "WeVote",
-   "location": "Philatelic, Alameda County (Remote)",
-   "link": "https://www.adzuna.com/details/6019884007",
-   "description": "Volunteer: Newsletter Writer / Content Developer (Remote \u2013 U.S.) Nonpartisan Civic Tech \u2022 100% Remote \u2022 ~2\u20133 hrs/week Want to strengthen American democracy while building real-world journalism clips? WeVote \u2014a nonpartisan, get-out-the-vote nonprofit tech startup and Fast Forward grantee\u2014is looking for a volunteer Writer / Content Developer to help turn complex election news into clear, engaging stories for voters. We\u2019re a 100% remote, all-volunteer movement of 120 builders, organizers, and stor\u2026",
-   "trusted": true,
-   "source": "Adzuna",
-   "queued": "2026-12-27"
-  },
-  {
-   "title": "Report Writer (Psychologist Evaluations) Remote",
-   "employer": "Mindful Paths Psychological Testing",
-   "location": "Plymouth, Plymouth County (Remote)",
-   "link": "https://www.adzuna.com/details/6017806444",
-   "description": "About Mindful Paths Psychological Testing Mindful Paths Psychological Testing is a specialized practice dedicated to providing comprehensive, high-quality psychological and neuropsychological evaluations for children, adolescents, and adults. Our team is committed to delivering clear, accurate diagnoses and meaningful insights that guide treatment, support families, and empower individuals. We pride ourselves on a collaborative, patient-centered approach and a strong commitment to clinical exce\u2026",
-   "trusted": true,
-   "source": "Adzuna",
-   "queued": "2026-12-27"
-  },
-  {
-   "title": "Script Editor for YouTube Channels",
-   "employer": "Brisby Media",
-   "location": "San Antonio, Bexar County (Remote)",
-   "link": "https://www.adzuna.com/details/6017571764",
-   "description": "About us We run three YouTube channels: List25 (youtube.com/@list25): about 2.85 million subscribers. List-style countdown videos, 20 to 30 minutes long, hosted on camera by Mike. Navy Media (youtube.com/@navymedia): voiceover military and naval videos. Combat Aviator (youtube.com/@CombatAviator-r8l): voiceover military aviation videos. We're a small, fully remote team of researchers, writers, editors, designers and an on-camera host. Our scripts start as AI drafts, then go through research, ed\u2026",
-   "trusted": true,
-   "source": "Adzuna",
-   "queued": "2026-12-27"
-  },
-  {
-   "title": "Medical Writer (Pharmaceutical) | Remote",
-   "employer": "Xperteez Technology",
-   "location": "International, King County (Remote)",
-   "link": "https://www.adzuna.com/details/6016874683",
-   "description": "Job Description Role Title: Medical Writer (Pharmaceutical) Role Type: Contract Location: Remote We are engaging Medical Writers / Clinical Document Authors to participate in a customer\u2019s project focused on developing advanced AI-assisted writing tools for clinical documentation. In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. No prior experience in AI is requir\u2026",
-   "trusted": true,
-   "source": "Adzuna",
-   "queued": "2026-12-27"
-  },
-  {
-   "title": "Medical Writer (Pharmaceutical), Remote- Contract",
-   "employer": "Xperteez Technology",
-   "location": "International, King County (Remote)",
-   "link": "https://www.adzuna.com/details/6016634884",
-   "description": "Role Title: Medical Writer (Pharmaceutical) Role Type: Contract Location: Remote Required Skills: Regulatory medical writing Clinical study report authoring Ich e3 guidelines Scientific accuracy assessment Source data verification Clinical protocol interpretation Tfl (tables, figures, listings) analysis Written communication Structured feedback provision Collaborative problem-solving Ai-assisted documentation evaluation Periodic safety documentation (ich e2f, ich e2c) Ectd (electronic common te\u2026",
-   "trusted": true,
-   "source": "Adzuna",
-   "queued": "2026-12-27"
-  },
-  {
    "title": "Employee Benefits Producer Florida",
    "employer": "Criterion Executive Search",
    "location": "Miami, Miami-Dade County",
@@ -3610,14 +3526,33 @@
    "queued": "2026-12-29"
   },
   {
+   "title": "Editor and Producer - International Multimedia Journalist V",
+   "employer": "",
+   "location": "New York City, NY",
+   "link": "https://jobs.spj.org/job/editor-and-producer-international-multimedia-journalist-v-new-york-city-ny-9a3e3565e3ea9f313c3260cc8f8033a7b",
+   "source": "SPJ",
+   "queued": "2027-01-02",
+   "description": ""
+  },
+  {
+   "title": "Social Media & Video Producer, Town & Country",
+   "employer": "Hearst Corporation",
+   "location": "New York City, New York",
+   "link": "https://www.adzuna.com/details/6028984694",
+   "description": "Job-ID: 2027643 Category: Content and News Location: New York, NY, United States Workplace: Hybrid Schedule: Full time Posted: 2026-10-21 Be Part of What's Next Town & Country is looking for a creative, culturally curious Social Media & Video Producer to shape how one of America\u2019s most iconic luxury lifestyle brands shows up across social. You\u2019ll turn the brand\u2019s distinctive perspective on culture, society, travel, fashion, and design into compelling, platform-native storytelling that grows aud\u2026",
+   "trusted": true,
+   "source": "Adzuna",
+   "queued": "2027-01-02"
+  },
+  {
    "title": "Podcast Producer",
    "employer": "Audacy",
    "location": "Grand Central, Manhattan",
-   "link": "https://www.adzuna.com/land/ad/6028040089?se=bCnjGkoG8hGRwYy9P8B0Ug&v=9F2DB08E5FC927B589A11AC6FA5343E71464D5A0",
+   "link": "https://www.adzuna.com/land/ad/6028040089?se=2LbQ9poG8hGTd9Wf_bpZGA&v=9F2DB08E5FC927B589A11AC6FA5343E71464D5A0",
    "description": "Remote New_York, New York Full time JR100166 Job Title: Podcast Producer Department: Podcast / Digital Content Reporting To: Executive Producer Employment Type: Full Time Location: Hybrid - New York _The anticipated starting salary range for individuals expressing interest in this position is $80,000 to $90,000. Salary to be determined by the education, experience, knowledge, skills, abilities and location of the applicant, as well as internal and external equity._ Audacy offers employees who a\u2026",
    "trusted": true,
    "source": "Adzuna",
-   "queued": "2027-01-01"
+   "queued": "2027-01-02"
   },
   {
    "title": "Podcast Producer",
@@ -3627,7 +3562,17 @@
    "description": "Job Title: Podcast Producer Department: Podcast / Digital Content Reporting To: Executive Producer Employment Type: Full Time Location: Hybrid - New York The anticipated starting salary range for individuals expressing interest in this position is $80,000 to $90,000. Salary to be determined by the education, experience, knowledge, skills, abilities and location of the applicant, as well as internal and external equity. Audacy offers employees who are eligible for benefits with a comprehensive b\u2026",
    "trusted": true,
    "source": "Adzuna",
-   "queued": "2027-01-01"
+   "queued": "2027-01-02"
+  },
+  {
+   "title": "Videographer/Producer- Brand Partnerships",
+   "employer": "FeverUp",
+   "location": "New York City, New York",
+   "link": "https://www.adzuna.com/details/6027611265",
+   "description": "Hey there! We\u2019re Fever , the world\u2019s leading tech platform for culture and live entertainment. Our mission? To democratize access to culture and entertainment. With our proprietary cutting-edge technology and data-driven approach, we\u2019re revolutionizing the way people engage with live entertainment. Every month, our platform inspires over 300 million people in 55 countries (and counting) to discover unforgettable experiences while also empowering event creators with our data and technology, help\u2026",
+   "trusted": true,
+   "source": "Adzuna",
+   "queued": "2027-01-02"
   },
   {
    "title": "Creative Producer, Overheard Happy Hour",
@@ -3637,7 +3582,7 @@
    "description": "Who We Are At Doing Things, our process is unique, but our purpose is clear. We connect consumers across the world through humor and happiness. Doing Things is responsible for the funniest, most shareable, and culturally relevant memes and video content on the Internet. The company is making ordinary life relatable, humorous and entertaining through a portfolio that includes some of the most popular brands built on Instagram, including Middle Class Fancy, Shithead Steve, Overheard, Recess Thera\u2026",
    "trusted": true,
    "source": "Adzuna",
-   "queued": "2027-01-01"
+   "queued": "2027-01-02"
   },
   {
    "title": "Freelance Video Editor",
@@ -3647,7 +3592,7 @@
    "description": "OVERVIEW OF THE COMPANY Fox News Media FOX News Media operates the FOX News Channel (FNC), FOX Business Network (FBN), FOX News Digital, FOX News Audio, FOX News Books, the direct-to-consumer digital streaming services FOX Nation and FOX News International and the newly announced platform FOX Weather. Currently the number one network in all of cable, FNC has also been the most watched television news channel for 20 consecutive years, while FBN currently ranks among the top business channels on \u2026",
    "trusted": true,
    "source": "Adzuna",
-   "queued": "2027-01-01"
+   "queued": "2027-01-02"
   },
   {
    "title": "Visual Designer/Video Editor",
@@ -3657,7 +3602,7 @@
    "description": "Overview: TekWissen is a global workforce management provider headquartered in Ann Arbor, Michigan that offers strategic talent solutions tour clients worldwide. Our client is an American multinational information technology services and consulting company and is a leading provider of information technology, consulting, and business process outsourcing services, dedicated helping the world's leading companies build stronger businesses. Job Title: Visual Designer/Video Editor Location: Remote Du\u2026",
    "trusted": true,
    "source": "Adzuna",
-   "queued": "2027-01-01"
+   "queued": "2027-01-02"
   },
   {
    "title": "Social Media Analyst",
@@ -3738,19 +3683,55 @@
    "trusted": true,
    "source": "Adzuna",
    "queued": "2026-12-29"
+  },
+  {
+   "title": "Digital Journalist: International Multimedia Journalist III",
+   "employer": "",
+   "location": "Miami, FL",
+   "link": "https://jobs.spj.org/job/digital-journalist-international-multimedia-journalist-iii-miami-fl-480ee4e7c259438d8fa8950727e26323b",
+   "source": "SPJ",
+   "queued": "2027-01-02",
+   "description": ""
+  },
+  {
+   "title": "Media Relations Publicist \u2013 Lifestyle, Health, and Wellness",
+   "employer": "",
+   "location": "Orlando, FL",
+   "link": "https://jobs.spj.org/job/media-relations-publicist-lifestyle-health-and-wellness-orlando-fl-342162de67e45a227f1b48de501e8809b",
+   "source": "SPJ",
+   "queued": "2027-01-02",
+   "description": ""
+  },
+  {
+   "title": "International Multimedia Journalist III",
+   "employer": "",
+   "location": "New York City, NY",
+   "link": "https://jobs.spj.org/job/international-multimedia-journalist-iii-new-york-city-ny-f432e2aaae197c152473a37a599f4e8fb",
+   "source": "SPJ",
+   "queued": "2027-01-02",
+   "description": ""
+  },
+  {
+   "title": "Public Relations Publicist \u2013 Tech, Healthcare, Finance",
+   "employer": "",
+   "location": "St. Petersburg, FL",
+   "link": "https://jobs.spj.org/job/public-relations-publicist-tech-healthcare-finance-st-petersburg-fl-93b682bf9cfff8170f2fd398a567b1ceb",
+   "source": "SPJ",
+   "queued": "2027-01-02",
+   "description": ""
   }
  ],
  "health": {
   "JournalismJobs": {
-   "last_found": "2027-01-01",
+   "last_found": "2027-01-02",
    "last_used": "2026-12-30"
   },
   "IRE": {
-   "last_found": "2027-01-01",
+   "last_found": "2027-01-02",
    "last_used": "2026-12-23"
   },
   "MediaBistro": {
-   "last_found": "2027-01-01",
+   "last_found": "2027-01-02",
    "last_used": "2026-12-29"
   },
   "Media Job Board": {
@@ -3758,23 +3739,23 @@
    "last_used": "2026-12-23"
   },
   "SPJ": {
-   "last_found": "2027-01-01",
-   "last_used": "2026-12-30"
+   "last_found": "2027-01-02",
+   "last_used": "2027-01-02"
   },
   "PRSA": {
-   "last_found": "2027-01-01",
+   "last_found": "2027-01-02",
    "last_used": "2026-12-29"
   },
   "States Newsroom": {
-   "last_found": "2027-01-01",
+   "last_found": "2027-01-02",
    "last_used": "2026-12-23"
   },
   "Idealist": {
-   "last_found": "2027-01-01",
+   "last_found": "2027-01-02",
    "last_used": "2026-12-23"
   },
   "MD State Jobs": {
-   "last_found": "2027-01-01",
+   "last_found": "2027-01-02",
    "last_used": "2026-12-28"
   },
   "ONA Career Center": {
@@ -3782,15 +3763,15 @@
    "last_used": "2026-12-23"
   },
   "Employer feeds": {
-   "last_found": "2027-01-01",
+   "last_found": "2027-01-02",
    "last_used": "2026-12-31"
   },
   "Adzuna": {
-   "last_found": "2027-01-01",
+   "last_found": "2027-01-02",
    "last_used": "2027-01-01"
   },
   "USAJobs": {
-   "last_found": "2027-01-01",
+   "last_found": "2027-01-02",
    "last_used": "2027-01-01"
   },
   "LinkedIn": {

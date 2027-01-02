@@ -1,9 +1,9 @@
 {
- "generated": "2027-01-02T01:15:25+00:00",
+ "generated": "2027-01-02T10:54:22+00:00",
  "digest_date": "2027-01-02",
- "count": 15,
+ "count": 18,
  "alerts": [],
- "waiting_in_queue": 47,
+ "waiting_in_queue": 45,
  "diagnostics": {
   "JournalismJobs": {
    "http": "200",
@@ -16,7 +16,7 @@
   },
   "IRE": {
    "http": "200",
-   "raw": 17,
+   "raw": 16,
    "kept": 3,
    "method": "data file",
    "found": 3,
@@ -44,14 +44,14 @@
    "http": "200",
    "raw": 54,
    "method": "selectors",
-   "kept": 8,
-   "found": 8,
-   "new": 0,
-   "final": 0
+   "kept": 15,
+   "found": 15,
+   "new": 8,
+   "final": 3
   },
   "PRSA": {
    "http": "200",
-   "raw": 51,
+   "raw": 52,
    "method": "selectors",
    "kept": 3,
    "found": 3,
@@ -78,7 +78,7 @@
   },
   "MD State Jobs": {
    "http": "200",
-   "raw": 429,
+   "raw": 415,
    "method": "anchor-scan",
    "kept": 2,
    "found": 2,
@@ -102,13 +102,13 @@
    "final": 0
   },
   "Adzuna": {
-   "raw": 767,
-   "kept": 54,
-   "miami_read": 213,
-   "miami_kept": 7,
-   "found": 54,
-   "new": 47,
-   "final": 10
+   "raw": 774,
+   "kept": 57,
+   "miami_read": 209,
+   "miami_kept": 6,
+   "found": 57,
+   "new": 31,
+   "final": 0
   },
   "USAJobs": {
    "raw": 161,
@@ -125,11 +125,11 @@
    "note": "no new email (3 already read in an earlier run)"
   },
   "LinkedIn": {
-   "kept": 8,
-   "note": "3 new email(s), 8 relevant job(s) out of 10 in the alerts",
-   "found": 8,
-   "new": 15,
-   "final": 5
+   "kept": 0,
+   "note": "no new email (22 already read in an earlier run)",
+   "found": 0,
+   "new": 9,
+   "final": 0
   }
  },
  "newsletters": [
@@ -483,6 +483,39 @@
    "link_checked": false,
    "digest_date": "2027-01-02",
    "id": "d0ae00f5df53"
+  },
+  {
+   "title": "Host and Reporter - International Multimedia Journalist V",
+   "employer": "United States Agency for Global Media (USAGM)",
+   "location": "New York City, NY",
+   "link": "https://jobs.spj.org/job/host-and-reporter-international-multimedia-journalist-v-new-york-city-ny-fe7914f70a4dd9c346f5a723d5319181b",
+   "source": "SPJ",
+   "description": "Host and Reporter - International Multimedia Journalist V in New York City, NY | Society of Professional Journalists Duties and Responsibilities Leads major editorial beats, coverage areas, or specialized reporting initiatives as assigned Serves as senior reporter, presenter, anchor, or program host for television, radio, digital, and social media programming Develops original reporting angles, investigative ... Related Jobs Community Reporter, North County Inland inewsource San Diego, California (Hybrid) Posted December 28, 2026 Community News Editor inewsource San Diego, California (Hybrid) Posted December 28, 2026 News Direct",
+   "link_checked": true,
+   "digest_date": "2027-01-02",
+   "id": "7726a73b25a0"
+  },
+  {
+   "title": "Host and Reporter - International Multimedia Journalist IV",
+   "employer": "United States Agency for Global Media (USAGM)",
+   "location": "New York City, NY",
+   "link": "https://jobs.spj.org/job/host-and-reporter-international-multimedia-journalist-iv-new-york-city-ny-7b861f14e994252a96971a6bf382e0c0b",
+   "source": "SPJ",
+   "description": "Host and Reporter - International Multimedia Journalist IV in New York City, NY | Society of Professional Journalists Serves as a team leader, assigning work and coaching team members and reporting to management on their performance Writes and produces news and feature content and programming as assigned for use in broadcasts and web and social media Conducts and writes up interviews for inclusion in his/her ... Related Jobs Community Reporter, North County Inland inewsource San Diego, California (Hybrid) Posted December 28, 2026 Community News Editor inewsource San Diego, California (Hybrid) Posted December 28, 2026 News Direct",
+   "link_checked": true,
+   "digest_date": "2027-01-02",
+   "id": "6aa1f4b62505"
+  },
+  {
+   "title": "Editor and Producer - International Multimedia Journalist IV",
+   "employer": "United States Agency for Global Media (USAGM)",
+   "location": "New York City, NY",
+   "link": "https://jobs.spj.org/job/editor-and-producer-international-multimedia-journalist-iv-new-york-city-ny-92046a740dff42b3e7656bf514ccc6bcb",
+   "source": "SPJ",
+   "description": "Editor and Producer - International Multimedia Journalist IV in New York City, NY | Society of Professional Journalists As assigned, during programs, serves as line producer and manages the timing and order of stories included in broadcasts Participates in the creation and development of regularly scheduled or special radio and/or tv programs and/or web and social media sections, as assigned Contributes to ... Related Jobs Community Reporter, North County Inland inewsource San Diego, California (Hybrid) Posted December 28, 2026 Community News Editor inewsource San Diego, California (Hybrid) Posted December 28, 2026 News Direct",
+   "link_checked": true,
+   "digest_date": "2027-01-02",
+   "id": "65abe64e1698"
   }
  ]
 }
